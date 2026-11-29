@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T07:45:00+01:00",
+ "updatedAt": "2026-11-29T07:45:30+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -1115,6 +1115,21 @@
    "url": "https://inpost.pl/loteria",
    "verified": true,
    "id": "inpost-loteria"
+  },
+  {
+   "addedAt": "2026-11-29T07:45:30+01:00",
+   "end": "2026-12-18",
+   "note": "16+; ZAKAZ prac generowanych przez AI; udział bezpłatny; wiele zgłoszeń, wygrać można raz; zgoda marketingowa opcjonalna; bezterminowa licencja na tekst.",
+   "organizer": "OS3 sp. z o.o. (dla Fujifilm Poland)",
+   "prizes": "instax mini Evo 2 + karta 1500 zł, SQUARE 2 + karta 1000 zł, Wide 2 + karta 500 zł, 7× instax mini 13, 15× karta 200 zł",
+   "purchase": false,
+   "rulesUrl": "https://instaxkonkurs.pl/wp-content/uploads/2026/11/Regulamin-konkursu_instax-momenty-z-bliskimi.pdf",
+   "start": "2026-11-17",
+   "task": "Na stronie konkursu wybierz co najmniej 5 „Momentów” i napisz oryginalne życzenia dla bliskiej osoby – maks. 300 znaków ze spacjami.",
+   "title": "Konkurs „instax momenty z bliskimi”",
+   "url": "https://instaxkonkurs.pl/",
+   "verified": true,
+   "id": "instax-momenty-z-bliskimi"
   },
   {
    "addedAt": "2026-11-18T07:40:00+01:00",
@@ -2570,6 +2585,21 @@
    "id": "rmf-kruk-trzymaj-wydatki"
   },
   {
+   "addedAt": "2026-11-29T07:45:30+01:00",
+   "end": "2026-12-23",
+   "note": "16+; zgłoszenia do 23.12 godz. 06:00; wybiera komisja; wygrać można raz; laureat może płacić 10% podatku; licencja na tekst; obowiązuje ogólny regulamin konkursów RMF FM.",
+   "organizer": "Radio Muzyka Fakty Grupa RMF (karty Media Expert)",
+   "prizes": "22 × karta podarunkowa Media Expert 2000 zł",
+   "purchase": false,
+   "rulesUrl": "https://www.rmf.fm/regulamin-konkursow",
+   "start": null,
+   "task": "Wybierz jeden z 22 sprzętów z oferty Media Expert i napisz w formularzu, kto i dlaczego powinien go dostać pod choinkę – maks. 200 znaków.",
+   "title": "RMF FM – „Pogotowie prezentowe Media Expert” – wygraj 2000 zł",
+   "url": "https://www.rmf.fm/r/mediaexpert-pogotowie-prezentowe.html",
+   "verified": true,
+   "id": "rmf-mediaexpert-pogotowie-prezentowe"
+  },
+  {
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-11",
    "minSpend": null,
@@ -2901,6 +2931,26 @@
    "url": "https://sok.com.pl/wydarzenie/ogolnopolski-konkurs-wiersza-obrazkowego-2026/",
    "verified": true,
    "id": "swidnica-wiersz-obrazkowy-2026"
+  },
+  {
+   "addedAt": "2026-11-29T07:45:30+01:00",
+   "end": "2026-12-31",
+   "minSpend": 199,
+   "note": "18+; kwota musi przekroczyć 199 zł; zamówienie musi być opłacone; nagroda bez transferów, wyżywienia i ubezpieczenia; termin wyjazdu stały (14–17.01.2027).",
+   "organizer": "Syndykat Sycylijski sp. z o.o.",
+   "prizes": "Wyjazd dla 2 osób na Sycylię 14–17.01.2027 (loty z Krakowa + 3 noclegi)",
+   "purchase": true,
+   "rulesUrl": "https://syndykatsycylijski.pl/regulamin-konkursu-wyjazd-na-sycylie/",
+   "shops": [
+    "sklep internetowy syndykatsycylijski.pl"
+   ],
+   "start": "2026-11-27",
+   "task": "Po opłaconym zamówieniu podaj jego numer, kwotę i e-mail, potem rozwiąż quiz: 10 pytań o oliwie i Sycylii w 10 minut, jedno podejście. Wygrywa najwięcej poprawnych odpowiedzi (remis – krótszy czas).",
+   "title": "Quiz „Wygraj wyjazd na Sycylię” – Syndykat Sycylijski",
+   "toBuy": "min. 2 puszki oliwy 1 l w cenie regularnej albo zakupy powyżej 199 zł (bez dostawy)",
+   "url": "https://syndykatsycylijski.pl/quiz-wygraj-wyjazd-na-sycylie/",
+   "verified": true,
+   "id": "syndykat-sycylijski-quiz-sycylia"
   },
   {
    "addedAt": "2026-11-26T08:10:12+01:00",
