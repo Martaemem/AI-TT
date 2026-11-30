@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T07:45:30+01:00",
+ "updatedAt": "2026-11-30T07:44:43+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -33,26 +33,6 @@
    "url": "https://pokis.pl/aktualnosci/1677-vii-edycja-ogolnopolskiego-konkursu-na-opowiadanie-fantastycznonaukowe-ad-infinitum",
    "verified": true,
    "id": "ad-infinitum-vii"
-  },
-  {
-   "addedAt": "2026-10-27T07:37:11+01:00",
-   "end": "2026-11-08",
-   "minSpend": 100,
-   "note": "18+; wymaga konta Allegro z aktywnym (płatnym) abonamentem Smart! i zgłoszenia na stronie – losy sprzed zgłoszenia są nieaktywne. Sprawdzone w komunikacie prasowym Allegro.",
-   "organizer": "Allegro",
-   "prizes": "1 000 000 zł, 6 × voucher Allegro Wakacje 10 000 zł, 42 × iPhone Air, karty podarunkowe",
-   "purchase": true,
-   "rulesUrl": "https://allegro.pl/regulaminy/regulamin-loterii-allegro-smart-2026-Bv33BwYG2sK",
-   "shops": [
-    "Allegro"
-   ],
-   "start": "2026-09-28",
-   "task": "Jednorazowo zarejestruj się w loterii na koncie z aktywnym Smart!, a losy dostaniesz automatycznie za zamówienia Smart! od 100 zł u jednego sprzedającego (powyżej 150 zł – więcej losów).",
-   "title": "Loteria Allegro Smart! 2026",
-   "toBuy": "Zamówienie Smart! za min. 100 zł od jednego sprzedającego",
-   "url": "https://allegro.pl/smart/loteria",
-   "verified": true,
-   "id": "allegro-smart-loteria"
   },
   {
    "end": "2026-11-29",
@@ -290,6 +270,26 @@
    "url": "https://www.bpstacjaznagrodami.pl/",
    "verified": true,
    "id": "bp-stacja-z-nagrodami"
+  },
+  {
+   "addedAt": "2026-11-30T07:44:43+01:00",
+   "end": "2026-12-31",
+   "minSpend": null,
+   "note": "18+; to nie zakup w sklepie – trzeba zawrzeć umowę z bankiem; zachowaj voucher; maks. 1 zgłoszenie na typ produktu i 4 łącznie; konto/karta = 5 losów, kredyt = 10, hipoteka = 50; losowanie główne 4.01.2027.",
+   "organizer": "FORTIS (dla Banków Spółdzielczych Grupy BPS)",
+   "prizes": "111 111 zł, 387 × 500 zł, 1840 × 100 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.bs.rzeszow.pl/images/upload/regulamin_loterii2026.pdf",
+   "shops": [
+    "Banki Spółdzielcze (Grupa BPS)"
+   ],
+   "start": "2026-07-01",
+   "task": "Podpisz w uczestniczącym Banku Spółdzielczym umowę na produkt promocyjny (konto osobiste z kartą, karta kredytowa, kredyt gotówkowy od 10 000 zł na min. 12 mies. lub hipoteka od 100 000 zł), weź od doradcy voucher i zarejestruj jego numer oraz kod doradcy na stronie loterii.",
+   "title": "Loteria „Bądźcie pewni swego!” – Banki Spółdzielcze",
+   "toBuy": "umowa na produkt bankowy: konto z kartą, karta kredytowa, kredyt gotówkowy ≥10 000 zł lub kredyt hipoteczny ≥100 000 zł",
+   "url": "https://www.loteria.mojbank.pl",
+   "verified": true,
+   "id": "bps-badzcie-pewni-swego"
   },
   {
    "addedAt": "2026-11-01T07:50:00+01:00",
@@ -1334,95 +1334,6 @@
    "id": "kozel-dino"
   },
   {
-   "addedAt": "2026-11-05T07:39:05+01:00",
-   "end": "2026-11-08",
-   "note": "Do 8.11 godz. 20:00; dopisz w mailu akceptację regulaminu i klauzuli RODO; trzeba pojechać do Krakowa 14.11.",
-   "organizer": "Urząd Miasta Krakowa",
-   "prizes": "podwójne zaproszenie na pokaz 14.11.2026, Muzeum Manggha",
-   "purchase": false,
-   "start": "2026-11-04",
-   "task": "Napisz mailem, jakie wydarzenie historyczne chciałbyś zobaczyć na własne oczy, gdybyś mógł cofnąć się w czasie; temat maila: ALICE, adres konkurs.mk@um.krakow.pl.",
-   "title": "Kraków – bilety na 27. Festiwal Filmu Niemego („Alice Guy”)",
-   "url": "https://krakow.pl/informacje/344611,1342,komunikat,27__festiwal_filmu_niemego___wygraj_bilety_.html",
-   "verified": true,
-   "id": "krakow-festiwal-filmu-niemego-alice"
-  },
-  {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-08",
-   "note": "Do 8.11 godz. 20:00; dopisz w mailu akceptację regulaminu i klauzuli RODO; trzeba pojechać do Krakowa 14.11.",
-   "organizer": "Urząd Miasta Krakowa",
-   "prizes": "podwójne zaproszenie na koncert 14.11.2026, Klub Gwarek",
-   "purchase": false,
-   "start": "2026-11-04",
-   "task": "Napisz mailem, jakie miejsce na świecie ma według Ciebie najbardziej magiczną atmosferę; temat maila: OGNIA, adres konkurs.mk@um.krakow.pl.",
-   "title": "Kraków – zaproszenie na koncert Daj Ognia (Klub Gwarek)",
-   "url": "https://krakow.pl/informacje/344467,1342,komunikat,wygraj_bilety_do_klubu_gwarek_.html",
-   "verified": true,
-   "id": "krakow-gwarek-daj-ognia"
-  },
-  {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-08",
-   "note": "Do 8.11 godz. 20:00; dopisz w mailu akceptację regulaminu i klauzuli RODO; trzeba pojechać do Krakowa 20.11.",
-   "organizer": "Urząd Miasta Krakowa",
-   "prizes": "podwójne zaproszenie na koncert 20.11.2026, Klub Gwarek",
-   "purchase": false,
-   "start": "2026-11-04",
-   "task": "Napisz mailem, co jest ciekawsze: muzyka, która od razu wpada w ucho, czy ta odkrywana po kilku przesłuchaniach; temat maila: ORK, adres konkurs.mk@um.krakow.pl.",
-   "title": "Kraków – zaproszenie na koncert O.R.k (Klub Gwarek)",
-   "url": "https://krakow.pl/informacje/344467,1342,komunikat,wygraj_bilety_do_klubu_gwarek_.html",
-   "verified": true,
-   "id": "krakow-gwarek-ork"
-  },
-  {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-08",
-   "note": "Do 8.11 godz. 20:00; dopisz w mailu akceptację regulaminu i klauzuli RODO; trzeba pojechać do Krakowa 11.11.",
-   "organizer": "Urząd Miasta Krakowa",
-   "prizes": "podwójne zaproszenie na koncert 11.11.2026, Klub Gwarek",
-   "purchase": false,
-   "start": "2026-11-04",
-   "task": "Napisz mailem, jaka jest najbardziej spontaniczna rzecz, na którą zdecydowałeś się w życiu; temat maila: SARI, adres konkurs.mk@um.krakow.pl.",
-   "title": "Kraków – zaproszenie na koncert Sari Schorr (Klub Gwarek)",
-   "url": "https://krakow.pl/informacje/344467,1342,komunikat,wygraj_bilety_do_klubu_gwarek_.html",
-   "verified": true,
-   "id": "krakow-gwarek-sari-schorr"
-  },
-  {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-08",
-   "note": "Do 8.11 godz. 20:00; dopisz w mailu akceptację regulaminu i klauzuli RODO; trzeba pojechać do Krakowa 18.11.",
-   "organizer": "Urząd Miasta Krakowa",
-   "prizes": "podwójne zaproszenie na koncert 18.11.2026, Klub Studio",
-   "purchase": false,
-   "start": "2026-11-04",
-   "task": "Napisz mailem, dlaczego to właśnie Ty powinieneś/powinnaś wygrać; temat maila: HUBERT, adres konkurs.mk@um.krakow.pl.",
-   "title": "Kraków – zaproszenie na koncert Hubert & prawy brzeg (Klub Studio)",
-   "url": "https://krakow.pl/informacje/344479,1342,komunikat,wygraj_bilety_na_koncert_w_klubie_studio_.html",
-   "verified": true,
-   "id": "krakow-studio-hubert"
-  },
-  {
-   "end": "2026-11-08",
-   "minSpend": null,
-   "note": "18+; zakaz AI; jeden paragon = jedno zgłoszenie (zachowaj oryginał); jedna nagroda na osobę/gospodarstwo.",
-   "organizer": "SMOLAR (Animex Foods)",
-   "prizes": "5 × robot KitchenAid, 10 × blender KitchenAid",
-   "purchase": true,
-   "rulesUrl": "https://www.smolar.pl/sites/default/files/regulamin_konkursu_parowki_krakus_auchan.pdf",
-   "shops": [
-    "Auchan"
-   ],
-   "start": "2026-10-22",
-   "task": "Kup min. 2 opakowania parówek Krakus w Auchan i napisz, jak je przyrządzasz, by zasłużyły na koronę (maks. 300 znaków, bez emotikon).",
-   "title": "„Parówki godne królewskiego stołu!” – Auchan",
-   "toBuy": "Min. 2 opakowania parówek Krakus na jednym paragonie",
-   "url": "https://www.konkurskrakus.pl",
-   "verified": true,
-   "id": "krakus-auchan"
-  },
-  {
    "end": "2026-11-14",
    "minSpend": null,
    "note": "18+. Zakaz używania AI. Jeden paragon = jedno zgłoszenie, bez emotikonów.",
@@ -2122,26 +2033,6 @@
    "url": "https://swidnica24.pl/2026/10/miedzy-jazzem-a-hip-hopem-omasta-zagra-na-33-swidnickich-nocach-jazzowych/",
    "verified": true,
    "id": "omasta-swidnica"
-  },
-  {
-   "addedAt": "2026-10-26T07:36:00+01:00",
-   "end": "2026-11-08",
-   "minSpend": null,
-   "note": "18+; zakaz AI; jeden paragon = jedno zgłoszenie, zachowaj paragon do 31.12.2026; liczy się też sklep onedaymore.pl.",
-   "organizer": "OneDayMore",
-   "prizes": "3 airfryery dwukomorowe, 5 airfryerów, 15 zestawów OneDayMore",
-   "purchase": true,
-   "rulesUrl": "https://onedaymore.pl/wp-content/uploads/2026/10/Regulamin-konkursu-LidlxOneDayMore-ODMien-swoje-poranki.pdf",
-   "shops": [
-    "Lidl"
-   ],
-   "start": "2026-10-26",
-   "task": "Kup Owsiankę AirFryer OneDayMore w Lidlu i odpowiedz, jak owsianka i sprzęt z Lidla odmienią Twoje jesienne poranki (maks. 500 znaków).",
-   "title": "„Odmień swoje poranki” – OneDayMore w Lidlu",
-   "toBuy": "Min. 1 Owsianka AirFryer OneDayMore",
-   "url": "https://onedaymore.pl/konkurs",
-   "verified": true,
-   "id": "onedaymore-lidl"
   },
   {
    "addedAt": "2026-11-01T07:50:00+01:00",
@@ -3112,21 +3003,6 @@
    "url": "https://konkurswellapro.pl/",
    "verified": true,
    "id": "wella-rossmann-metamorfoza"
-  },
-  {
-   "addedAt": "2026-11-02T08:00:00+01:00",
-   "end": "2026-11-08",
-   "note": "18+; zakaz generatywnej AI; do 23:59.",
-   "organizer": "Galeria Sztuki Wozownia w Toruniu",
-   "prizes": "5 000 zł + wystawa / 2 000 zł / 1 000 zł",
-   "purchase": false,
-   "rulesUrl": "https://wozownia.pl/wp-content/uploads/2026/10/Regulamin-konkursu-fotograficznego-%E2%80%9EAutoportret-2026.pdf",
-   "start": null,
-   "task": "Wyślij jeden autoportret fotograficzny (.jpg/.tiff, min. 2500 px dłuższy bok) z podpisaną kartą zgłoszenia na prefka@wozownia.pl.",
-   "title": "Konkurs fotograficzny „Autoportret 2026”",
-   "url": "https://wozownia.pl/autoportret-3-przeglad-fotografii-prefka/",
-   "verified": true,
-   "id": "wozownia-autoportret-2026"
   },
   {
    "addedAt": "2026-11-19T07:39:51+01:00",
