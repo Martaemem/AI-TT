@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T07:47:27+01:00",
+ "updatedAt": "2026-12-02T07:42:54+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -632,26 +632,6 @@
    "id": "doritos-loaded"
   },
   {
-   "addedAt": "2026-10-29T07:39:12+01:00",
-   "end": "2026-11-10",
-   "minSpend": null,
-   "note": "18+. Zdrapka w opakowaniu. Zachowaj oryginalną zdrapkę i paragon. Zgłoszenie wygranej do 10.11, 23:59. Może skończyć się wcześniej, gdy zabraknie produktów.",
-   "organizer": "SMOLAR Agencja Promocyjno-Reklamowa / Drosed",
-   "prizes": "100 frytkownic Tefal, 1300 nagród łącznie, bony Dino 100–500 zł",
-   "purchase": true,
-   "rulesUrl": "https://loteriadrosed.pl/regulaminy/Regulamin_loterii_Drosed_Dino.pdf",
-   "shops": [
-    "Dino"
-   ],
-   "start": "2026-10-01",
-   "task": "Kup produkt Drosed AirFryer z naklejką LOTERIA w Dino i zdrap kartę z opakowania; wygraną zgłoś formularzem na stronie.",
-   "title": "„Koszyk pełen nagród” – Drosed w Dino",
-   "toBuy": "1 produkt Drosed AirFryer z naklejką LOTERIA (Tempura Nuggets, Roasted Chicken Wings lub Wrap Mexicana)",
-   "url": "https://loteriadrosed.pl/",
-   "verified": true,
-   "id": "drosed-dino-koszyk"
-  },
-  {
    "addedAt": "2026-11-15T07:42:09+01:00",
    "end": "2026-12-13",
    "minSpend": 200,
@@ -849,36 +829,6 @@
    "url": "https://www.blask.ferrerorocher.pl",
    "verified": true,
    "id": "ferrero-rocher-zloty-blask-2026"
-  },
-  {
-   "addedAt": "2026-10-29T07:39:12+01:00",
-   "end": "2026-11-10",
-   "note": "Wymagane darmowe konto Filmweb. Redakcja wybiera 5 najciekawszych odpowiedzi. Limit znaków nie podany.",
-   "organizer": "Filmweb",
-   "prizes": "5 komiksów „Gramatyka w komiksie. Baba od polskiego przedstawia”",
-   "purchase": false,
-   "rulesUrl": "https://www.filmweb.pl/regulations",
-   "start": "2026-10-28",
-   "task": "Zaloguj się na Filmwebie i w formularzu napisz, która postać z książek lub komiksów byłaby najlepszym nauczycielem i dlaczego.",
-   "title": "Filmweb – „Gramatyka w komiksie”",
-   "url": "https://www.filmweb.pl/contest/5902",
-   "verified": true,
-   "id": "filmweb-gramatyka"
-  },
-  {
-   "addedAt": "2026-10-29T07:39:12+01:00",
-   "end": "2026-11-10",
-   "note": "Wymagane darmowe konto Filmweb. Redakcja wybiera 3 najciekawsze odpowiedzi. Limit znaków nie podany.",
-   "organizer": "Filmweb",
-   "prizes": "3 zestawy „Pucio. Samolot z figurkami” (89,90 zł)",
-   "purchase": false,
-   "rulesUrl": "https://www.filmweb.pl/regulations",
-   "start": "2026-10-28",
-   "task": "Zaloguj się na Filmwebie i w formularzu konkursu napisz, dokąd poleciałabyś z Puciem i jego rodziną samolotem i dlaczego.",
-   "title": "Filmweb – „Pucio. Samolot z figurkami”",
-   "url": "https://www.filmweb.pl/contest/5903",
-   "verified": true,
-   "id": "filmweb-pucio"
   },
   {
    "addedAt": "2026-11-20T07:38:41+01:00",
@@ -1508,6 +1458,27 @@
    "url": "https://paczkalorenz.pl/konkursy-i-aktywacje/domowkaplus/",
    "verified": true,
    "id": "lorenz-domowka-plus-zabka"
+  },
+  {
+   "addedAt": "2026-12-02T07:42:54+01:00",
+   "end": "2027-01-25",
+   "minSpend": 15,
+   "note": "18+; sprzedaż do 23.01.2027, rejestracja kodów do 25.01.2027; zachowaj kupon promocyjny do 26.02.2027; nie liczą się zakupy w kasach Carrefour i bankomatach Euronet; zgody marketingowe nieobowiązkowe.",
+   "organizer": "Totalizator Sportowy sp. z o.o.",
+   "prizes": "1 000 000 zł, 2 × bon Wakacje.pl 100 000 zł, Toyota Yaris Cross, 200 × 1000 zł, 400 × 500 zł, 4001 × 200 zł, vouchery Lotto",
+   "purchase": true,
+   "rulesUrl": "https://www.loterialotto.pl/documents/regulamin.pdf",
+   "shops": [
+    "kolektury LOTTO",
+    "LOTTO Online"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup produkty LOTTO za min. 15 zł w jednej transakcji (kolektura, terminal samoobsługowy lub LOTTO Online), odbierz kupon promocyjny z kodem i zarejestruj kod na loterialotto.pl.",
+   "title": "„Wielka Loteria LOTTO!”",
+   "toBuy": "produkty LOTTO za min. 15 zł w jednej transakcji",
+   "url": "https://www.loterialotto.pl",
+   "verified": true,
+   "id": "lotto-wielka-loteria-2026"
   },
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
