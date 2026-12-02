@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Alert, Dimensions, FlatList, Image, Linking, Modal, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import * as Clipboard from 'expo-clipboard';
 import { useStore, uid } from '../store';
 import { colors } from '../theme';
 import { Button, CopyBox, Header, toolEmoji } from '../components/ui';
@@ -21,6 +22,8 @@ export default function Detail({ nav, id }: { nav: Nav; id: string }) {
   const [newNote, setNewNote] = useState('');
   const [editNote, setEditNote] = useState<{ id: string; text: string } | null>(null);
   const [viewPhoto, setViewPhoto] = useState<string | null>(null);
+  const [srcOpen, setSrcOpen] = useState(false);
+  const [srcCopied, setSrcCopied] = useState(false);
   if (!tip) return <Header onBack={nav.pop} />;
 
   const redo = async () => {
@@ -82,6 +85,11 @@ export default function Detail({ nav, id }: { nav: Nav; id: string }) {
     const text = editNote.text.trim();
     updateTip(tip.id, { notes: text ? notes.map((n) => (n.id === editNote.id ? { ...n, text } : n)) : notes.filter((n) => n.id !== editNote.id) });
     setEditNote(null);
+  };
+  const copySource = async () => {
+    await Clipboard.setStringAsync(tip.sourceText);
+    setSrcCopied(true);
+    setTimeout(() => setSrcCopied(false), 1800);
   };
   const noteDate = (t: number) => new Date(t).toLocaleDateString('pl-PL', { day: 'numeric', month: 'short', year: 'numeric' });
 
@@ -180,6 +188,24 @@ export default function Detail({ nav, id }: { nav: Nav; id: string }) {
             <Pressable onPress={() => Linking.openURL(tip.url!)} style={{ marginTop: 18 }}>
               <Text style={{ color: colors.muted, fontSize: 16 }}>Otwórz TikTok{tip.author ? ` (@${tip.author})` : ''} ↗</Text>
             </Pressable>
+          )}
+
+          {!!tip.sourceText.trim() && (
+            <>
+              <Text style={st.section}>OPIS I TRANSKRYPCJA</Text>
+              <View style={st.source}>
+                <Text selectable numberOfLines={srcOpen ? undefined : 8} style={st.sourceText}>{tip.sourceText}</Text>
+                <View style={st.sourceBar}>
+                  <Pressable onPress={() => setSrcOpen((v) => !v)} hitSlop={8}>
+                    <Text style={{ color: colors.primaryDark, fontWeight: '700' }}>{srcOpen ? 'Zwiń' : 'Pokaż całość'}</Text>
+                  </Pressable>
+                  <Pressable onPress={copySource} style={st.copyAll} hitSlop={8}>
+                    <Ionicons name={srcCopied ? 'checkmark' : 'copy-outline'} size={18} color={colors.primaryDark} />
+                    <Text style={{ color: colors.primaryDark, fontWeight: '700' }}>{srcCopied ? 'Skopiowano' : 'Kopiuj całość'}</Text>
+                  </Pressable>
+                </View>
+              </View>
+            </>
           )}
 
           <Text style={st.section}>NOTATKI</Text>
@@ -408,5 +434,9 @@ const st = StyleSheet.create({
   viewerCount: { position: 'absolute', top: 40, alignSelf: 'center', color: '#fff', fontSize: 15, fontWeight: '700', backgroundColor: 'rgba(0,0,0,0.5)', paddingHorizontal: 12, paddingVertical: 4, borderRadius: 12, overflow: 'hidden' },
   viewerBtn: { alignItems: 'center', gap: 4, paddingHorizontal: 10 },
   viewerTxt: { color: '#fff', fontSize: 13 },
+  source: { backgroundColor: colors.card, borderRadius: 14, padding: 14 },
+  sourceText: { color: colors.text, fontSize: 15, lineHeight: 22 },
+  sourceBar: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 12 },
+  copyAll: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.primarySoft, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
   collRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 12 },
 });
