@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:42:54+01:00",
+ "updatedAt": "2026-12-03T07:44:34+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -364,26 +364,6 @@
    "url": "https://www.chatapolska.pl/jesien-pelna-nagrod33-rusza-nowa-loteria-chaty-polskiej,3335.html",
    "verified": true,
    "id": "chata-polska"
-  },
-  {
-   "addedAt": "2026-10-30T07:39:18+01:00",
-   "end": "2026-11-11",
-   "minSpend": null,
-   "note": "18+ (16+ za zgodą opiekuna). Wymaga konta na platformie Joy i polskiego konta bankowego. Paragon fiskalny – jeden paragon na jedno zgłoszenie. Bez wzmianek o innych markach.",
-   "organizer": "Avanti / Frito Lay Poland (PepsiCo)",
-   "prizes": "5 × voucher Itaka 20 000 zł, 140 × 1000 zł, 700 × 100 zł (etapy dzienne)",
-   "purchase": true,
-   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20Biedronka%20CHEETOS%20x%20AVENGERS_FINAL.pdf",
-   "shops": [
-    "Biedronka"
-   ],
-   "start": "2026-10-29",
-   "task": "Kup jednorazowo 2 opakowania Cheetos w Biedronce i na platformie Joy odpowiedz, jakie supermoce miałby Chester w Avengers (do 300 znaków).",
-   "title": "„Graj jak superbohater z Cheetos x Avengers” – Biedronka",
-   "toBuy": "2 opakowania Cheetos (dowolne) na jednym paragonie",
-   "url": "https://www.joy-pepsico.eu/pl-pl/brands/cheetos/promotions/super-cheetos",
-   "verified": true,
-   "id": "cheetos-avengers-biedronka"
   },
   {
    "addedAt": "2026-10-28T07:37:02+01:00",
@@ -829,6 +809,26 @@
    "url": "https://www.blask.ferrerorocher.pl",
    "verified": true,
    "id": "ferrero-rocher-zloty-blask-2026"
+  },
+  {
+   "addedAt": "2026-12-03T07:44:34+01:00",
+   "end": "2026-12-23",
+   "minSpend": 35,
+   "note": "18+; zgłoszenie SMS na 4321 – koszt wg taryfy operatora; zachowaj paragon (nie można łączyć paragonów); zgłoszenia do 23.12 23:59:59; zgody marketingowe nieobowiązkowe; brak zapisu o AI.",
+   "organizer": "LOS MEJORES (dla RB Hygiene Home Poland)",
+   "prizes": "10 000 zł, 2 × robot sprzątający Bosch, 20 × karta Kaufland 400 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.wyczyscnagrody.pl/akcje/113_Regulamin.pdf",
+   "shops": [
+    "Kaufland"
+   ],
+   "start": "2026-11-26",
+   "task": "Kup produkty Finish i Vanish za min. 35 zł na jednym paragonie w Kauflandzie i wyślij SMS na nr 4321: czystosc.[nr paragonu].[odpowiedź na pytanie „Co sprawia, że święta lśnią czystością?”] – cały SMS max 160 znaków.",
+   "title": "„Święta lśniące czystością” – Finish i Vanish w Kauflandzie",
+   "toBuy": "Produkty Finish i Vanish za min. 35 zł na jednym paragonie (każde pełne 35 zł = 1 zgłoszenie)",
+   "url": "https://www.wyczyscnagrody.pl/akcje/113.html",
+   "verified": true,
+   "id": "finish-vanish-kaufland-swieta-lsniace"
   },
   {
    "addedAt": "2026-11-20T07:38:41+01:00",
@@ -1370,6 +1370,26 @@
    "url": "https://paczkalorenz.pl/loterialajkonikjunior",
    "verified": true,
    "id": "lajkonik"
+  },
+  {
+   "addedAt": "2026-12-03T07:44:34+01:00",
+   "end": "2026-12-31",
+   "minSpend": 20,
+   "note": "18+ (16+ za zgodą opiekuna); wymagane konto Joy Platform; zachowaj oryginał paragonu (jeden paragon = jedno zgłoszenie, nowe zgłoszenie = nowy paragon i nowa odpowiedź); zgoda marketingowa nieobowiązkowa; brak zapisu o AI.",
+   "organizer": "Agencja Reklamowa Avanti (dla Frito Lay Poland)",
+   "prizes": "10 × voucher Wakacje.pl 10 000 zł, 150 × e-karta Kaufland 200 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20LAY'S%20Kaufland%20XMAS_FINAL.pdf",
+   "shops": [
+    "Kaufland"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup chipsy za min. 20 zł na jednym paragonie w Kauflandzie, zaloguj się na Joy Platform i w formularzu wymyśl najbardziej absurdalną wymówkę, dlaczego świąteczne chipsy zniknęły przed Wigilią (do 300 znaków). Podaj nr paragonu i nr kasy.",
+   "title": "„Chrupnij sobie prezent” – Lay's, Cheetos, Doritos i Star w Kauflandzie",
+   "toBuy": "Produkty Lay's, Cheetos, Doritos lub Star za min. 20 zł na jednym paragonie (sklep stacjonarny)",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/chrupnij-prezent",
+   "verified": true,
+   "id": "lays-kaufland-chrupnij-prezent"
   },
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -1987,26 +2007,6 @@
    "id": "omasta-swidnica"
   },
   {
-   "addedAt": "2026-11-01T07:50:00+01:00",
-   "end": "2026-11-11",
-   "minSpend": null,
-   "note": "18+; tylko oponeo.pl; zwrot zakupu = utrata nagrody.",
-   "organizer": "Oponeo.pl",
-   "prizes": "E-karty Morele: 5 × 1500 zł, 10 × 1000 zł, 25 × 500 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.oponeo.pl/ndcr/files/campaign/Regulamin-1348.pdf",
-   "shops": [
-    "Oponeo"
-   ],
-   "start": "2026-10-14",
-   "task": "Kup w Oponeo komplet 4 opon Bridgestone Blizzak 6 (min. 17\") i napisz, dokąd zabierzesz bliskich tej zimy (min. 160 znaków).",
-   "title": "Bridgestone Blizzak 6 w Oponeo",
-   "toBuy": "4 opony Bridgestone Blizzak 6, min. 17\", w jednej transakcji",
-   "url": "https://www.oponeo.pl/konkurs-bridgestone",
-   "verified": true,
-   "id": "oponeo-bridgestone-blizzak"
-  },
-  {
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2224,21 +2224,6 @@
    "id": "portalkryminalny-lowca-potworow"
   },
   {
-   "addedAt": "2026-10-31T07:41:10+01:00",
-   "end": "2026-11-11",
-   "note": "Formularz na stronie (imię, nazwisko, e-mail, telefon, adres). Bez publikacji w social media.",
-   "organizer": "portalkryminalny.pl",
-   "prizes": "10 egzemplarzy powieści „Po strzelbie” (Media Rodzina)",
-   "purchase": false,
-   "rulesUrl": "https://portalkryminalny.pl/podstrona/konkursowy-savoir-vivre",
-   "start": null,
-   "task": "Odpowiedz w formularzu na pytanie: przy jakim znanym polskim filmie Dariusz Gizak był konsultantem scenariusza i produkcji?",
-   "title": "portalkryminalny.pl – „Po strzelbie”",
-   "url": "https://portalkryminalny.pl/konkursy/w-toku/konkurs-po-strzelbie",
-   "verified": true,
-   "id": "portalkryminalny-po-strzelbie"
-  },
-  {
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2026-11-19",
    "note": "Formularz na stronie (imię, nazwisko, e-mail, telefon, adres). Bez publikacji w social media.",
@@ -2426,46 +2411,6 @@
    "url": "https://www.rmf.fm/r/mediaexpert-pogotowie-prezentowe.html",
    "verified": true,
    "id": "rmf-mediaexpert-pogotowie-prezentowe"
-  },
-  {
-   "addedAt": "2026-11-05T07:39:05+01:00",
-   "end": "2026-11-11",
-   "minSpend": null,
-   "note": "18+; wymagany Klub Rossmann i aplikacja Rossmann PL; zakaz odpowiedzi generowanych przez AI; licencja dla Rossmanna na odpowiedź.",
-   "organizer": "Rossmann Supermarkety Drogeryjne Polska (fundator: Unilever)",
-   "prizes": "3 × Dyson V8 Cyclone, 25 × Clean Box Cif + klapki Kubota, 100 × e-karta Rossmann 50 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-sprzatnij-nagrody-w-swoim-stylu%E2%80%9D-1565014287011848192.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-10-29",
-   "task": "Kup produkt Cif z listy akcji w Rossmannie z kartą Klubu Rossmann, potem w aplikacji Rossmann PL odpowiedz na pytanie: „Każdy ma swój sposób na sprzątanie. Jaki jest Twój styl i jak pomaga Ci w nim Cif?”",
-   "title": "Misja Zakupowa „Sprzątnij nagrody w swoim stylu” – Cif w Rossmannie",
-   "toBuy": "dowolny produkt Cif z listy akcji (sklep stacjonarny lub online, zarejestrowany na kartę Klubu Rossmann)",
-   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-sprzatnij-nagrody-w-swoim-stylu%E2%80%9D-1565014287011848192.pdf",
-   "verified": true,
-   "id": "rossmann-cif-misja-zakupowa"
-  },
-  {
-   "addedAt": "2026-11-08T07:40:33+01:00",
-   "end": "2026-11-11",
-   "minSpend": null,
-   "note": "18+, wymagany Klub Rossmann i aplikacja Rossmann PL (zgłoszenie w aplikacji, do 11.11 23:59). Odpowiedź musi być własna.",
-   "organizer": "Rossmann Supermarkety Drogeryjne Polska Sp. z o.o.",
-   "prizes": "5× oczyszczacz powietrza Philips, 100× karta Rossmann 50 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-zaopiekuj-swoje-zeby-z-pasta-elmex%E2%80%8B%E2%80%9D-1567159198339342336.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-05",
-   "task": "Kup 2 produkty Elmex z puli akcji na kartę Klubu Rossmann i odpowiedz w aplikacji Rossmann PL na pytanie „Jaki jest Twój sekret zdrowego uśmiechu?”.",
-   "title": "Misja Zakupowa „Zaopiekuj swoje zęby z Elmex” – Rossmann",
-   "toBuy": "2 produkty Elmex z puli misji (sklep stacjonarny lub online, na jedną kartę Klubu Rossmann)",
-   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-zaopiekuj-swoje-zeby-z-pasta-elmex%E2%80%8B%E2%80%9D-1567159198339342336.pdf",
-   "verified": true,
-   "id": "rossmann-elmex-misja-zakupowa"
   },
   {
    "addedAt": "2026-11-07T07:39:50+01:00",
