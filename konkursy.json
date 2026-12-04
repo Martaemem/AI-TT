@@ -1,7 +1,8 @@
 {
- "updatedAt": "2026-12-03T07:44:34+01:00",
+ "updatedAt": "2026-12-04T07:42:10+01:00",
  "contests": [
   {
+   "id": "actimel-minecraft",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2027-04-30",
    "minSpend": null,
@@ -16,10 +17,10 @@
    "title": "Loteria „Actimel x Minecraft”",
    "toBuy": "1 dowolny produkt Actimel",
    "url": "https://loteriaactimel.pl/",
-   "verified": true,
-   "id": "actimel-minecraft"
+   "verified": true
   },
   {
+   "id": "ad-infinitum-vii",
    "addedAt": "2026-11-23T07:45:05+01:00",
    "end": "2026-12-06",
    "note": "18+. ZAKAZ AI – prace z użyciem AI są odrzucane, w mailu oświadczenie, że tekst powstał bez AI. W mailu: imię, nazwisko, adres, data urodzenia, telefon. Termin do 23:59. Jedna praca na osobę.",
@@ -31,10 +32,10 @@
    "task": "Napisz jedno niepublikowane opowiadanie science fiction (także cyberpunk, steampunk, weird fiction itp.) do 20 000 znaków ze spacjami i wyślij jako PDF mailem na konkursadinfinitum@gmail.com (temat: „Konkurs Ad Infinitum 7”).",
    "title": "VII Ogólnopolski Konkurs na Opowiadanie Fantastycznonaukowe „Ad Infinitum”",
    "url": "https://pokis.pl/aktualnosci/1677-vii-edycja-ogolnopolskiego-konkursu-na-opowiadanie-fantastycznonaukowe-ad-infinitum",
-   "verified": true,
-   "id": "ad-infinitum-vii"
+   "verified": true
   },
   {
+   "id": "arhelan-35",
    "end": "2026-11-29",
    "minSpend": 50,
    "note": "18+. Jeden kod za każde 50 zł, dodatkowy kod z kartą lub aplikacją Arhelan. Max 5 zgłoszeń dziennie. Zachowaj paragon.",
@@ -50,10 +51,10 @@
    "title": "Loteria urodzinowa – 35 lat Arhelan",
    "toBuy": "Zakupy za min. 50 zł z min. 1 produktem oznaczonym logo loterii",
    "url": "https://www.loteria.arhelan.pl/",
-   "verified": true,
-   "id": "arhelan-35"
+   "verified": true
   },
   {
+   "id": "ariel-kaufland-garderoba",
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-23",
    "minSpend": 50,
@@ -70,10 +71,10 @@
    "title": "„Kup i odśwież swoją garderobę” – Ariel w Kauflandzie",
    "toBuy": "produkty Ariel (proszek, kapsułki, płyn) za łącznie min. 50 zł",
    "url": "https://www.everydayme.pl/konkursy/garderoba",
-   "verified": true,
-   "id": "ariel-kaufland-garderoba"
+   "verified": true
   },
   {
+   "id": "astrid-lindgren-vii",
    "addedAt": "2026-11-23T07:45:05+01:00",
    "end": "2026-11-30",
    "note": "18+. ZAKAZ AI – tekst musi powstać bez narzędzi sztucznej inteligencji. Tylko pocztą (decyduje data stempla), 3 wydruki, Arial/Times 11–12 pt, dane w zaklejonej kopercie z godłem. Kategorie: do 6, 6–10, 10–14 lat. Organizator ma prawo pierwodruku.",
@@ -85,10 +86,10 @@
    "task": "Napisz niepublikowaną prozę dla dzieci lub młodzieży (baśń, opowiadanie, powieść, zbiór) o współczesnej tematyce – 1–8 arkuszy wydawniczych (1 arkusz = 22 strony po 1800 znaków) – i wyślij pocztą w 3 egzemplarzach pod godłem.",
    "title": "VII Konkurs Literacki im. Astrid Lindgren na współczesną książkę dla dzieci i młodzieży",
    "url": "https://calapolskaczytadzieciom.pl/konkurs-astrid-lindgren/",
-   "verified": true,
-   "id": "astrid-lindgren-vii"
+   "verified": true
   },
   {
+   "id": "bakoma-dino-relaks",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-11-15",
    "minSpend": null,
@@ -105,10 +106,10 @@
    "title": "„Rozpłyń się w przyjemności z Bakomą” – Dino",
    "toBuy": "2 dowolne produkty Bakoma",
    "url": "https://konkursbakoma.pl/",
-   "verified": true,
-   "id": "bakoma-dino-relaks"
+   "verified": true
   },
   {
+   "id": "bakoma-ksw-dolacz-do-walki",
    "addedAt": "2026-11-28T07:44:00+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -123,10 +124,10 @@
    "title": "Konkurs „Bakoma x KSW” – Dołącz do walki",
    "toBuy": "min. 2 produkty Bakoma z limitowanej edycji KSW na jednym paragonie",
    "url": "https://www.dolaczdowalki.pl",
-   "verified": true,
-   "id": "bakoma-ksw-dolacz-do-walki"
+   "verified": true
   },
   {
+   "id": "balcerzak-wozi-na-pokuszenie",
    "addedAt": "2026-11-24T08:30:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -141,10 +142,10 @@
    "title": "Loteria „Balcerzak wozi na pokuszenie”",
    "toBuy": "wędlina plastrowana lub kiełbaski Balcerzak w opakowaniu z etykietą promocyjną (Kindziuk = 4 losy, wybrane pieczone = 2 losy)",
    "url": "https://loteria.balcerzak.pl",
-   "verified": true,
-   "id": "balcerzak-wozi-na-pokuszenie"
+   "verified": true
   },
   {
+   "id": "beskidzkie",
    "end": "2026-12-23",
    "minSpend": null,
    "note": "18+; zachowaj oryginalny paragon; jeden paragon = jedno zgłoszenie; maks. 2 nagrody natychmiastowe na osobę.",
@@ -158,10 +159,10 @@
    "title": "Loteria Beskidzkie „CHRUPomania”",
    "toBuy": "2 produkty promocyjne Beskidzkie Przekąski na jednym paragonie",
    "url": "https://chrupomania.pl/",
-   "verified": true,
-   "id": "beskidzkie"
+   "verified": true
   },
   {
+   "id": "black-decker-disney-world",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-12-27",
    "minSpend": null,
@@ -176,10 +177,10 @@
    "title": "Loteria BLACK+DECKER – wakacje w Disney World",
    "toBuy": "1 produkt BLACK+DECKER (bez akcesoriów, baterii i części zamiennych)",
    "url": "https://www.mensura.pl/loteria-black-decker-disney-world",
-   "verified": true,
-   "id": "black-decker-disney-world"
+   "verified": true
   },
   {
+   "id": "black-viking-volvo",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-11-28",
    "minSpend": null,
@@ -196,10 +197,10 @@
    "title": "Loteria „Black VIKING” – Volvo XC40",
    "toBuy": "dieta pudełkowa Kuchni Vikinga (min. 5 dni, by brać udział w losowaniach)",
    "url": "https://blackviking.kuchniavikinga.pl/",
-   "verified": true,
-   "id": "black-viking-volvo"
+   "verified": true
   },
   {
+   "id": "blix-swiateczna-loteria",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-12-21",
    "note": "18+; zgłoszenie tylko w aplikacji Blix (formularz raz); codzienny los po zalogowaniu; brak obowiązkowej zgody marketingowej; formularz odbioru nagrody natychmiastowej do 31.12.2026.",
@@ -211,10 +212,10 @@
    "task": "Zainstaluj aplikację Blix, w widoku loterii wypełnij jednorazowo formularz (e-mail, telefon), potem codziennie odbieraj los i kręć kołem.",
    "title": "Loteria „ŚWIĄTECZNA Blix”",
    "url": "https://www.smolar.pl/loteria-blix",
-   "verified": true,
-   "id": "blix-swiateczna-loteria"
+   "verified": true
   },
   {
+   "id": "bobovita-biedronka",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-11-21",
    "minSpend": null,
@@ -231,10 +232,10 @@
    "title": "Loteria „BoboVita w Biedronce”",
    "toBuy": "min. 4 produkty BoboVita na jednym paragonie",
    "url": "https://loteriawbiedronce.bobovita.pl/",
-   "verified": true,
-   "id": "bobovita-biedronka"
+   "verified": true
   },
   {
+   "id": "bonduelle",
    "end": "2026-11-16",
    "minSpend": null,
    "note": "18+; jeden paragon = jedno zgłoszenie; nagrody godzinowe – zgłaszaj w godz. 8:00–20:00.",
@@ -248,10 +249,10 @@
    "title": "„Postaw na dobre chwile” – Bonduelle",
    "toBuy": "Min. 2 produkty Bonduelle na jednym paragonie",
    "url": "https://wygraj.bonduelle.pl/",
-   "verified": true,
-   "id": "bonduelle"
+   "verified": true
   },
   {
+   "id": "bp-stacja-z-nagrodami",
    "addedAt": "2026-11-16T07:40:11+01:00",
    "end": "2026-12-15",
    "minSpend": 20,
@@ -268,10 +269,10 @@
    "title": "„BP stacja z nagrodami” – konkurs na stacjach BP",
    "toBuy": "Dowolne zakupy za min. 20 zł w jednej transakcji (bez alkoholu, papierosów, leków, doładowań), płatność Mastercard + skan BPme",
    "url": "https://www.bpstacjaznagrodami.pl/",
-   "verified": true,
-   "id": "bp-stacja-z-nagrodami"
+   "verified": true
   },
   {
+   "id": "bps-badzcie-pewni-swego",
    "addedAt": "2026-11-30T07:44:43+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -288,10 +289,10 @@
    "title": "Loteria „Bądźcie pewni swego!” – Banki Spółdzielcze",
    "toBuy": "umowa na produkt bankowy: konto z kartą, karta kredytowa, kredyt gotówkowy ≥10 000 zł lub kredyt hipoteczny ≥100 000 zł",
    "url": "https://www.loteria.mojbank.pl",
-   "verified": true,
-   "id": "bps-badzcie-pewni-swego"
+   "verified": true
   },
   {
+   "id": "braun-media-expert-f1",
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -308,10 +309,10 @@
    "title": "Braun w Media Expert – bilety na Audi Revolut F1 Team",
    "toBuy": "1 wybrana golarka lub trymer Braun (lista EAN na stronie)",
    "url": "https://www.everydayme.pl/konkursy/braun-mediaexpert-2026",
-   "verified": true,
-   "id": "braun-media-expert-f1"
+   "verified": true
   },
   {
+   "id": "ceramikker-turbo-loteria-2",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-12-21",
    "minSpend": 100,
@@ -328,10 +329,10 @@
    "title": "„Turbo Loteria 2.0” – Ceramikker",
    "toBuy": "produkty Ceramikker za łącznie min. 100 zł (bez kosztów dostawy) – jedno lub kilka zamówień",
    "url": "https://ceramikker.pl/turbo-loteria2/",
-   "verified": true,
-   "id": "ceramikker-turbo-loteria-2"
+   "verified": true
   },
   {
+   "id": "cewe-photo-award-2027",
    "addedAt": "2026-11-26T08:10:12+01:00",
    "end": "2027-05-31",
    "note": "Udział bezpłatny, zgłoszenie przez portal (bez mediów społecznościowych). Konkurs międzynarodowy. Przed wysłaniem przeczytaj warunki uczestnictwa na portalu (wiek, licencja, zasady dot. AI).",
@@ -343,10 +344,10 @@
    "task": "Prześlij do 100 własnych zdjęć w 10 kategoriach (m.in. natura, krajobraz, ludzie, podróże, architektura) przez konto na portalu konkursowym.",
    "title": "CEWE Photo Award 2027",
    "url": "https://konkurs.cewe.pl/cewephotoaward2027/pl_pl/",
-   "verified": true,
-   "id": "cewe-photo-award-2027"
+   "verified": true
   },
   {
+   "id": "chata-polska",
    "end": "2026-12-13",
    "minSpend": 30,
    "note": "18+. Do 30 zł nie wlicza się alkoholu (poza piwem), tytoniu, leków ani mleka dla niemowląt. Trzeba pojechać do sklepu (urna). Jedna nagroda na osobę.",
@@ -362,10 +363,10 @@
    "title": "Jesienna loteria Chata Polska",
    "toBuy": "Zakupy za min. 30 zł na jednym paragonie (do nagród głównych – z min. 1 produktem Partnera akcji)",
    "url": "https://www.chatapolska.pl/jesien-pelna-nagrod33-rusza-nowa-loteria-chaty-polskiej,3335.html",
-   "verified": true,
-   "id": "chata-polska"
+   "verified": true
   },
   {
+   "id": "cirio-gotowanie",
    "addedAt": "2026-10-28T07:37:02+01:00",
    "end": "2026-12-02",
    "minSpend": null,
@@ -380,10 +381,10 @@
    "title": "„Zamień gotowanie w wygrywanie z Cirio”",
    "toBuy": "Min. 1 dowolny produkt marki Cirio (sklep stacjonarny lub internetowy w Polsce)",
    "url": "https://www.konkurscirio.pl/",
-   "verified": true,
-   "id": "cirio-gotowanie"
+   "verified": true
   },
   {
+   "id": "clinex-wyzwanie-czystosci",
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-12-31",
    "note": "18+; zakaz AI; udział bezpłatny, ale w filmie musi być produkt Clinex Professional; wymagane konto na platformie; filmy trafiają do galerii na stronie organizatora; licencja wyłączna dla laureatów.",
@@ -395,10 +396,10 @@
    "task": "Nagraj krótki film, jak sprzątasz z produktem Clinex Professional (miejsce, sposób użycia, efekt), i wgraj go na platformie konkursowej.",
    "title": "„Wyzwanie Czystości” – Clinex Professional",
    "url": "https://konkurs.clinex.com.pl/",
-   "verified": true,
-   "id": "clinex-wyzwanie-czystosci"
+   "verified": true
   },
   {
+   "id": "coca-cola-biedronka-magia-swiat",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -415,10 +416,30 @@
    "title": "„Zadbaj o magię świąt” – Coca-Cola w Biedronce",
    "toBuy": "Min. 1 napój: Coca-Cola, Sprite, Fanta, FuzeTea, Kinley lub Cappy",
    "url": "https://zadbajomagie.pl/",
-   "verified": true,
-   "id": "coca-cola-biedronka-magia-swiat"
+   "verified": true
   },
   {
+   "id": "coca-cola-lidl-odkryj-magie-swiat",
+   "addedAt": "2026-12-04T07:42:10+01:00",
+   "end": "2026-12-30",
+   "minSpend": null,
+   "note": "18+; tylko sklepy stacjonarne Lidl; zgłoszenia do 30.12 do godz. 12:00; trzeba założyć darmowe konto na coca-cola.com; zachowaj oryginał paragonu (lub e-paragon w Lidl Plus).",
+   "organizer": "Albedo Marketing (dla Coca-Cola HBC Polska)",
+   "prizes": "Nagroda główna o wartości ok. 112 840 zł (m.in. voucher wakacyjny 20 000 zł, bony Lidl 10 000 zł), 5 projektorów Samsung, 5 Nintendo Switch 2, 150 bonów Lidl po 200 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.coca-cola.com/content/dam/onexp/pl/pl/poland-campaigns-2026/lidl-xmas-2026/regulamin_loterii_odkryj_magie_swiat_lidl.pdf",
+   "shops": [
+    "Lidl"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup w Lidlu co najmniej 2 napoje Coca-Cola, Sprite, Fanta lub Kinley na jednym paragonie i zgłoś paragon (numer, data, zdjęcie) w formularzu po zalogowaniu na coca-cola.com.",
+   "title": "Loteria „Odkryj magię Świąt” – Coca-Cola w Lidlu",
+   "toBuy": "2 napoje Coca-Cola / Coca-Cola Zero / Sprite / Fanta / Kinley (dowolna pojemność) na jednym paragonie",
+   "url": "https://www.coca-cola.com/pl/pl/offerings/loteria-lidl",
+   "verified": true
+  },
+  {
+   "id": "coca-cola-swietuj-arlamow",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2027-01-11",
    "minSpend": null,
@@ -433,10 +454,10 @@
    "title": "Loteria „Świętuj z Coca-Cola” – pobyt w Arłamowie",
    "toBuy": "1 napój promocyjny z kodem (Coca-Cola, Fanta, Sprite, Kinley, Cappy, Fuzetea)",
    "url": "https://www.coca-cola.com/pl/pl/offerings/christmas/ncp",
-   "verified": true,
-   "id": "coca-cola-swietuj-arlamow"
+   "verified": true
   },
   {
+   "id": "coccolino-kaufland-mis",
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-16",
    "minSpend": null,
@@ -453,10 +474,10 @@
    "title": "„Przytul się do wygranej z misiem!” – Coccolino w Kauflandzie",
    "toBuy": "min. 2 produkty do płukania Coccolino w jednym zakupie",
    "url": "https://www.promocjeunilever.pl/coccolino",
-   "verified": true,
-   "id": "coccolino-kaufland-mis"
+   "verified": true
   },
   {
+   "id": "corega-jesien",
    "end": "2026-11-30",
    "minSpend": null,
    "note": "18+. Jeden paragon to jedno zgłoszenie. Zachowaj oryginał paragonu do zakończenia reklamacji.",
@@ -470,10 +491,10 @@
    "title": "„Smak jesieni z Corega”",
    "toBuy": "1 dowolny produkt Corega",
    "url": "https://www.smakjesienizcorega.pl/",
-   "verified": true,
-   "id": "corega-jesien"
+   "verified": true
   },
   {
+   "id": "dacia-road-to-brussels",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-12-07",
    "note": "18+; zgłoszenia do 7.12 godz. 11:59; tekst NIE może być wygenerowany przez AI; 1 zgłoszenie na osobę; potrzebny ważny dowód/paszport; dojazd do Warszawy we własnym zakresie.",
@@ -485,10 +506,10 @@
    "task": "W formularzu na stronie Dacii napisz, dlaczego Ty i wybrana osoba powinniście pojechać z Dacią do Brukseli na Brussels Motor Show (max 500 znaków ze spacjami).",
    "title": "„Dacia – Road to Brussels”",
    "url": "https://www.dacia.pl/kampania/road-to-brussels.html",
-   "verified": true,
-   "id": "dacia-road-to-brussels"
+   "verified": true
   },
   {
+   "id": "dafi-homo-complicatus",
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-21",
    "note": "18+; udział darmowy; tygodniowe etapy (zgłoszenie liczy się tylko w swoim tygodniu); praca musi być własna i oryginalna; licencja niewyłączna z prawem publikacji; social media niewymagane.",
@@ -500,10 +521,10 @@
    "task": "Opisz w formularzu swój dziwny, niepraktyczny lub przesadnie skomplikowany nawyk albo rytuał, choć istnieje prostsze rozwiązanie. Regulamin nie podaje limitu znaków.",
    "title": "„Wielki Atlas Homo complicatus” – Dafi",
    "url": "https://homocomplicatus.pl/",
-   "verified": true,
-   "id": "dafi-homo-complicatus"
+   "verified": true
   },
   {
+   "id": "davidoff-monako",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2027-01-03",
    "minSpend": null,
@@ -518,10 +539,10 @@
    "title": "Loteria Davidoff – „Wygraj wyjazd do Monako”",
    "toBuy": "Dowolna kawa Davidoff (opakowanie)",
    "url": "https://loteriadavidoff.pl/",
-   "verified": true,
-   "id": "davidoff-monako"
+   "verified": true
   },
   {
+   "id": "dawaj-czasy-gorny-slask-2026",
    "addedAt": "2026-11-25T07:57:47+01:00",
    "end": "2026-11-30",
    "note": "18+ (uczniowie szkół średnich za zgodą rodzica); bezpłatny; zgłoszenie e-mailem na kancelaria@instytutstratwojennych.pl z kartą zgłoszenia (zał. 1), pocztą lub osobiście – liczy się data wpływu; zakaz AI; laureat przenosi autorskie prawa majątkowe; wyniki do 22.12.2026.",
@@ -533,10 +554,10 @@
    "task": "Przygotuj własną pracę pisemną (esej, reportaż lub opowiadanie), film albo nagranie audio o stratach Twojej rodziny lub lokalnej społeczności na Górnym Śląsku spowodowanych przez Armię Czerwoną w latach 1945–1947. Brak limitu długości tekstu.",
    "title": "Konkurs „Dawaj czasy!” – Górny Śląsk",
    "url": "https://deportacje45.pl/article/417/konkurs",
-   "verified": true,
-   "id": "dawaj-czasy-gorny-slask-2026"
+   "verified": true
   },
   {
+   "id": "dawtona-wielka-loteria",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2027-03-28",
    "minSpend": null,
@@ -551,10 +572,10 @@
    "title": "Wielka loteria Dawtona",
    "toBuy": "Min. 3 produkty Dawtona na jednym paragonie",
    "url": "https://loteriadawtona.pl/",
-   "verified": true,
-   "id": "dawtona-wielka-loteria"
+   "verified": true
   },
   {
+   "id": "delikatesy-centrum-deszcz",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2026-11-18",
    "minSpend": 49,
@@ -571,29 +592,10 @@
    "title": "„Jesienny deszcz świątecznych prezentów” – Delikatesy Centrum",
    "toBuy": "Zakupy z kartą Delikarta (zdrAPPka za każde 49 zł)",
    "url": "https://www.delikatesy.pl/loteria",
-   "verified": true,
-   "id": "delikatesy-centrum-deszcz"
+   "verified": true
   },
   {
-   "end": "2026-11-12",
-   "minSpend": 15,
-   "note": "18+; jeden paragon = jedno zgłoszenie; jedna nagroda na osobę.",
-   "organizer": "Unilever",
-   "prizes": "Citroën C3, 320 × bon Dino 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://promocjaunilever.pl/wp-content/themes/Intermarche/img/Unilever_Konkurs_KIerunek_Dobry_Smak_Dino.pdf",
-   "shops": [
-    "Dino"
-   ],
-   "start": "2026-10-12",
-   "task": "Kup w Dino produkty Knorr, Hellmann’s, Amino, Tortex lub Namdong za min. 15 zł i dokończ zdanie „Każda podróż smakuje lepiej, gdy…” (maks. 600 znaków).",
-   "title": "„Kierunek dobry smak” – Dino",
-   "toBuy": "Knorr, Hellmann’s, Amino, Tortex lub Namdong",
-   "url": "https://promocjaunilever.pl/",
-   "verified": true,
-   "id": "dino-dobry-smak"
-  },
-  {
+   "id": "doritos-loaded",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-12-13",
    "minSpend": null,
@@ -608,10 +610,10 @@
    "title": "„Doritos Loaded – pokaż swój przepis i wygrywaj”",
    "toBuy": "min. 1 produkt Doritos",
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/doritos/promotions/doritos-loaded",
-   "verified": true,
-   "id": "doritos-loaded"
+   "verified": true
   },
   {
+   "id": "dulux-easycare-psb",
    "addedAt": "2026-11-15T07:42:09+01:00",
    "end": "2026-12-13",
    "minSpend": 200,
@@ -628,10 +630,10 @@
    "title": "„Stwórz pokój marzeń z Dulux EasyCare i PSB”",
    "toBuy": "Emulsje Dulux EasyCare (kolorowe) za min. 200 zł w jednym zakupie",
    "url": "https://www.psb.pokojmarzendulux.pl/",
-   "verified": true,
-   "id": "dulux-easycare-psb"
+   "verified": true
   },
   {
+   "id": "dumle-zabka-buy2-share",
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2026-11-24",
    "minSpend": null,
@@ -648,10 +650,10 @@
    "title": "„Buy 2 & Share. Win Together” – Dumle w Żabce",
    "toBuy": "2 produkty Dumle (1 lub 2 transakcje, ze skanem Żappki)",
    "url": "https://dumle.pl/",
-   "verified": true,
-   "id": "dumle-zabka-buy2-share"
+   "verified": true
   },
   {
+   "id": "duracell-skanuj-wygraj-2026",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -666,30 +668,10 @@
    "title": "Duracell „Skanuj i wygraj 2026” – El Clásico w Madrycie",
    "toBuy": "dowolny produkt Duracell",
    "url": "https://duracellscanwin.com/pl-pl",
-   "verified": true,
-   "id": "duracell-skanuj-wygraj-2026"
+   "verified": true
   },
   {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-12",
-   "minSpend": null,
-   "note": "18+; zakup tylko 4–10.11 z aplikacją Żappka (bez Żabka Nano); rejestracja do 12.11; wyniki 16.11.",
-   "organizer": "Studio REC",
-   "prizes": "iPhone 18 Pro 512 GB, 30 × 500 zł",
-   "purchase": true,
-   "rulesUrl": "https://piwoeb.pl/pdf/regulamin.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup piwo EB w Żabce ze skanem Żappki, a potem na piwoeb.pl wpisz kod i opisz, ile smaków ma Twój charakter (do 600 znaków).",
-   "title": "„EB – charakter ma wiele smaków” – Żabka",
-   "toBuy": "1 piwo EB z listy promocyjnej (każda puszka/butelka = 1 kod)",
-   "url": "https://piwoeb.pl/",
-   "verified": true,
-   "id": "eb-charakter-zabka"
-  },
-  {
+   "id": "elseve-super-pharm-rytual",
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2026-11-20",
    "minSpend": null,
@@ -706,10 +688,10 @@
    "title": "„Odkryj swój rytuał Elseve” – Super-Pharm",
    "toBuy": "2 produkty Elseve naraz, w tym min. 1 maska, serum lub olejek",
    "url": "https://lorealeventy-pl.beauty-campaigns.com/konkurs-odkryj-swoj-rytual-elseve",
-   "verified": true,
-   "id": "elseve-super-pharm-rytual"
+   "verified": true
   },
   {
+   "id": "esej-demokracja",
    "end": "2027-05-10",
    "note": "Zakaz tekstów generowanych przez AI (wolno tylko do pisowni/formatowania). Jeden tekst na osobę. Dwa pliki PDF: esej z godłem + dane autora.",
    "organizer": "Fundacja na Rzecz Myślenia im. Barbary Skargi",
@@ -720,10 +702,10 @@
    "task": "Napisz niepublikowany esej filozoficzny po polsku „Dlaczego demokracja?” (2–8 arkuszy, czyli 80–320 tys. znaków) i wyślij anonimowo z godłem na konkurs@barbaraskarga.org.",
    "title": "Esej filozoficzny „Dlaczego demokracja?”",
    "url": "https://barbaraskarga.org/content/ogloszenie_konkursu/fundacja-na-rzecz-myslenia-im-barbary-skargi-oglasza-konkurs-na-esej",
-   "verified": true,
-   "id": "esej-demokracja"
+   "verified": true
   },
   {
+   "id": "essenherb-hebe",
    "end": "2026-11-20",
    "minSpend": 69.99,
    "note": "18+; tylko jedno zgłoszenie na osobę; paragon do jednorazowego użycia.",
@@ -739,10 +721,10 @@
    "title": "Essenherb w Hebe – „Obudź energię swojej skóry”",
    "toBuy": "Kosmetyki Essenherb",
    "url": "https://www.essenherb.pl/",
-   "verified": true,
-   "id": "essenherb-hebe"
+   "verified": true
   },
   {
+   "id": "fa-schauma",
    "end": "2026-11-28",
    "minSpend": null,
    "note": "18+. Jeden paragon to jedno zgłoszenie. Zachowaj oryginał paragonu. Max 3 nagrody na gospodarstwo domowe.",
@@ -756,10 +738,25 @@
    "title": "„Wygraj wakacje marzeń!” – Fa, Schauma, Palette",
    "toBuy": "Min. 2 produkty Fa, Schauma lub Palette na jednym paragonie",
    "url": "https://www.wygrajwakacjemarzen.pl/",
-   "verified": true,
-   "id": "fa-schauma"
+   "verified": true
   },
   {
+   "id": "fairtrade-kalendarz-adwentowy-2026",
+   "addedAt": "2026-12-04T07:42:10+01:00",
+   "end": "2026-12-24",
+   "note": "18+; zasady potwierdzone na oficjalnej stronie Fairtrade – zakup niewymagany; wszystkie poprawne odpowiedzi biorą udział w losowaniu nagrody głównej. Przed wysłaniem rzuć okiem na zgody w formularzu (regulaminu nie udało się dziś otworzyć).",
+   "organizer": "Nofsza (dla Fairtrade Polska)",
+   "prizes": "Codziennie 3 zestawy produktów Fairtrade (72 łącznie); nagroda główna: ekspres Philips LatteGo + 4 kg kawy",
+   "purchase": false,
+   "rulesUrl": "https://fairtrade-advent.org/pl/regulamin-loterii",
+   "start": "2026-12-01",
+   "task": "Codziennie od 1 do 24 grudnia otwórz okienko kalendarza na fairtrade-advent.org, odpowiedz poprawnie na pytanie dnia i wyślij formularz kontaktowy (1 odpowiedź dziennie).",
+   "title": "Loteria „Kalendarz Adwentowy Fairtrade 2026”",
+   "url": "https://fairtrade-advent.org/pl",
+   "verified": true
+  },
+  {
+   "id": "fanta-meals-2026",
    "addedAt": "2026-11-11T07:43:55+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -774,10 +771,10 @@
    "title": "Loteria „Fanta Meals” 2026",
    "toBuy": "1 butelka lub puszka promocyjnej Fanty (Orange, Orange Zero, Shokata Zero, Lemon Zero, Apple-Cherry) z kodem",
    "url": "https://www.coca-cola.com/pl/pl/offerings/fanta-meals",
-   "verified": true,
-   "id": "fanta-meals-2026"
+   "verified": true
   },
   {
+   "id": "fantazje-zielonogorskie-2027",
    "addedAt": "2026-11-07T07:39:50+01:00",
    "end": "2027-02-28",
    "note": "Udział bez opłat; tekst niepublikowany i nienagradzany; 1 utwór na osobę; plik doc/rtf/odt/pdf; licencja na antologię i promocję; adres e-mail na stronie konkursu.",
@@ -789,10 +786,10 @@
    "task": "Napisz opowiadanie fantastyczne związane z Zieloną Górą (przeszłość, teraźniejszość lub przyszłość), temat przewodni „Dziki Zachód”, do 30 000 znaków ze spacjami, i wyślij mailem.",
    "title": "Konkurs literacki „Fantazje Zielonogórskie” (XVII edycja)",
    "url": "https://fantazje.adastra.zgora.pl/",
-   "verified": true,
-   "id": "fantazje-zielonogorskie-2027"
+   "verified": true
   },
   {
+   "id": "ferrero-rocher-zloty-blask-2026",
    "addedAt": "2026-11-26T08:10:12+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -807,10 +804,10 @@
    "title": "Loteria „Dodaj Świętom złotego blasku Ferrero Rocher”",
    "toBuy": "min. 1 produkt promocyjny Ferrero Rocher (np. Ferrero Rocher, Golden Stars Mix, Ferrero Collection)",
    "url": "https://www.blask.ferrerorocher.pl",
-   "verified": true,
-   "id": "ferrero-rocher-zloty-blask-2026"
+   "verified": true
   },
   {
+   "id": "finish-vanish-kaufland-swieta-lsniace",
    "addedAt": "2026-12-03T07:44:34+01:00",
    "end": "2026-12-23",
    "minSpend": 35,
@@ -827,10 +824,10 @@
    "title": "„Święta lśniące czystością” – Finish i Vanish w Kauflandzie",
    "toBuy": "Produkty Finish i Vanish za min. 35 zł na jednym paragonie (każde pełne 35 zł = 1 zgłoszenie)",
    "url": "https://www.wyczyscnagrody.pl/akcje/113.html",
-   "verified": true,
-   "id": "finish-vanish-kaufland-swieta-lsniace"
+   "verified": true
   },
   {
+   "id": "frisco-zyczenia-warte-spelnienia",
    "addedAt": "2026-11-20T07:38:41+01:00",
    "end": "2027-01-17",
    "minSpend": null,
@@ -847,10 +844,10 @@
    "title": "„Życzenia warte spełnienia” – konkurs świąteczny Frisco",
    "toBuy": "Dowolne produkty z badge’em konkursowym na frisco.pl",
    "url": "https://www.frisco.pl/swiateczne-zakupy",
-   "verified": true,
-   "id": "frisco-zyczenia-warte-spelnienia"
+   "verified": true
   },
   {
+   "id": "g3ferrari-kulinarne-wyzwanie-3",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2027-01-15",
    "minSpend": null,
@@ -869,10 +866,10 @@
    "title": "„Kulinarne Wyzwanie Mistrza 3” – G3 Ferrari",
    "toBuy": "1 produkt G3 Ferrari z listy (piec do pizzy, mikser planetarny lub maszynka do makaronu); zakup 22.10–31.12.2026",
    "url": "https://www.kulinarnewyzwaniemistrza.pl/",
-   "verified": true,
-   "id": "g3ferrari-kulinarne-wyzwanie-3"
+   "verified": true
   },
   {
+   "id": "gastropaczka-black-weeks-audi",
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2026-11-29",
    "minSpend": 1000,
@@ -889,10 +886,10 @@
    "title": "Loteria „Black Weeks z Gastro Paczką” – Audi A3 Sportback",
    "toBuy": "Zamówienie zestawów Gastro Paczka (bez deli.gastropaczka.pl)",
    "url": "https://loteria.gastropaczka.pl/",
-   "verified": true,
-   "id": "gastropaczka-black-weeks-audi"
+   "verified": true
   },
   {
+   "id": "gosia-swieta-bez-spiny",
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-12-23",
    "minSpend": 15,
@@ -907,25 +904,10 @@
    "title": "„Święta bez spiny? Mamy na to patent!” – Gosia",
    "toBuy": "Dowolne produkty marki Gosia",
    "url": "https://konkursgosia.pl/",
-   "verified": true,
-   "id": "gosia-swieta-bez-spiny"
+   "verified": true
   },
   {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-12",
-   "note": "Formularz na stronie (e-mail, imię, nazwisko, adres, telefon dla kuriera); obserwowanie FB/IG tylko sugerowane, nieobowiązkowe.",
-   "organizer": "granice.pl",
-   "prizes": "Książka „Łykając złoto”",
-   "purchase": false,
-   "rulesUrl": "https://www.granice.pl/regulamin",
-   "start": "2026-11-05",
-   "task": "Odpowiedz w formularzu na pytanie: gdybyś mógł poznać tylko jeden sekret swojej rodziny, czego chciałbyś się dowiedzieć?",
-   "title": "granice.pl – książka „Łykając złoto”",
-   "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-lykajac-zloto/3064",
-   "verified": true,
-   "id": "granice-lykajac-zloto"
-  },
-  {
+   "id": "granice-na-pomorzu-wiatr",
    "addedAt": "2026-11-11T07:43:55+01:00",
    "end": "2026-11-17",
    "note": "Formularz na stronie (imię, nazwisko, adres, telefon, e-mail); dodanie książki do biblioteczki tylko sugerowane. Wysyłka tylko w Polsce. Jury.",
@@ -937,10 +919,10 @@
    "task": "Odpowiedz w formularzu na pytanie: jakie cechy powinna mieć kobieta, która chce przecierać szlaki w świecie zdominowanym przez mężczyzn?",
    "title": "granice.pl – książka „Na Pomorzu. Zanim zapomni o nas wiatr”",
    "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-na-pomorzu-zanim-zapomni-o-nas-wiatr/3065",
-   "verified": true,
-   "id": "granice-na-pomorzu-wiatr"
+   "verified": true
   },
   {
+   "id": "granice-skwar",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-19",
    "note": "Formularz na stronie (imię, nazwisko, adres, telefon, e-mail); jedno zgłoszenie na osobę; wysyłka tylko w Polsce; jury.",
@@ -952,30 +934,10 @@
    "task": "Odpowiedz w formularzu: co jest ważniejsze w rozwiązywaniu zagadek – intuicja, spostrzegawczość czy logiczne myślenie – i dlaczego?",
    "title": "granice.pl – książka „Skwar”",
    "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-skwar/3066",
-   "verified": true,
-   "id": "granice-skwar"
+   "verified": true
   },
   {
-   "addedAt": "2026-10-30T07:39:18+01:00",
-   "end": "2026-11-12",
-   "minSpend": null,
-   "note": "18+. Zakupy 29.10–12.11; regulamin: konkurs trwa do 19.11 – zgłoś się najlepiej do 12.11. Tylko 1 zgłoszenie na osobę. Licencja wyłączna na odpowiedź.",
-   "organizer": "HAIRMATE Sp. z o.o.",
-   "prizes": "10 voucherów 1000 zł do salonów Hairmate, 100 zestawów kosmetyków (200 zł)",
-   "purchase": true,
-   "rulesUrl": "https://konkurs.hairmate.com/docs/regulamin.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-10-29",
-   "task": "Kup 2 produkty Hairmate w Rossmannie, wypełnij formularz na konkurs.hairmate.com i opisz swój najlepszy trik fryzjerski „Style like a PRO”.",
-   "title": "Hairmate „Style like a PRO” – Rossmann",
-   "toBuy": "2 produkty Hairmate (jeden paragon)",
-   "url": "https://konkurs.hairmate.com/",
-   "verified": true,
-   "id": "hairmate-style-like-a-pro-rossmann"
-  },
-  {
+   "id": "harnas-zabka-harnasia-roku",
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2026-12-03",
    "minSpend": null,
@@ -992,10 +954,10 @@
    "title": "„Harnasia Roku” – Harnaś w Żabce",
    "toBuy": "2 produkty Harnaś (zakupy do 01.12, ze skanem Żappki; bez Żabka Nano)",
    "url": "https://www.konkurs-harnas.pl/",
-   "verified": true,
-   "id": "harnas-zabka-harnasia-roku"
+   "verified": true
   },
   {
+   "id": "hyundai-ioniq3",
    "end": "2026-11-30",
    "note": "18+. Trzeba pojechać do salonu na jazdę testową. UWAGA: zgoda na kontakt marketingowy jest warunkiem udziału. Jedno zgłoszenie na osobę.",
    "organizer": "Hyundai Motor Poland",
@@ -1006,10 +968,10 @@
    "task": "Odbądź jazdę testową IONIQ 3 u dealera Hyundai, zeskanuj otrzymany kod QR, wpisz numer zgłoszenia i odpowiedz na jedno z trzech pytań o IONIQ 3.",
    "title": "Hyundai – „IONIQ 3”",
    "url": "https://www.hyundai.com/pl/pl/oferta/promocje/konkurs-ioniq-3.html",
-   "verified": true,
-   "id": "hyundai-ioniq3"
+   "verified": true
   },
   {
+   "id": "indykpol-mistrzowsku",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2026-12-13",
    "minSpend": null,
@@ -1024,10 +986,10 @@
    "title": "Loteria „Gotuj po mistrzowsku z Indykpol”",
    "toBuy": "Min. 1 produkt Indykpol z listy w regulaminie (np. gulasz 400 g, sznycle, burger z indyka, steki z uda)",
    "url": "https://www.gotowaniezindykpol.pl/",
-   "verified": true,
-   "id": "indykpol-mistrzowsku"
+   "verified": true
   },
   {
+   "id": "inpost-loteria",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2027-01-28",
    "minSpend": null,
@@ -1044,10 +1006,10 @@
    "title": "Loteria InPost „Ruszaj tropem nagród”",
    "toBuy": "InBox za 100 InCoinów (zdobywanych za usługi InPost, np. nadanie/odbiór paczki) albo opłacone zakupy w asystencie zakupowym w aplikacji",
    "url": "https://inpost.pl/loteria",
-   "verified": true,
-   "id": "inpost-loteria"
+   "verified": true
   },
   {
+   "id": "instax-momenty-z-bliskimi",
    "addedAt": "2026-11-29T07:45:30+01:00",
    "end": "2026-12-18",
    "note": "16+; ZAKAZ prac generowanych przez AI; udział bezpłatny; wiele zgłoszeń, wygrać można raz; zgoda marketingowa opcjonalna; bezterminowa licencja na tekst.",
@@ -1059,10 +1021,10 @@
    "task": "Na stronie konkursu wybierz co najmniej 5 „Momentów” i napisz oryginalne życzenia dla bliskiej osoby – maks. 300 znaków ze spacjami.",
    "title": "Konkurs „instax momenty z bliskimi”",
    "url": "https://instaxkonkurs.pl/",
-   "verified": true,
-   "id": "instax-momenty-z-bliskimi"
+   "verified": true
   },
   {
+   "id": "intermarche-eksperci-prania",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2026-12-03",
    "minSpend": 35,
@@ -1079,10 +1041,10 @@
    "title": "„Eksperci Prania. Mistrzowie Wygrywania” – Intermarché",
    "toBuy": "Produkty Bryza, Woolite i/lub Calgon za min. 35 zł (jeden paragon)",
    "url": "https://www.wyczyscnagrody.pl/akcje/111.html",
-   "verified": true,
-   "id": "intermarche-eksperci-prania"
+   "verified": true
   },
   {
+   "id": "intermarche-finish-vanish-swieta",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2026-12-03",
    "minSpend": 35,
@@ -1099,10 +1061,10 @@
    "title": "„Plamy znikają. Święta zachwycają” – Finish i Vanish w Intermarché",
    "toBuy": "Produkty Finish i/lub Vanish za min. 35 zł (jeden paragon)",
    "url": "https://www.wyczyscnagrody.pl/akcje/110.html",
-   "verified": true,
-   "id": "intermarche-finish-vanish-swieta"
+   "verified": true
   },
   {
+   "id": "jacobs-dino",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-29",
    "minSpend": null,
@@ -1119,10 +1081,10 @@
    "title": "Loteria „Jacobs w Dino”",
    "toBuy": "Min. 1 opakowanie dowolnej kawy Jacobs",
    "url": "https://loteriajacobs.pl/",
-   "verified": true,
-   "id": "jacobs-dino"
+   "verified": true
   },
   {
+   "id": "jager-jesien-zabka",
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2026-11-19",
    "minSpend": null,
@@ -1139,10 +1101,10 @@
    "title": "„Jesień z Jägerem” – Żabka",
    "toBuy": "1 Jägermeister lub Jägermeister Orange (min. 100 ml), zakup z Żappką",
    "url": "https://www.jagerwzabce.pl/",
-   "verified": true,
-   "id": "jager-jesien-zabka"
+   "verified": true
   },
   {
+   "id": "jagermeister-zapoluj-na-nagrody",
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2027-01-06",
    "minSpend": null,
@@ -1157,10 +1119,10 @@
    "title": "„Jägermeister – Zapoluj na nagrody”",
    "toBuy": "1 butelka Jägermeister (Original, Orange, Manifest, Winter lub Retro Edition) min. 0,5 l",
    "url": "https://www.zapolujnanagrody.pl/",
-   "verified": true,
-   "id": "jagermeister-zapoluj-na-nagrody"
+   "verified": true
   },
   {
+   "id": "kasia-2026",
    "end": "2027-03-31",
    "minSpend": null,
    "note": "18+; co tydzień 1 mikser KitchenAid; zachowaj oryginalny paragon; jeden paragon = jedno zgłoszenie; zgłoszenie po godzinie zakupu.",
@@ -1174,10 +1136,10 @@
    "title": "Loteria Kasia 2026/2027",
    "toBuy": "2 produkty Kasia na jednym paragonie",
    "url": "https://www.mojeciasto.pl/loteria",
-   "verified": true,
-   "id": "kasia-2026"
+   "verified": true
   },
   {
+   "id": "kdk-orllo-listopad",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-04",
    "note": "Pełnoletni; OBOWIĄZKOWY zapis do newslettera KATALOGu dla kierowców (warunek udziału); 1 zgłoszenie na e-mail; przy kilku poprawnych wygrywa zgłoszenie najbliżej 21.11; odbiór osobiście w Krakowie lub wysyłka za 20 zł.",
@@ -1189,10 +1151,10 @@
    "task": "Na podstawie testu Suzuki e-Vitara 2WD na kdk.pl odpowiedz na 2 pytania obliczeniowe (zużycie energii na 499 km i dystans wg danych ze specyfikacji) i wyślij formularzem.",
    "title": "kdk.pl – „Dziękujemy, że nas czytasz” (listopad): wideorejestrator Orllo",
    "url": "https://www.kdk.pl/konkurs/index.php",
-   "verified": true,
-   "id": "kdk-orllo-listopad"
+   "verified": true
   },
   {
+   "id": "kimoco-rossmann",
    "end": "2026-11-18",
    "minSpend": 59,
    "note": "18+; zachowaj oryginał paragonu; jeden paragon = jedno zgłoszenie; losowanie 20.11.2026.",
@@ -1208,10 +1170,10 @@
    "title": "„Korean power” – Kimoco w Rossmannie",
    "toBuy": "Kosmetyki Kimoco",
    "url": "https://loteriakimoco.smolar.pl/",
-   "verified": true,
-   "id": "kimoco-rossmann"
+   "verified": true
   },
   {
+   "id": "knorr-hellmanns-chrupiace-swieta",
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2026-12-23",
    "minSpend": null,
@@ -1226,10 +1188,10 @@
    "title": "Loteria „Podaruj sobie chrupiące Święta” – Knorr i Hellmann's",
    "toBuy": "2 dowolne produkty Knorr i/lub Hellmann's na jednym paragonie",
    "url": "https://www.promocjeunilever.pl/knorrxmass/",
-   "verified": true,
-   "id": "knorr-hellmanns-chrupiace-swieta"
+   "verified": true
   },
   {
+   "id": "komputronik-paczka-bez-adresu",
    "addedAt": "2026-11-11T07:43:55+01:00",
    "end": "2026-11-16",
    "note": "Do 16.11 godz. 23:59. Zgłoszenie formularzem (imię, nazwisko, e-mail, miasto). Jeden zwycięzca, wybiera komisja; ekipy dowożą nagrodę 23.11 i nagrywają materiał wideo z laureatem; imię i inicjał nazwiska publikowane. Wiek – sprawdź w regulaminie.",
@@ -1241,10 +1203,10 @@
    "task": "W formularzu na dowozimyokazje.pl odpowiedz: „Gdyby paczka mogła sama wybrać adresata, dlaczego postawiłaby na Ciebie?” (do 500 znaków ze spacjami, tekst autorski).",
    "title": "Komputronik – „Paczka bez adresu. Kto dowiezie?”",
    "url": "https://www.komputronik.pl/informacje/promocje/koonkurs-komputronik-na-black-week/",
-   "verified": true,
-   "id": "komputronik-paczka-bez-adresu"
+   "verified": true
   },
   {
+   "id": "kozel-dino",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-11-14",
    "minSpend": null,
@@ -1261,10 +1223,10 @@
    "title": "„Wygrywaj z Kozlem” – Dino",
    "toBuy": "4 piwa Kozel (dowolny wariant) na jednym paragonie",
    "url": "https://www.wygrywajzkozlem.pl/",
-   "verified": true,
-   "id": "kozel-dino"
+   "verified": true
   },
   {
+   "id": "krakus-biedronka",
    "end": "2026-11-14",
    "minSpend": null,
    "note": "18+. Zakaz używania AI. Jeden paragon = jedno zgłoszenie, bez emotikonów.",
@@ -1280,10 +1242,10 @@
    "title": "„Wyśmienita uczta” – Krakus w Biedronce",
    "toBuy": "Min. 2 produkty Krakus",
    "url": "https://www.krakuswbiedronce.pl/",
-   "verified": true,
-   "id": "krakus-biedronka"
+   "verified": true
   },
   {
+   "id": "kryminal-do-poznania-3",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2027-02-01",
    "note": "18+ (lub 18 lat do 31.01.2027); bezpłatny; całkowity zakaz AI; tekst niepublikowany i nienagradzany; 1 praca; zgłoszenia do 1.02.2027 godz. 12:00 na konkurs3.kryminal.poznan@wm.poznan.pl.",
@@ -1295,10 +1257,10 @@
    "task": "Napisz opowiadanie kryminalne z akcją w Poznaniu, hasło „W białych rękawiczkach” (20–30 tys. znaków ze spacjami), wyślij mailem z podpisanym oświadczeniem.",
    "title": "III Konkurs na opowiadanie „Kryminał do Poznania. W białych rękawiczkach”",
    "url": "https://www.poznan.pl/mim/wortals/wm/news,9461/kryminal-do-poznania-w-bialych-rekawiczkach,289456.html&wo_id=485",
-   "verified": true,
-   "id": "kryminal-do-poznania-3"
+   "verified": true
   },
   {
+   "id": "kucharek-loteria-2026",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2027-02-14",
    "minSpend": null,
@@ -1313,10 +1275,10 @@
    "title": "Loteria „Kucharek” 2026",
    "toBuy": "1 dowolny produkt Kucharek",
    "url": "https://loteria-kucharek.pl/",
-   "verified": true,
-   "id": "kucharek-loteria-2026"
+   "verified": true
   },
   {
+   "id": "kupiec-grasz-wygrywasz-pomagasz",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-11-29",
    "minSpend": 50,
@@ -1333,10 +1295,10 @@
    "title": "Loteria „Grasz. Wygrywasz. Pomagasz.” – sklepy Kupiec",
    "toBuy": "zakupy za min. 50 zł na jednym paragonie, w tym min. 1 produkt marki partnerskiej (np. Milka, Wedel, Coca-Cola, Lay's)",
    "url": "https://loteriakupiec.pl/",
-   "verified": true,
-   "id": "kupiec-grasz-wygrywasz-pomagasz"
+   "verified": true
   },
   {
+   "id": "kupiec-wspolne-chwile",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-12-04",
    "minSpend": null,
@@ -1351,10 +1313,10 @@
    "title": "„Kupiec na wspólne chwile!”",
    "toBuy": "2 produkty Kupiec (ryż, kasza lub Lunchmix) na jednym paragonie",
    "url": "https://konkurs.kupiec.pl/",
-   "verified": true,
-   "id": "kupiec-wspolne-chwile"
+   "verified": true
   },
   {
+   "id": "lajkonik",
    "end": "2026-11-15",
    "minSpend": null,
    "note": "18+ (mimo nazwy „Junior”); wymagane konto Paczka Lorenz; jeden paragon = jedno zgłoszenie.",
@@ -1368,10 +1330,10 @@
    "title": "Loteria Lajkonik Junior",
    "toBuy": "Min. 2 produkty Lajkonik na jednym paragonie",
    "url": "https://paczkalorenz.pl/loterialajkonikjunior",
-   "verified": true,
-   "id": "lajkonik"
+   "verified": true
   },
   {
+   "id": "lays-kaufland-chrupnij-prezent",
    "addedAt": "2026-12-03T07:44:34+01:00",
    "end": "2026-12-31",
    "minSpend": 20,
@@ -1388,10 +1350,10 @@
    "title": "„Chrupnij sobie prezent” – Lay's, Cheetos, Doritos i Star w Kauflandzie",
    "toBuy": "Produkty Lay's, Cheetos, Doritos lub Star za min. 20 zł na jednym paragonie (sklep stacjonarny)",
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/chrupnij-prezent",
-   "verified": true,
-   "id": "lays-kaufland-chrupnij-prezent"
+   "verified": true
   },
   {
+   "id": "lays-smak-orientu-lidl",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-11-15",
    "minSpend": null,
@@ -1408,10 +1370,10 @@
    "title": "„Smak orientu z Lay's” – Lidl",
    "toBuy": "1 produkt Lay's, Cheetos lub Doritos",
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/smak-orientu-z-lays/promo",
-   "verified": true,
-   "id": "lays-smak-orientu-lidl"
+   "verified": true
   },
   {
+   "id": "lidl-twoja-opinia-edycja-9",
    "addedAt": "2026-11-08T07:40:33+01:00",
    "end": "2027-02-28",
    "minSpend": null,
@@ -1428,10 +1390,10 @@
    "title": "Loteria Lidl „Twoja opinia” – edycja 9",
    "toBuy": "Dowolne zakupy w sklepie stacjonarnym (nie liczą się sam alkohol, tytoń, leki, mleko dla niemowląt, karty podarunkowe); 1 paragon = 1 zgłoszenie",
    "url": "https://www.lidl.pl/c/ankieta-twoja-opinia-regulamin/s10008488",
-   "verified": true,
-   "id": "lidl-twoja-opinia-edycja-9"
+   "verified": true
   },
   {
+   "id": "logo-adwokatura",
    "end": "2026-11-30",
    "note": "Pełna zdolność do czynności prawnych (18+). Formularz podpisany (e-podpis lub skan). Zwycięzca przenosi autorskie prawa majątkowe. Dowolna liczba projektów. Bez opłat.",
    "organizer": "Okręgowa Rada Adwokacka w Katowicach",
@@ -1442,10 +1404,10 @@
    "task": "Zaprojektuj logo Izby Adwokackiej w Katowicach i wyślij PDF z formularzem na sekretariat@adwokatura.katowice.pl (temat: KONKURS NA LOGO).",
    "title": "Logo Izby Adwokackiej w Katowicach",
    "url": "https://adwokatura.katowice.pl/konkurs-na-logo-izby-adwokackiej-w-katowicach/",
-   "verified": true,
-   "id": "logo-adwokatura"
+   "verified": true
   },
   {
+   "id": "logo-mba",
    "end": "2026-11-30",
    "note": "18+, jeden projekt na osobę/zespół. AI dozwolone, ale trzeba zgłosić zakres użycia. Zwycięzca przenosi prawa majątkowe. Bez opłat.",
    "organizer": "SARP Kraków",
@@ -1456,10 +1418,10 @@
    "task": "Zaprojektuj logotyp i podstawową identyfikację Międzynarodowego Biennale Architektury Kraków 2027; plansza A3 w PDF na biuro@sarp.krakow.pl do 30.11, 23:00.",
    "title": "Logo Biennale Architektury MBA 2027",
    "url": "https://sarp.krakow.pl/2026/10/19/konkurs-na-logotyp-i-podstawowa-identyfikacje-wizualna-miedzynarodowego-biennale-architektury-krakow-2027/",
-   "verified": true,
-   "id": "logo-mba"
+   "verified": true
   },
   {
+   "id": "lorenz-domowka-plus-zabka",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-17",
    "minSpend": null,
@@ -1476,10 +1438,10 @@
    "title": "„Fundusz Domówka+” – Lorenz w Żabce",
    "toBuy": "2 produkty Lorenz (Crunchips, Curly, Monster Munch, Wiejskie Ziemniaczki, Nic Nac's, Lajkonik) z aplikacją Żappka",
    "url": "https://paczkalorenz.pl/konkursy-i-aktywacje/domowkaplus/",
-   "verified": true,
-   "id": "lorenz-domowka-plus-zabka"
+   "verified": true
   },
   {
+   "id": "lotto-wielka-loteria-2026",
    "addedAt": "2026-12-02T07:42:54+01:00",
    "end": "2027-01-25",
    "minSpend": 15,
@@ -1497,10 +1459,10 @@
    "title": "„Wielka Loteria LOTTO!”",
    "toBuy": "produkty LOTTO za min. 15 zł w jednej transakcji",
    "url": "https://www.loterialotto.pl",
-   "verified": true,
-   "id": "lotto-wielka-loteria-2026"
+   "verified": true
   },
   {
+   "id": "loyd-magiczna-chwila",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2027-02-02",
    "minSpend": null,
@@ -1515,10 +1477,10 @@
    "title": "Konkurs LOYD – „Herbata z nutą magii”",
    "toBuy": "1 opakowanie herbaty LOYD",
    "url": "https://www.konkursloyd.pl/",
-   "verified": true,
-   "id": "loyd-magiczna-chwila"
+   "verified": true
   },
   {
+   "id": "lubella-pluszaki",
    "end": "2027-02-28",
    "note": "18+ (niepełnoletni za zgodą opiekuna). Wygrywa 10+10 prac z największą liczbą głosów w każdej miesięcznej edycji (X 2026–II 2027). Dane mogą służyć marketingowi Lubelli – sprzeciw = rezygnacja z udziału.",
    "organizer": "Lubella",
@@ -1529,10 +1491,10 @@
    "task": "Narysuj postać lub użyj generatora, nadaj jej imię i wyślij przez formularz.",
    "title": "Lubella – „Generator Płatko-Pluszaków”",
    "url": "https://bawsieiodkrywaj.pl/",
-   "verified": true,
-   "id": "lubella-pluszaki"
+   "verified": true
   },
   {
+   "id": "mangu-mangas-owoce",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-11-15",
    "note": "18+; 1 zgłoszenie na osobę; zgoda na newsletter dobrowolna; wynik ogłaszany na stronie i Instagramie organizatora (nic nie trzeba publikować).",
@@ -1544,10 +1506,10 @@
    "task": "Wypełnij formularz na stronie (e-mail + akceptacja regulaminu) i w 1–2 zdaniach odpowiedz: jaki owoc chcesz znaleźć w swoim pierwszym boxie i dlaczego.",
    "title": "„Wygraj zestaw Mangų Mangas”",
    "url": "https://mangumangas.pl/",
-   "verified": true,
-   "id": "mangu-mangas-owoce"
+   "verified": true
   },
   {
+   "id": "manufaktura-black-friday-2026",
    "addedAt": "2026-11-15T07:42:09+01:00",
    "end": "2026-11-27",
    "minSpend": 100,
@@ -1564,10 +1526,10 @@
    "title": "Loteria „Black Friday w Manufakturze 2026”",
    "toBuy": "Dowolne zakupy w sklepach Manufaktury za min. 100 zł",
    "url": "https://www.manufaktura.com/wydarzenia/32124/loteria_black_friday",
-   "verified": true,
-   "id": "manufaktura-black-friday-2026"
+   "verified": true
   },
   {
+   "id": "manuka-health-pokaz-swiat",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -1582,10 +1544,10 @@
    "title": "„Pokaż swój świat Mānuka Health”",
    "toBuy": "1 dowolny produkt Manuka Health (sklep stacjonarny lub online)",
    "url": "https://konkursmanuka.pl/",
-   "verified": true,
-   "id": "manuka-health-pokaz-swiat"
+   "verified": true
   },
   {
+   "id": "maybelline-hebe-bestie",
    "addedAt": "2026-11-11T07:43:55+01:00",
    "end": "2026-11-22",
    "minSpend": null,
@@ -1602,10 +1564,10 @@
    "title": "„Zostań bestie Lili Janowskiej” – Maybelline w Hebe",
    "toBuy": "1 produkt: baza Grippy Serum lub podkład Super Stay Lumi Matte (odcienie 090–128) – Hebe stacjonarnie lub hebe.pl",
    "url": "https://lorealeventy-pl.beauty-campaigns.com/konkurs-maybelline-bestie",
-   "verified": true,
-   "id": "maybelline-hebe-bestie"
+   "verified": true
   },
   {
+   "id": "mediamarkt-apka",
    "end": "2026-11-29",
    "note": "18+. Wymaga darmowego członkostwa w programie myMediaMarkt i aplikacji. Zgłoszenia do 29.11, 23:59. Zgłaszaj się wcześnie – są losowania tygodniowe.",
    "organizer": "Grzegrzółka Loterie / MediaMarkt",
@@ -1616,10 +1578,10 @@
    "task": "W aplikacji myMediaMarkt kliknij baner loterii i wypełnij formularz (imię, nazwisko, e-mail, telefon, numer karty myMediaMarkt). Jedno zgłoszenie na osobę.",
    "title": "MediaMarkt – „Wjazd do Apki”",
    "url": "https://mediamarkt.pl/pl/campaign/loteria",
-   "verified": true,
-   "id": "mediamarkt-apka"
+   "verified": true
   },
   {
+   "id": "melitta-originals-real-madryt",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2027-02-28",
    "minSpend": null,
@@ -1634,10 +1596,10 @@
    "title": "Loteria „Melitta Originals” – mecz Realu Madryt",
    "toBuy": "Min. 1 kawa Melitta Originals",
    "url": "https://www.smolar.pl/loteria-melitta",
-   "verified": true,
-   "id": "melitta-originals-real-madryt"
+   "verified": true
   },
   {
+   "id": "milka-7days-zabka-paryz",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2026-11-26",
    "minSpend": null,
@@ -1654,10 +1616,10 @@
    "title": "„Paryski konkurs Milka i 7DAYS” – Żabka",
    "toBuy": "2 rogale Milka 50 g i/lub 7DAYS 60 g (z aplikacją Żappka)",
    "url": "https://www.konkurs-rogale-milka-7days.pl/",
-   "verified": true,
-   "id": "milka-7days-zabka-paryz"
+   "verified": true
   },
   {
+   "id": "milka-biedronka-mmmax",
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -1674,10 +1636,10 @@
    "title": "„Mmmax wygrana” – Milka w Biedronce",
    "toBuy": "Min. 2 czekolady Milka, w tym min. 1 Milka Mmmax Biscoff",
    "url": "https://loteriamilka.pl/",
-   "verified": true,
-   "id": "milka-biedronka-mmmax"
+   "verified": true
   },
   {
+   "id": "mol-move-zimowa-loteria",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2027-01-14",
    "minSpend": null,
@@ -1695,10 +1657,10 @@
    "title": "Zimowa loteria MOL Move – PS5 z GTA VI",
    "toBuy": "Dowolny zakup objęty loterią, np. min. 1 l paliwa (paliwo Premium = 3 losy)",
    "url": "https://loteria.molmove.pl/",
-   "verified": true,
-   "id": "mol-move-zimowa-loteria"
+   "verified": true
   },
   {
+   "id": "monster-dino-gaming",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-12-06",
    "minSpend": null,
@@ -1715,10 +1677,10 @@
    "title": "Loteria „Monster w Dino!”",
    "toBuy": "2 dowolne napoje Monster (jeden paragon)",
    "url": "https://rozegrajto.pl/",
-   "verified": true,
-   "id": "monster-dino-gaming"
+   "verified": true
   },
   {
+   "id": "monster-mclaren-lidl",
    "addedAt": "2026-10-29T07:39:12+01:00",
    "end": "2026-11-29",
    "minSpend": null,
@@ -1735,10 +1697,10 @@
    "title": "Loteria „Monster x McLaren” w Lidlu",
    "toBuy": "2 napoje Monster (dowolne) na jednym paragonie",
    "url": "https://monsterwlidl.pl/",
-   "verified": true,
-   "id": "monster-mclaren-lidl"
+   "verified": true
   },
   {
+   "id": "monster-zabka-program-monster",
    "addedAt": "2026-11-22T16:02:53+01:00",
    "end": "2026-12-15",
    "minSpend": null,
@@ -1755,10 +1717,10 @@
    "title": "„Program Monster” – Monster w Żabce",
    "toBuy": "Napoje Monster 500 ml / Monster Mega 558 ml / zestaw Chrupbox + Monster – liczba zależna od progu (np. 10 kodów za box 80 zł)",
    "url": "https://monstermysterybox.pl/",
-   "verified": true,
-   "id": "monster-zabka-program-monster"
+   "verified": true
   },
   {
+   "id": "mrdiy-30000-wycieczka",
    "addedAt": "2026-11-04T07:38:30+01:00",
    "end": "2026-12-31",
    "minSpend": 50,
@@ -1775,10 +1737,10 @@
    "title": "Konkurs MR.DIY – 30 000 zł na wycieczkę marzeń",
    "toBuy": "dowolne produkty MR.DIY za min. 50 zł (sklep stacjonarny)",
    "url": "https://www.mrdiy50-konkurs.pl/",
-   "verified": true,
-   "id": "mrdiy-30000-wycieczka"
+   "verified": true
   },
   {
+   "id": "mural-radom-ucz-sie-reaguj",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-12-31",
    "note": "18+; zakaz AI; laureat przenosi prawa majątkowe.",
@@ -1790,10 +1752,10 @@
    "task": "Zaprojektuj mural na ścianę budynku przy ul. Malczewskiego 20A w Radomiu; wyślij projekt, koncepcję (maks. 1 strona A4) i wizualizację z formularzem na info@jkrzyzanowski.pl.",
    "title": "Projekt muralu „Radom – ucz się, reaguj, działaj”",
    "url": "https://jkrzyzanowski.pl/projekty/",
-   "verified": true,
-   "id": "mural-radom-ucz-sie-reaguj"
+   "verified": true
   },
   {
+   "id": "mutti-2026-foto",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-11-15",
    "minSpend": null,
@@ -1808,10 +1770,10 @@
    "title": "Konkurs „Mutti 2026”",
    "toBuy": "Min. 3 produkty Mutti na jednym paragonie, w tym min. 1 koncentrat pomidorowy",
    "url": "https://www.muttikonkurs.pl/",
-   "verified": true,
-   "id": "mutti-2026-foto"
+   "verified": true
   },
   {
+   "id": "natural-moje-suplementy-2026",
    "addedAt": "2026-11-25T07:57:47+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -1828,10 +1790,10 @@
    "title": "Konkurs „Moje suplementy” – Natural Pharmaceuticals",
    "toBuy": "Dowolny suplement Natural Pharmaceuticals zamówiony i opłacony w ciągu ostatnich 12 miesięcy",
    "url": "https://www.natural.pl/konkurs",
-   "verified": true,
-   "id": "natural-moje-suplementy-2026"
+   "verified": true
   },
   {
+   "id": "nestle-intermarche-jesienna-moc",
    "addedAt": "2026-11-07T07:39:50+01:00",
    "end": "2026-11-18",
    "minSpend": 20,
@@ -1848,10 +1810,10 @@
    "title": "„Jesienna moc nagród od Nestlé” – Intermarché",
    "toBuy": "Produkty Nestlé z listy (m.in. Nescafé, KitKat, Lion, Winiary, Maggi, Nesquik) za min. 20 zł na jednym paragonie",
    "url": "https://intermarche.pl/konkurs/jesienna-moc-nagrod-od-nestle/",
-   "verified": true,
-   "id": "nestle-intermarche-jesienna-moc"
+   "verified": true
   },
   {
+   "id": "niezapomniane-zabytki",
    "addedAt": "2026-10-28T07:37:02+01:00",
    "end": "2027-03-07",
    "note": "Zgłoszenia na stowarzyszenie@arche.pl (lub link do dysku); max 3 obiekty, 3–5 zdjęć JPG min. 3000 px krótszy bok; karta zgłoszeniowa i umowa o prawa autorskie. Wyniki do 30.04.2027.",
@@ -1862,10 +1824,10 @@
    "task": "Sfotografuj do 3 zapomnianych, niszczejących zabytków (3–5 zdjęć każdego) i wyślij je mailem z formularzem zgłoszeniowym.",
    "title": "Konkurs fotograficzny „(Nie)zapomniane zabytki” – V edycja",
    "url": "https://stowarzyszenie.arche.pl/Podstrony/Konkurs-Niezapomniane-zabytki---konkurs-fotograficzny,582",
-   "verified": true,
-   "id": "niezapomniane-zabytki"
+   "verified": true
   },
   {
+   "id": "nivea-care-biedronka",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -1882,10 +1844,10 @@
    "title": "„NIVEA Care – Zadbaj o nawilżenie” – Biedronka",
    "toBuy": "1 krem do twarzy NIVEA Care 7w1",
    "url": "https://nivea.pl/zadbajonawilzenie",
-   "verified": true,
-   "id": "nivea-care-biedronka"
+   "verified": true
   },
   {
+   "id": "nivea-epigenetics-rossmann",
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2026-11-25",
    "minSpend": null,
@@ -1902,10 +1864,10 @@
    "title": "„NIVEA Epigenetics – aktywuj długowieczność skóry” – Rossmann",
    "toBuy": "1 kosmetyk NIVEA CELLULAR",
    "url": "https://www.nivea.pl/articles/engage/epigenetics",
-   "verified": true,
-   "id": "nivea-epigenetics-rossmann"
+   "verified": true
   },
   {
+   "id": "nivea-men-wygrana",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -1920,10 +1882,10 @@
    "title": "Loteria NIVEA MEN „Wygrana na Twoich zasadach”",
    "toBuy": "1 dowolny produkt NIVEA MEN",
    "url": "https://www.nivea.pl/articles/engage/wygrana",
-   "verified": true,
-   "id": "nivea-men-wygrana"
+   "verified": true
   },
   {
+   "id": "nivea-repair-care-rossmann",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-11-19",
    "minSpend": null,
@@ -1940,10 +1902,10 @@
    "title": "NIVEA Repair & Care – „Otul skórę komfortem” w Rossmannie",
    "toBuy": "1 dowolny kosmetyk NIVEA Repair & Care lub Care",
    "url": "https://www.nivea.pl/artykuly/engage/repair",
-   "verified": true,
-   "id": "nivea-repair-care-rossmann"
+   "verified": true
   },
   {
+   "id": "npn-obrazy-znad-rzeki",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-12-14",
    "note": "18+, obywatele Polski; udział bezpłatny; termin 14.12.2026 do 15:00; ZAKAZ zdjęć generowanych przez AI i fotomontaży; JPG min. 3000 px, proporcje 3:2, z EXIF; licencja dla parku na publikację.",
@@ -1955,10 +1917,10 @@
    "task": "Wyślij mailem na konkursy@npn.pl (temat „Konkurs fotograficzny”) maks. 1 zdjęcie w każdej kategorii: krajobraz, kręgowce, makro – dzika przyroda ekosystemów rzecznych, zdjęcia z Polski, z kartą zgłoszenia.",
    "title": "Konkurs fotograficzny „Obrazy znad rzeki”",
    "url": "https://npn.gov.pl/aktualnosci/ogolnopolski-konkurs-fotograficzny-obrazy-znad-rzeki",
-   "verified": true,
-   "id": "npn-obrazy-znad-rzeki"
+   "verified": true
   },
   {
+   "id": "nutella-dziel-sie-miloscia-2026",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2027-01-03",
    "minSpend": null,
@@ -1973,10 +1935,10 @@
    "title": "Loteria Nutella „Dziel się miłością na Święta 2026”",
    "toBuy": "1 dowolny produkt Nutella (krem, Biscuits, B-ready, Croissant itp.)",
    "url": "https://www.nutella.com/pl/pl/xp/nutelladzielsiemiloscianaswieta2026/",
-   "verified": true,
-   "id": "nutella-dziel-sie-miloscia-2026"
+   "verified": true
   },
   {
+   "id": "o-jablko-damiany-6",
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2027-02-28",
    "note": "18+; udział bezpłatny; prace pocztą na adres organizatora (liczy się data stempla) – adres i formę sprawdź w regulaminie.",
@@ -1988,10 +1950,10 @@
    "task": "Wyślij pocztą zestaw 3 wierszy niepublikowanych i nienagradzanych wcześniej (można dodać wiersz o Białym Borze).",
    "title": "VI Ogólnopolski Konkurs Poetycki „O Jabłko Damiany”",
    "url": "https://bckbialybor.naszgok.pl/n,vi-ogolnopolski-konkurs-poetycki-o-jablko-damiany",
-   "verified": true,
-   "id": "o-jablko-damiany-6"
+   "verified": true
   },
   {
+   "id": "omasta-swidnica",
    "addedAt": "2026-10-31T07:41:10+01:00",
    "end": "2026-11-13",
    "note": "Zgłoszenia do 13.11 godz. 10:00. Trzeba odebrać nagrodę osobiście w redakcji w Świdnicy i pojechać na koncert. Zgoda na publikację danych zwycięzcy.",
@@ -2003,10 +1965,10 @@
    "task": "Wyślij e-mail z tematem „Noce Jazzowe” na konkurs@swidnica24.pl i w kilku zdaniach napisz, dlaczego chcesz pójść na ten koncert (podaj imię, nazwisko, telefon).",
    "title": "swidnica24.pl – zaproszenia na koncert OMASTA",
    "url": "https://swidnica24.pl/2026/10/miedzy-jazzem-a-hip-hopem-omasta-zagra-na-33-swidnickich-nocach-jazzowych/",
-   "verified": true,
-   "id": "omasta-swidnica"
+   "verified": true
   },
   {
+   "id": "oral-b-media-expert",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2023,10 +1985,10 @@
    "title": "Oral-B iO w Media Expert – rakiety Igi Świątek",
    "toBuy": "1 szczoteczka elektryczna Oral-B iO z listy promocyjnej",
    "url": "https://www.everydayme.pl/konkursy/konkurs-oral-b-2026",
-   "verified": true,
-   "id": "oral-b-media-expert"
+   "verified": true
   },
   {
+   "id": "ozdoba-papierowa",
    "end": "2026-11-30",
    "note": "Dla wszystkich (dorośli też), udział bezpłatny, 1 praca na osobę/zespół. Wysyłka lub osobiście: Fundacja Natura i Sztuka, ul. Graniczna 28, 05-230 Kobyłka – praca musi dotrzeć do 30.11. Dołącz formularz, etykietę i opis. Ręcznie robiona, głównie z papieru.",
    "organizer": "Fundacja Natura i Sztuka",
@@ -2037,10 +1999,10 @@
    "task": "Zrób papierową ozdobę choinkową (bez plastiku i gotowych elementów) i wyślij pocztą do Kobyłki.",
    "title": "„Mała rzecz, wielka radość” – ozdoba z papieru",
    "url": "https://manufakturapapieruczerpanego.pl/mala-rzecz-wielka-radosc-papierowa-zabawka-na-choinke-konkurs-z-cyklu-sztuka-papieru/",
-   "verified": true,
-   "id": "ozdoba-papierowa"
+   "verified": true
   },
   {
+   "id": "pampers-biedronka-milosc-sen-zabawa",
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-21",
    "minSpend": null,
@@ -2057,10 +2019,28 @@
    "title": "„Miłość, sen, zabawa” – Pampers w Biedronce",
    "toBuy": "min. 1 opakowanie promocyjnych pieluszek lub pieluchomajtek Pampers",
    "url": "https://www.everydayme.pl/konkursy/pampers-biedronka",
-   "verified": true,
-   "id": "pampers-biedronka-milosc-sen-zabawa"
+   "verified": true
   },
   {
+   "id": "pawelek-zdmuchnij-swieczki-2027",
+   "addedAt": "2026-12-04T07:42:10+01:00",
+   "end": "2027-03-31",
+   "minSpend": null,
+   "note": "18+; startuje dopiero 18.01.2027; zgłoszenia 6:00–21:00; zachowaj paragon. W formularzu jest zgoda na kontakt e-mail/SMS – regulamin nie mówi, czy jest obowiązkowa.",
+   "organizer": "Fortis (dla LOTTE Wedel)",
+   "prizes": "1 × 44 444 zł, 11 × 4 444 zł, 73 × 400 zł, 1095 × 40 zł (BLIK)",
+   "purchase": true,
+   "rulesUrl": "https://loteriapawelek.pl/files/regulamin.pdf",
+   "shops": [],
+   "start": "2027-01-18",
+   "task": "Kup co najmniej 2 batony/czekolady Pawełek z listy promocyjnej na jednym paragonie i zgłoś paragon (numer i zdjęcie) w formularzu na loteriapawelek.pl, między 6:00 a 21:00.",
+   "title": "Loteria Pawełek „Zdmuchnij świeczki i graj o kasę!”",
+   "toBuy": "2 produkty Pawełek (DUO Kokos, Słony Karmel, Toffi, Advocaat, Śmietanka, DUO Czekolada lub czekolada Pawełek 100 g)",
+   "url": "https://www.loteriapawelek.pl",
+   "verified": true
+  },
+  {
+   "id": "pepsi-zabka-graj-o-szame",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-29",
    "minSpend": null,
@@ -2077,10 +2057,10 @@
    "title": "Loteria „Graj o szamę w Żabce” – Pepsi",
    "toBuy": "1 puszka Pepsi lub Pepsi Zero z oznaczeniem promocyjnym",
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/graj-o-szame",
-   "verified": true,
-   "id": "pepsi-zabka-graj-o-szame"
+   "verified": true
   },
   {
+   "id": "pg-kaufland-laponia",
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2026-12-23",
    "minSpend": null,
@@ -2097,10 +2077,10 @@
    "title": "„Spełnij świąteczne marzenia z P&G” – Kaufland",
    "toBuy": "2 zestawy prezentowe Gillette, Head & Shoulders, Pantene lub Old Spice (z listy w akcji) na jednym paragonie",
    "url": "https://www.everydayme.pl/konkursy/laponia",
-   "verified": true,
-   "id": "pg-kaufland-laponia"
+   "verified": true
   },
   {
+   "id": "pg-kaufland-mieszkaniowe-marzenia",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-11-30",
    "minSpend": 70,
@@ -2117,10 +2097,10 @@
    "title": "„Mieszkaniowe marzenia” – P&G w Kauflandzie",
    "toBuy": "Produkty marek P&G (np. Ariel, Fairy, Lenor, Gillette, Pampers, Oral-B) za min. 70 zł na jednym paragonie",
    "url": "https://www.everydayme.pl/konkursy/mieszkaniowemarzenie",
-   "verified": true,
-   "id": "pg-kaufland-mieszkaniowe-marzenia"
+   "verified": true
   },
   {
+   "id": "pharmaceris-n-jesien",
    "addedAt": "2026-11-08T07:40:33+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -2137,10 +2117,10 @@
    "title": "„Jesień z Pharmaceris” – konkurs Pharmaceris N",
    "toBuy": "Min. 1 produkt Pharmaceris N (1 zamówienie = 1 zgłoszenie)",
    "url": "https://pharmaceris.com/oferty-specjalne/konkurs-pharmaceris-n",
-   "verified": true,
-   "id": "pharmaceris-n-jesien"
+   "verified": true
   },
   {
+   "id": "pheym-box-rossmann",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2027-01-10",
    "minSpend": null,
@@ -2157,10 +2137,10 @@
    "title": "Loteria świąteczna pheym.box – Rossmann",
    "toBuy": "1 zestaw pheym.box (Crush, Vibe, That's Hot lub Cherish)",
    "url": "https://www.pheym-loteria.pl/",
-   "verified": true,
-   "id": "pheym-box-rossmann"
+   "verified": true
   },
   {
+   "id": "piekno-spadajacych-lisci-6",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-12-30",
    "note": "Kategorie dorośli 21–59 i seniorzy 60+; teksty niepublikowane i nienagradzane.",
@@ -2172,10 +2152,10 @@
    "task": "Wyślij 3 wiersze o dowolnej tematyce albo 1 utwór prozatorski (do 15 stron) e-mailem na mdurman@charsznica.pl lub pocztą.",
    "title": "VI Konkurs Literacki „Piękno Spadających Liści”",
    "url": "https://sites.google.com/view/pieknospadajacychlisci/konkurs-literacki",
-   "verified": true,
-   "id": "piekno-spadajacych-lisci-6"
+   "verified": true
   },
   {
+   "id": "play-netflix-2026",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2190,10 +2170,10 @@
    "title": "Konkurs „Play & Netflix 2026”",
    "toBuy": "Nowa umowa Play na 24 mies.: Internet Światłowodowy z Netflix Podstawowy (zawarta 5.11–31.12.2026)",
    "url": "https://www.play.pl/konkursnetflix",
-   "verified": true,
-   "id": "play-netflix-2026"
+   "verified": true
   },
   {
+   "id": "ponidzie-2026-foto",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-11-15",
    "note": "Wymagane wydruki 20×30–50×70 cm (koszt po stronie uczestnika); liczy się data doręczenia 15.11; bez wpisowego.",
@@ -2205,10 +2185,10 @@
    "task": "Zgłoś do 2 zdjęć w każdej kategorii (dowolna, „Odkrywamy Ponidzie”, „Portret w czerni i bieli”); wydruki z kartą wyślij pocztą, pliki na foto@bsck.busko.pl.",
    "title": "XXX Ogólnopolski Przegląd Fotograficzny „Ponidzie 2026”",
    "url": "https://www.bsck.busko.pl/regulamin-xxx-ogolnopolskiego-przegladu-fotograficznego-ponidzie-2026/",
-   "verified": true,
-   "id": "ponidzie-2026-foto"
+   "verified": true
   },
   {
+   "id": "portalkryminalny-lowca-potworow",
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2026-11-26",
    "note": "Formularz tylko raz na osobę; wymagany adres pocztowy; wysyłka tylko w Polsce; wynik mailem.",
@@ -2220,10 +2200,10 @@
    "task": "Odpowiedz w formularzu na pytanie: „Jaki tytuł nosił pierwszy tom cyklu o Pawle Hardym?”.",
    "title": "portalkryminalny.pl – „Łowca potworów”",
    "url": "https://portalkryminalny.pl/konkursy/w-toku/konkurs-z-lowca-potworow",
-   "verified": true,
-   "id": "portalkryminalny-lowca-potworow"
+   "verified": true
   },
   {
+   "id": "portalkryminalny-swieca-szeptuchy",
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2026-11-19",
    "note": "Formularz na stronie (imię, nazwisko, e-mail, telefon, adres). Bez publikacji w social media.",
@@ -2235,10 +2215,10 @@
    "task": "Odpowiedz w formularzu na pytanie: jaki tytuł nosi tom opowiadań grozy, w którym ukazał się tekst Pauliny Ziarko?",
    "title": "portalkryminalny.pl – „Świeca szeptuchy”",
    "url": "https://portalkryminalny.pl/konkursy/w-toku/konkurs-ze-swieca-szeptuchy",
-   "verified": true,
-   "id": "portalkryminalny-swieca-szeptuchy"
+   "verified": true
   },
   {
+   "id": "portalmedialny-dyrdymarki",
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2026-12-01",
    "note": "Formularz (imię, nazwisko, e-mail, miasto); zapis na newsletter nieobowiązkowy; tylko 1 nagroda.",
@@ -2250,10 +2230,10 @@
    "task": "Odpowiedz w formularzu: ile lat temu ukazał się singel „Money, Money, Money” zespołu ABBA (podpowiedź w artykule).",
    "title": "portalmedialny.pl – „Dyrdymarki” Marka Niedźwieckiego",
    "url": "https://portalmedialny.pl/konkursy/3576/dyrdymarki-marek-niedzwiecki.html",
-   "verified": true,
-   "id": "portalmedialny-dyrdymarki"
+   "verified": true
   },
   {
+   "id": "portalmedialny-startup",
    "end": "2026-11-19",
    "note": "18+ (16–18 za zgodą rodzica). Udział bezpłatny, regulamin na stronie konkursu.",
    "organizer": "portalmedialny.pl",
@@ -2263,10 +2243,10 @@
    "task": "Wypełnij formularz konkursowy i odpowiedz, ile lat temu odbyła się premiera filmu „Rejs” Marka Piwowskiego.",
    "title": "portalmedialny.pl – „Start-up i venture capital”",
    "url": "https://portalmedialny.pl/art/98177/start-up-i-venture-capital-co-nalezy-zrobic-by-skutecznie-pozyskac-finansowanie-dla-swojej-spoki-szymon-janiak.html/",
-   "verified": true,
-   "id": "portalmedialny-startup"
+   "verified": true
   },
   {
+   "id": "prince-polo",
    "end": "2026-11-25",
    "minSpend": null,
    "note": "18+. Zakupy od 01.09.2026. Jeden paragon to jedno zgłoszenie, max 20 zgłoszeń dziennie. Zachowaj oryginał paragonu (e-paragon wydrukuj). Zakupy z automatów się nie liczą.",
@@ -2280,10 +2260,10 @@
    "title": "„Kup Złotego oraz innego i wygraj” – loteria Prince Polo",
    "toBuy": "Prince Polo Classic (dowolna gramatura) + inny wafelek Prince Polo (inny wariant lub gramatura), jeden paragon",
    "url": "https://princepolo.pl/",
-   "verified": true,
-   "id": "prince-polo"
+   "verified": true
   },
   {
+   "id": "ptasie-mleczko-przewodnik-po-beztrosce",
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2026-11-25",
    "note": "15+ (niepełnoletni ze zgodą rodzica); jedno zgłoszenie na osobę; ZAKAZ generatywnej AI; trzeba przyjechać do muzeum w Warszawie w terminie wyznaczonym przez organizatora (ok. 3 lub 10.12), dojazd na własny koszt; potwierdzenie do 29.11.",
@@ -2295,10 +2275,10 @@
    "task": "Wybierz jednego z trzech Ambasadorów (Maciej Musiał, Agnes Ratajczak, Julia Żugaj) i w formularzu przekonaj, dlaczego to Ty powinnaś wygrać zaproszenie – max 300 znaków.",
    "title": "„Przewodnik po beztrosce” – Ptasie Mleczko (E.Wedel)",
    "url": "https://www.beztroskiezwiedzanie.fabrykaczekolady.pl/",
-   "verified": true,
-   "id": "ptasie-mleczko-przewodnik-po-beztrosce"
+   "verified": true
   },
   {
+   "id": "pudliszki-podjadaj-2026",
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2313,10 +2293,10 @@
    "title": "Loteria Pudliszki „Podjadaj i zgarniaj nagrody!”",
    "toBuy": "3 dowolne produkty Pudliszki na jednym paragonie",
    "url": "https://www.kraftheinz.com/pl-PL/pudliszki/loteria",
-   "verified": true,
-   "id": "pudliszki-podjadaj-2026"
+   "verified": true
   },
   {
+   "id": "purina-gourmet",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2026-11-30",
    "minSpend": 10,
@@ -2331,10 +2311,10 @@
    "title": "Królewska Loteria Purina Gourmet 2026",
    "toBuy": "Produkty Purina Gourmet za min. 10 zł jednorazowo",
    "url": "https://www.loteriagourmet.pl/",
-   "verified": true,
-   "id": "purina-gourmet"
+   "verified": true
   },
   {
+   "id": "refleksy-xix",
    "addedAt": "2026-11-23T07:45:05+01:00",
    "end": "2026-11-30",
    "note": "Bez limitu wieku. Tylko pocztą (decyduje data stempla), maile nie są przyjmowane. Nagrody odbierane osobiście na gali 13.02.2027 w Szczecinie – nieodebrane przepadają. Zgoda na publikację wierszy w wydawnictwach pokonkursowych.",
@@ -2346,10 +2326,10 @@
    "task": "Wyślij pocztą zestaw 5 niepublikowanych i nienagradzanych wierszy (4 egzemplarze, A4) podpisanych godłem, z danymi w osobnej zaklejonej kopercie.",
    "title": "XIX Ogólnopolski Konkurs Poetycki „Refleksy”",
    "url": "https://klubskolwin.pl/index.php/konkursy/xix-ogolnopolski-konkurs-poetycki-refleksy/",
-   "verified": true,
-   "id": "refleksy-xix"
+   "verified": true
   },
   {
+   "id": "rimmel-multitaskerki",
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-11-15",
    "minSpend": null,
@@ -2364,10 +2344,10 @@
    "title": "„Multitaskerki Rimmel w akcji”",
    "toBuy": "Rimmel Multitasker Blur Booster + min. 1 inny produkt Rimmel",
    "url": "https://www.konkursrimmel.pl/",
-   "verified": true,
-   "id": "rimmel-multitaskerki"
+   "verified": true
   },
   {
+   "id": "rmf-amazon-zabawka-pasja",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-11-14",
    "note": "16+; zgłoszenia do 14.11 do godz. 18:00; tekst ma być samodzielną twórczością; jury wybiera 3 zwycięzców.",
@@ -2379,10 +2359,10 @@
    "task": "Wybierz zabawkę z listy i w formularzu opisz najbardziej zaskakującą zabawę wymyśloną przez Twoje dziecko (do 200 znaków).",
    "title": "RMF FM – „Zabawka, od której zaczyna się pasja” (Amazon.pl)",
    "url": "https://www.rmf.fm/r/amazon-2026.html",
-   "verified": true,
-   "id": "rmf-amazon-zabawka-pasja"
+   "verified": true
   },
   {
+   "id": "rmf-kruk-trzymaj-wydatki",
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-11-17",
    "note": "16+; zgłoszenia do 17.11 godz. 9:00; formularz online (imię, nazwisko, telefon, e-mail); praca musi być własna; zakup nie jest wymagany.",
@@ -2394,10 +2374,10 @@
    "task": "W formularzu na stronie RMF FM napisz swój sprawdzony trik na trzymanie wydatków w ryzach (maks. 200 znaków).",
    "title": "RMF FM – „Graj o 1000 zł!” (KRUK – Odpowiedzialnie. To się ceni)",
    "url": "https://www.rmf.fm/r/kruk-trzymajmy-sie-zasad.html",
-   "verified": true,
-   "id": "rmf-kruk-trzymaj-wydatki"
+   "verified": true
   },
   {
+   "id": "rmf-mediaexpert-pogotowie-prezentowe",
    "addedAt": "2026-11-29T07:45:30+01:00",
    "end": "2026-12-23",
    "note": "16+; zgłoszenia do 23.12 godz. 06:00; wybiera komisja; wygrać można raz; laureat może płacić 10% podatku; licencja na tekst; obowiązuje ogólny regulamin konkursów RMF FM.",
@@ -2409,10 +2389,10 @@
    "task": "Wybierz jeden z 22 sprzętów z oferty Media Expert i napisz w formularzu, kto i dlaczego powinien go dostać pod choinkę – maks. 200 znaków.",
    "title": "RMF FM – „Pogotowie prezentowe Media Expert” – wygraj 2000 zł",
    "url": "https://www.rmf.fm/r/mediaexpert-pogotowie-prezentowe.html",
-   "verified": true,
-   "id": "rmf-mediaexpert-pogotowie-prezentowe"
+   "verified": true
   },
   {
+   "id": "rossmann-misja-bebiko",
    "addedAt": "2026-11-07T07:39:50+01:00",
    "end": "2026-11-18",
    "minSpend": null,
@@ -2429,10 +2409,10 @@
    "title": "Misja Zakupowa „Lepiej rośnie się razem” – Rossmann",
    "toBuy": "2 produkty z puli misji (Bebiko – lista w aplikacji), mogą być na kilku paragonach",
    "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-%E2%80%93-lepiej-rosnie-sie-razem-%E2%80%9D-1567161045850562560.pdf",
-   "verified": true,
-   "id": "rossmann-misja-bebiko"
+   "verified": true
   },
   {
+   "id": "rossmann-sensodyne-white-week",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-25",
    "minSpend": null,
@@ -2449,10 +2429,10 @@
    "title": "Misja Zakupowa „White week z Sensodyne” – Rossmann",
    "toBuy": "2 produkty Sensodyne z puli misji (lista w aplikacji); sklep stacjonarny lub rossmann.pl",
    "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-white-week-z-sensodyne-%E2%80%9D-1569710781770014720.pdf",
-   "verified": true,
-   "id": "rossmann-sensodyne-white-week"
+   "verified": true
   },
   {
+   "id": "safari-ride-zoo-wroclaw-tanzania",
    "addedAt": "2026-11-11T07:43:55+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2469,10 +2449,10 @@
    "title": "„Przez Wrocław do Tanzanii” – Safari Ride × ZOO Wrocław",
    "toBuy": "Bilet na atrakcję Safari Ride lub bilet konkursowy z kasy/kanałów sprzedaży ZOO Wrocław",
    "url": "https://safariride.pl/konkurs",
-   "verified": true,
-   "id": "safari-ride-zoo-wroclaw-tanzania"
+   "verified": true
   },
   {
+   "id": "samsung-polishcore-kraft",
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-26",
    "note": "Zgłoś przez formularz, nie komentarzem/postem. 18+; zdjęcie musi być zrobione telefonem Samsung Galaxy (sprawdzane metadane); formularz wymaga konta Samsung; ZAKAZ AI; zdjęcie może być opublikowane na profilach Samsunga.",
@@ -2484,10 +2464,10 @@
    "task": "Zrób telefonem Samsung Galaxy zdjęcie polskiego rękodzieła (np. haft, ceramika) i wyślij je z krótkim uzasadnieniem przez formularz na stronie konkursu.",
    "title": "Samsung „Polishcore KRAFT” – konkurs fotograficzny",
    "url": "https://www.samsung.com/pl/campaign/galaxypolishcore/",
-   "verified": true,
-   "id": "samsung-polishcore-kraft"
+   "verified": true
   },
   {
+   "id": "schweppes-biedronka-jesienny-wieczor",
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-17",
    "minSpend": null,
@@ -2504,10 +2484,10 @@
    "title": "„Idealny jesienny wieczór ze Schweppes i Dr Pepper” – Biedronka",
    "toBuy": "min. 2 produkty Schweppes, Dr Pepper lub Canada Dry na jednym paragonie",
    "url": "https://schweppespolska.pl/konkurs/",
-   "verified": true,
-   "id": "schweppes-biedronka-jesienny-wieczor"
+   "verified": true
   },
   {
+   "id": "serenada-carrefour",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2026-11-15",
    "minSpend": 15,
@@ -2524,10 +2504,10 @@
    "title": "Serenada – „Podwójna MOC SERdeczności!” w Carrefourze",
    "toBuy": "Sery Serenada lub Skarby Serowara (jeden paragon)",
    "url": "https://www.serdecznamoc.pl/",
-   "verified": true,
-   "id": "serenada-carrefour"
+   "verified": true
   },
   {
+   "id": "siedlce-foto-to-nie-jest",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-27",
    "note": "Bez wpisowego, bez limitu wieku; JPG/TIFF 300 dpi, krótszy bok min. 25 cm; laureaci przenoszą prawa autorskie nieodpłatnie; regulamin nie mówi o AI.",
@@ -2539,10 +2519,10 @@
    "task": "Prześlij do 4 zdjęć z nieoczywistym spojrzeniem na codzienność przez formularz na mok.siedlce.pl, z podpisaną umową (załącznik nr 1).",
    "title": "Konkurs fotograficzny „To nie jest to, czym się wydaje”",
    "url": "https://mok.siedlce.pl/pl/konkursy/ogolnopolski-konkurs-fotograficzny-to-nie-jest-to-czym-sie-wydaje",
-   "verified": true,
-   "id": "siedlce-foto-to-nie-jest"
+   "verified": true
   },
   {
+   "id": "sierra-tequila-meksyk",
    "addedAt": "2026-10-29T07:39:12+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -2557,10 +2537,10 @@
    "title": "„Wygraj wyjazd do Meksyku” – Sierra Tequila",
    "toBuy": "1 butelka Sierra Tequila 0,5 l lub 0,7 l",
    "url": "https://www.konkurssierra.pl/",
-   "verified": true,
-   "id": "sierra-tequila-meksyk"
+   "verified": true
   },
   {
+   "id": "sliwka-naleczowska-lalka-auchan",
    "addedAt": "2026-11-07T07:39:50+01:00",
    "end": "2026-11-15",
    "minSpend": null,
@@ -2577,10 +2557,10 @@
    "title": "„Śliwka Nałęczowska i Lalka” – Auchan",
    "toBuy": "1 opakowanie Śliwki Nałęczowskiej (190 g kartonik, 300 g bombonierka, 350 g torba, 490 g lub 250 g puszka)",
    "url": "https://expansja.pl/wp-content/uploads/2026/10/Regulamin_Sliwka_Naleczowska_i_Lalka.pdf",
-   "verified": true,
-   "id": "sliwka-naleczowska-lalka-auchan"
+   "verified": true
   },
   {
+   "id": "snuza-pierwsze-noce",
    "addedAt": "2026-11-09T07:40:57+01:00",
    "end": "2026-12-31",
    "note": "18+; tylko 1 zgłoszenie na osobę; zwycięzca wybierany co miesiąc przez komisję; odpowiedź własna i niepublikowana; sprawdź w formularzu, czy zgoda marketingowa jest obowiązkowa.",
@@ -2592,10 +2572,10 @@
    "task": "W formularzu na snuza.pl odpowiedz w 2–3 zdaniach: „Maluszek zasnął, a Ty wychodzisz z pokoju. Co najbardziej chciałabyś wtedy wiedzieć?”.",
    "title": "„Pierwsze noce ze Snuzą”",
    "url": "https://snuza.pl/Konkurs-PIerwsze-noce-ze-Snuza-clinks-pol-599.html",
-   "verified": true,
-   "id": "snuza-pierwsze-noce"
+   "verified": true
   },
   {
+   "id": "sodastream-babelkowa-loteria",
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2027-05-15",
    "minSpend": null,
@@ -2617,10 +2597,10 @@
    "title": "„Bąbelkowa loteria Sodastream”",
    "toBuy": "wymiana min. 1 cylindra CO2 SodaStream (lista sklepów na sodastream.pl, filtr „Wymiana Cylindrów”)",
    "url": "https://www.loteriasodastream.pl/",
-   "verified": true,
-   "id": "sodastream-babelkowa-loteria"
+   "verified": true
   },
   {
+   "id": "sodexo-pyszne-nagrody",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-18",
    "minSpend": null,
@@ -2637,10 +2617,10 @@
    "title": "Loteria „Pyszne nagrody” – restauracje Sodexo",
    "toBuy": "1 zestaw: danie z menu + 1 napój Coca-Cola/Fanta/Sprite",
    "url": "https://pysznenagrody.pl/",
-   "verified": true,
-   "id": "sodexo-pyszne-nagrody"
+   "verified": true
   },
   {
+   "id": "sprite-basketball",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -2655,10 +2635,10 @@
    "title": "Loteria „Sprite Basketball”",
    "toBuy": "Min. 1 promocyjny Sprite z kodem",
    "url": "https://www.coca-cola.com/pl/pl/offerings/sprite-basketball",
-   "verified": true,
-   "id": "sprite-basketball"
+   "verified": true
   },
   {
+   "id": "sto-tysiecy",
    "addedAt": "2026-10-28T07:37:02+01:00",
    "end": "2026-12-27",
    "minSpend": null,
@@ -2673,10 +2653,10 @@
    "title": "Loteria „Sto tysięcy” – Olej Polski i Mąka Szymanowska",
    "toBuy": "1 produkt: Olej Polski (1/3/5 l) lub Mąka Szymanowska typ 480",
    "url": "https://stotysiecy.pl",
-   "verified": true,
-   "id": "sto-tysiecy"
+   "verified": true
   },
   {
+   "id": "strachy-gdansk",
    "end": "2026-11-20",
    "note": "18+. Konkurs na miejscu: 20.11, 18:00, Biblioteka Oliwska (ul. Opata Rybińskiego 9). Wiersz własny, niepublikowany, w 3 egz. + formularz. Udział bezpłatny.",
    "organizer": "WiMBP w Gdańsku – Biblioteka Oliwska / Gdański Klub Poetów",
@@ -2687,10 +2667,10 @@
    "task": "Przeczytaj na żywo swój wiersz z min. dwoma słowami: strach, obawa, duch, zmora, przerażenie, groza, zjawa.",
    "title": "Konkurs poetycki „Strachy są wszędzie”",
    "url": "https://wbpg.org.pl/wydarzenia/xv-otwarty-konkurs-poetycki-strachy-sa-wszedzie/",
-   "verified": true,
-   "id": "strachy-gdansk"
+   "verified": true
   },
   {
+   "id": "swidnica-wiersz-obrazkowy-2026",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-30",
    "note": "Kategoria dorosłych: od 16 lat; bezpłatny; 1 praca, niepublikowana i nienagradzana; wymagana karta zgłoszenia i zgoda RODO.",
@@ -2702,10 +2682,10 @@
    "task": "Stwórz wiersz obrazkowy (tekst po polsku ułożony w kształt przedmiotu, budynku, zwierzęcia itp.) i wyślij jako PDF A4 z kartą zgłoszenia na konkurs@sok.com.pl.",
    "title": "Ogólnopolski Konkurs Wiersza Obrazkowego 2026",
    "url": "https://sok.com.pl/wydarzenie/ogolnopolski-konkurs-wiersza-obrazkowego-2026/",
-   "verified": true,
-   "id": "swidnica-wiersz-obrazkowy-2026"
+   "verified": true
   },
   {
+   "id": "syndykat-sycylijski-quiz-sycylia",
    "addedAt": "2026-11-29T07:45:30+01:00",
    "end": "2026-12-31",
    "minSpend": 199,
@@ -2722,10 +2702,10 @@
    "title": "Quiz „Wygraj wyjazd na Sycylię” – Syndykat Sycylijski",
    "toBuy": "min. 2 puszki oliwy 1 l w cenie regularnej albo zakupy powyżej 199 zł (bez dostawy)",
    "url": "https://syndykatsycylijski.pl/quiz-wygraj-wyjazd-na-sycylie/",
-   "verified": true,
-   "id": "syndykat-sycylijski-quiz-sycylia"
+   "verified": true
   },
   {
+   "id": "szopki-krakowskie-84",
    "addedAt": "2026-11-26T08:10:12+01:00",
    "end": "2026-11-30",
    "note": "Udział bezpłatny; formularz do 30.11, 23:59. Trzeba osobiście przywieźć szopkę 3.12.2026 (10–12) pod pomnik Mickiewicza w Krakowie. Szopka do odbioru 1–12.03.2027, potem przechodzi na Muzeum; licencja dla Muzeum na publikację. Formularz pyta o użycie AI.",
@@ -2737,10 +2717,10 @@
    "task": "Własnoręcznie wykonaj szopkę krakowską (kategorie wg wysokości: do 20 cm, 20–70 cm, 70–120 cm, ponad 120 cm, albo kategoria OFF) i zgłoś ją formularzem online; maks. 3 prace na osobę.",
    "title": "84. Konkurs Szopek Krakowskich",
    "url": "https://muzeumkrakowa.pl/aktualnosci/84-konkurs-szopek-krakowskich-2026",
-   "verified": true,
-   "id": "szopki-krakowskie-84"
+   "verified": true
   },
   {
+   "id": "tmobile-tropem-dobrych-prezentow",
    "addedAt": "2026-11-20T07:38:41+01:00",
    "end": "2026-11-23",
    "note": "18+; tylko klienci T-Mobile (abonament/na kartę) z aktywnym numerem, w programie Magenta Moments w aplikacji; udział bezpłatny; zakaz odpowiedzi tworzonych z AI; jedno zgłoszenie na osobę.",
@@ -2752,10 +2732,10 @@
    "task": "W aplikacji Mój T-Mobile rozwiąż quiz (5 pytań, wszystkie poprawnie) i odpowiedz w formularzu, jaką wyjątkową świąteczną niespodziankę mogłyby przygotować elfy w Magenta Moments (maks. 300 znaków ze spacjami).",
    "title": "„Tropem Dobrych Prezentów” – T-Mobile (Magenta Moments)",
    "url": "https://www.t-mobile.pl/aplikacja",
-   "verified": true,
-   "id": "tmobile-tropem-dobrych-prezentow"
+   "verified": true
   },
   {
+   "id": "topaz-gwiazdka-2026",
    "addedAt": "2026-11-23T07:45:05+01:00",
    "end": "2027-01-17",
    "minSpend": 50,
@@ -2773,10 +2753,10 @@
    "title": "Loteria świąteczna „Gwiazdka z Topazem”",
    "toBuy": "Zakupy za min. 50 zł na jednym paragonie (1 kupon za każde pełne 50 zł, max 6) lub min. 20 zł produktów partnerów akcji",
    "url": "https://loteriatopaz.pl/",
-   "verified": true,
-   "id": "topaz-gwiazdka-2026"
+   "verified": true
   },
   {
+   "id": "warszawa-naturalnie",
    "addedAt": "2026-10-28T07:37:02+01:00",
    "end": "2027-03-21",
    "note": "Zgłoszenia na konkursmhn@pan.pl (każde zdjęcie osobnym mailem). Zakaz fotomontażu i obrazów generowanych/uzupełnianych przez AI. Kategoria amatorzy/profesjonaliści. Licencja niewyłączna dla muzeum.",
@@ -2788,10 +2768,10 @@
    "task": "Wyślij mailem do 5 zdjęć przyrody zrobionych na terenie Warszawy (z lat 2023–2027) wraz z wymaganymi dokumentami.",
    "title": "Konkurs fotograficzny „Warszawa. Naturalnie”",
    "url": "https://konkursmhn.pan.pl/",
-   "verified": true,
-   "id": "warszawa-naturalnie"
+   "verified": true
   },
   {
+   "id": "wedel-biedronka-rozkosznie",
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2026-12-16",
    "minSpend": null,
@@ -2808,10 +2788,10 @@
    "title": "„Rozkosznie z Wedlem” – Biedronka",
    "toBuy": "min. 1 dowolna czekolada E. Wedel",
    "url": "https://rozkoszniezwedlem.pl/",
-   "verified": true,
-   "id": "wedel-biedronka-rozkosznie"
+   "verified": true
   },
   {
+   "id": "wedel-chorten-chlodne-dni",
    "addedAt": "2026-11-07T07:39:50+01:00",
    "end": "2026-12-20",
    "minSpend": 20,
@@ -2828,10 +2808,10 @@
    "title": "„Na chłodne dni? Wedel. Z przyjemnością” – Chorten",
    "toBuy": "Produkty E.Wedel (bez cukierków na wagę) za min. 20 zł na jednym paragonie",
    "url": "https://wedelzprzyjemnoscia.pl/",
-   "verified": true,
-   "id": "wedel-chorten-chlodne-dni"
+   "verified": true
   },
   {
+   "id": "wedel-czas-razem",
    "addedAt": "2026-10-27T07:37:11+01:00",
    "end": "2026-11-30",
    "note": "18+. Bez zakupu – formularz na stronie, odpowiedź do 1000 znaków ze spacjami, musi być oryginalna i własna. Można zgłaszać się codziennie (każda odpowiedź inna). Licencja na odpowiedź dla Wedla (5 lat), możliwa publikacja bez podpisu.",
@@ -2843,10 +2823,10 @@
    "task": "Wypełnij formularz na stronie i napisz (do 1000 znaków), z kim chcesz spędzić czas i dlaczego.",
    "title": "„Czas razem” – E. Wedel",
    "url": "https://czas-razem.wedel.pl/",
-   "verified": true,
-   "id": "wedel-czas-razem"
+   "verified": true
   },
   {
+   "id": "wedel-zabka-gory",
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-19",
    "minSpend": null,
@@ -2863,10 +2843,10 @@
    "title": "„Zabierz E.Wedel w góry!” – Żabka",
    "toBuy": "min. 3 produkty E.Wedel w jednej transakcji, z aplikacją Żappka",
    "url": "https://tripzwedlem.pl/",
-   "verified": true,
-   "id": "wedel-zabka-gory"
+   "verified": true
   },
   {
+   "id": "wella-rossmann-metamorfoza",
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2026-11-19",
    "minSpend": null,
@@ -2883,10 +2863,10 @@
    "title": "„Wygraj metamorfozę z Wella Professionals” – Rossmann",
    "toBuy": "min. 1 produkt Wella Professionals (sklep stacjonarny lub rossmann.pl)",
    "url": "https://konkurswellapro.pl/",
-   "verified": true,
-   "id": "wella-rossmann-metamorfoza"
+   "verified": true
   },
   {
+   "id": "wyobraz-sobie-2027",
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2027-01-07",
    "note": "18+ (pełna zdolność do czynności prawnych); bezpłatny; całkowity zakaz AI (oświadczenie); 1 treatment na osobę, można w zespole 2–3 os.; obowiązkowa zgoda na wykorzystanie wizerunku i licencja dla organizatora; newsletter dobrowolny.",
@@ -2898,10 +2878,10 @@
    "task": "Napisz po polsku treatment pełnometrażowego filmu fabularnego (9–15 stron, ok. 2800 znaków na stronę, wg szablonu) plus logline 3–4 zdania i wgraj na stronie konkursu.",
    "title": "Konkurs „Wyobraź sobie” – edycja 2027 (treatment filmowy)",
    "url": "https://konkurswyobrazsobie.pl/",
-   "verified": true,
-   "id": "wyobraz-sobie-2027"
+   "verified": true
   },
   {
+   "id": "zabka-hot-dog-wyzwanie",
    "addedAt": "2026-11-08T07:40:33+01:00",
    "end": "2026-12-02",
    "minSpend": null,
@@ -2918,10 +2898,10 @@
    "title": "„Wyzwanie Hot Dog” – Żabka",
    "toBuy": "1 Hot Dog Max Skolim lub Van Damme (1 paragon = 1 zgłoszenie)",
    "url": "https://www.zabka.pl/wyzwanie-hot-dog/",
-   "verified": true,
-   "id": "zabka-hot-dog-wyzwanie"
+   "verified": true
   },
   {
+   "id": "zloty-listek-rossmann",
    "addedAt": "2026-10-26T07:36:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -2938,30 +2918,10 @@
    "title": "„Loteria Złoty Listek Dr. Beckmann” – Rossmann",
    "toBuy": "Min. 1 produkt Dr. Beckmann Magic Leaves w oznakowanym opakowaniu loteryjnym",
    "url": "https://www.zlotylistekdrbeckmann.pl/",
-   "verified": true,
-   "id": "zloty-listek-rossmann"
+   "verified": true
   },
   {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-12",
-   "minSpend": null,
-   "note": "18+; zakup tylko 4–10.11 z aplikacją Żappka (bez Żabka Nano); zgłoszenia do 12.11; bez zdjęć i linków w odpowiedzi; 1 osoba = 1 nagroda.",
-   "organizer": "Pink Pepper Media (Stock Polska)",
-   "prizes": "3 sztabki złota 5 g, 3 zegarki Citizen, 50 bonów Żabka 50 zł",
-   "purchase": true,
-   "rulesUrl": "https://wygrajzlotokonkurs.pl/regulamin/",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup Żołądkową Gorzką 0,5 l lub 0,7 l w Żabce ze skanem Żappki i w formularzu na wygrajzlotokonkurs.pl opisz swoją „złotą legendę” (do 300 znaków).",
-   "title": "„Wygraj złoto” – Żołądkowa Gorzka w Żabce",
-   "toBuy": "1 butelka Żołądkowej Gorzkiej 0,5 l lub 0,7 l (każda butelka = 1 kod)",
-   "url": "https://wygrajzlotokonkurs.pl/",
-   "verified": true,
-   "id": "zoladkowa-wygraj-zloto-zabka"
-  },
-  {
+   "id": "zubr-skubnij-sianko",
    "addedAt": "2026-11-02T08:00:00+01:00",
    "end": "2026-11-30",
    "minSpend": null,
@@ -2984,28 +2944,7 @@
    "title": "„Skubnij sianko od Żubra”",
    "toBuy": "Min. 2 piwa Żubr w jednej transakcji",
    "url": "https://skubnijsianko.pl/",
-   "verified": true,
-   "id": "zubr-skubnij-sianko"
-  },
-  {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-12",
-   "minSpend": null,
-   "note": "18+; zakup tylko 4–10.11 z aplikacją Żappka (bez Żabka Nano); zgłoszenia do 12.11; odpowiedź własnego autorstwa; 1 osoba = 1 nagroda.",
-   "organizer": "Chromatique Julian Pęksa (CEDC International)",
-   "prizes": "deska snowboardowa, 10 kurtek, 50 bluz Żubrówki",
-   "purchase": true,
-   "rulesUrl": "https://zappka.app/wp-content/uploads/2026/11/Regulamin-Zubrowka-w45.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup produkt Żubrówka w Żabce ze skanem Żappki, a potem na żubrówka.pl wpisz kod i opisz swój przepis na niezapomnianą zimę (do 500 znaków).",
-   "title": "„żuBRRRówka – zimowy konkurs” – Żabka",
-   "toBuy": "1 promocyjny produkt Żubrówka (każdy produkt = 1 zgłoszenie)",
-   "url": "https://zubrowka.pl/",
-   "verified": true,
-   "id": "zubrowka-zimowy-zabka"
+   "verified": true
   }
  ]
 }
