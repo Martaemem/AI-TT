@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:42:10+01:00",
+ "updatedAt": "2026-12-05T07:47:30+01:00",
  "contests": [
   {
    "id": "actimel-minecraft",
@@ -32,6 +32,26 @@
    "task": "Napisz jedno niepublikowane opowiadanie science fiction (także cyberpunk, steampunk, weird fiction itp.) do 20 000 znaków ze spacjami i wyślij jako PDF mailem na konkursadinfinitum@gmail.com (temat: „Konkurs Ad Infinitum 7”).",
    "title": "VII Ogólnopolski Konkurs na Opowiadanie Fantastycznonaukowe „Ad Infinitum”",
    "url": "https://pokis.pl/aktualnosci/1677-vii-edycja-ogolnopolskiego-konkursu-na-opowiadanie-fantastycznonaukowe-ad-infinitum",
+   "verified": true
+  },
+  {
+   "id": "airwick-auchan-zapachem-zimy",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-31",
+   "minSpend": 35,
+   "note": "18+; zgłoszenie SMS na nr 4321, format: zapachzimy.numer dowodu zakupu.Odpowiedź (koszt wg taryfy operatora). Każde 35 zł = 1 zgłoszenie; paragonów nie łączy się. Zachowaj paragon do 14.02.2027.",
+   "organizer": "LOS MEJORES (dla E.H. Poland)",
+   "prizes": "3 × 10 000 zł, 10 × karta Pluxee 1500 zł, 25 × zestaw Air Wick",
+   "purchase": true,
+   "rulesUrl": "https://www.wyczyscnagrody.pl/akcje/114_Regulamin.pdf",
+   "shops": [
+    "Auchan"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup Air Wick za min. 35 zł i wyślij SMS z numerem paragonu i odpowiedzią na pytanie „Jakim zimowym zapachem lubisz otulać swój dom?” (cały SMS max 160 znaków).",
+   "title": "„Zapachem zimy dom otulimy!” – Air Wick w Auchan",
+   "toBuy": "produkty Air Wick za min. 35 zł na jednym paragonie (sklep stacjonarny lub zakupy.auchan.pl)",
+   "url": "https://www.wyczyscnagrody.pl/akcje/114.html",
    "verified": true
   },
   {
@@ -934,6 +954,21 @@
    "task": "Odpowiedz w formularzu: co jest ważniejsze w rozwiązywaniu zagadek – intuicja, spostrzegawczość czy logiczne myślenie – i dlaczego?",
    "title": "granice.pl – książka „Skwar”",
    "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-skwar/3066",
+   "verified": true
+  },
+  {
+   "id": "greenpeace-dzika-pszczola",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-11",
+   "note": "Bez opłat; niepełnoletni za zgodą opiekuna. Formularz zawiera zgodę na kontakt mailowy od Greenpeace (regulamin nie mówi jasno, czy obowiązkowa). Ocenia komisja; brak limitu znaków. Nagroda do paczkomatu.",
+   "organizer": "Fundacja Greenpeace Polska",
+   "prizes": "1 zestaw: książka „Łąka” D. Goulsona, bomba nasienna, naklejki",
+   "purchase": false,
+   "rulesUrl": "https://www.greenpeace.org/poland/regulamin-konkursu-ulubiona-dzika-pszczola-polski/",
+   "start": "2026-11-11",
+   "task": "Wybierz z listy gatunek dzikiej pszczoły i krótko uzasadnij, dlaczego to Twoja ulubiona (formularz na stronie organizatora).",
+   "title": "„Ulubiona dzika pszczoła Polski”",
+   "url": "https://www.greenpeace.org/poland/regulamin-konkursu-ulubiona-dzika-pszczola-polski/",
    "verified": true
   },
   {
@@ -1953,21 +1988,6 @@
    "verified": true
   },
   {
-   "id": "omasta-swidnica",
-   "addedAt": "2026-10-31T07:41:10+01:00",
-   "end": "2026-11-13",
-   "note": "Zgłoszenia do 13.11 godz. 10:00. Trzeba odebrać nagrodę osobiście w redakcji w Świdnicy i pojechać na koncert. Zgoda na publikację danych zwycięzcy.",
-   "organizer": "swidnica24.pl",
-   "prizes": "2 × podwójne zaproszenie na koncert OMASTA (26.11.2026, Świdnica)",
-   "purchase": false,
-   "rulesUrl": "https://swidnica24.pl/regulamin-konkursow/",
-   "start": "2026-10-29",
-   "task": "Wyślij e-mail z tematem „Noce Jazzowe” na konkurs@swidnica24.pl i w kilku zdaniach napisz, dlaczego chcesz pójść na ten koncert (podaj imię, nazwisko, telefon).",
-   "title": "swidnica24.pl – zaproszenia na koncert OMASTA",
-   "url": "https://swidnica24.pl/2026/10/miedzy-jazzem-a-hip-hopem-omasta-zagra-na-33-swidnickich-nocach-jazzowych/",
-   "verified": true
-  },
-  {
    "id": "oral-b-media-expert",
    "addedAt": "2026-11-03T07:39:14+01:00",
    "end": "2026-12-31",
@@ -2040,6 +2060,66 @@
    "verified": true
   },
   {
+   "id": "pepsi-lays-biedronka-zlota-gwiazdka",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-23",
+   "minSpend": null,
+   "note": "18+ (16+ za zgodą opiekuna); wymagane konto Joy; zachowaj oryginalny paragon lub wydruk e-paragonu z aplikacji Biedronki; zgoda marketingowa nieobowiązkowa.",
+   "organizer": "Agencja Reklamowa Avanti (dla PepsiCo)",
+   "prizes": "5 × sztabka złota 50 g, 100 × sztabka 5 g, 50 × złota zawieszka",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20PO1%20Biedronka%20Xmas_z%C5%82ota%20gwiazdka_FINAL.pdf",
+   "shops": [
+    "Biedronka"
+   ],
+   "start": "2026-12-03",
+   "task": "Kup Pepsi i Lay's, w formularzu Joy wymyśl świąteczny wynalazek, dzięki któremu każda chwila z Pepsi i Lay's będzie na wagę złota (max 300 znaków).",
+   "title": "„Złota gwiazdka z Pepsi i Lay's” – Biedronka",
+   "toBuy": "min. 1 produkt Pepsi + min. 1 produkt Lay's w jednej transakcji (sklep lub zakupy.biedronka.pl)",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/zlota-gwiazdka",
+   "verified": true
+  },
+  {
+   "id": "pepsi-lays-carrefour-swietuj-caly-rok",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-31",
+   "minSpend": null,
+   "note": "18+ (16+ za zgodą opiekuna); wymagane konto Joy; zachowaj oryginalny paragon fiskalny; zgoda marketingowa nieobowiązkowa.",
+   "organizer": "Agencja Reklamowa Avanti (dla PepsiCo)",
+   "prizes": "3 × 30 000 zł, 310 × e-bon Carrefour 200 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20PO1%20CRF%20XMAS%20-%20%C5%9Bwi%C4%99tuj%20ca%C5%82y%20rok_FINAL.pdf",
+   "shops": [
+    "Carrefour"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup Pepsi i Lay's, w formularzu Joy odpowiedz: jakie nietypowe święto ustanowisz, gdyby każdy dzień mógł być okazją do świętowania (max 300 znaków).",
+   "title": "„Świętuj cały rok z Pepsi i Lay's” – Carrefour",
+   "toBuy": "min. 1 produkt Pepsi + min. 1 produkt Lay's w jednej transakcji (sklep lub carrefour.pl)",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/swietuj-caly-rok",
+   "verified": true
+  },
+  {
+   "id": "pepsi-lays-dc-pelna-para",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-31",
+   "minSpend": null,
+   "note": "18+ (16+ za zgodą opiekuna); wymagane konto Joy; 4 etapy (01–08, 09–16, 17–24, 25–31.12); zachowaj oryginalny paragon fiskalny; zgoda marketingowa nieobowiązkowa.",
+   "organizer": "Agencja Reklamowa Avanti (dla PepsiCo)",
+   "prizes": "4 × voucher wakacje.pl 10 000 zł, 775 × premia 100 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20Delikatesy%20C%20Xmas%202026_FINAL.pdf",
+   "shops": [
+    "Delikatesy Centrum"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup napój i przekąskę PepsiCo, w formularzu Joy odpowiedz: gdzie i jak świętowałbyś z Pepsi i Lay's, gdybyś mógł przenieść świąteczne spotkanie w dowolne miejsce na świecie (max 300 znaków).",
+   "title": "„Świętuj pełną parą z Pepsi i Lay's” – Delikatesy Centrum",
+   "toBuy": "min. 1 napój (Pepsi, Mirinda, 7Up, Lipton Ice Tea, Mountain Dew, Rockstar i in.) + min. 1 przekąska (Lay's, Cheetos, Doritos, Star) w jednej transakcji",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/pelna-para",
+   "verified": true
+  },
+  {
    "id": "pepsi-zabka-graj-o-szame",
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-29",
@@ -2057,6 +2137,26 @@
    "title": "Loteria „Graj o szamę w Żabce” – Pepsi",
    "toBuy": "1 puszka Pepsi lub Pepsi Zero z oznaczeniem promocyjnym",
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/graj-o-szame",
+   "verified": true
+  },
+  {
+   "id": "pepsi-zabka-zimowy-jarmark",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-17",
+   "minSpend": null,
+   "note": "18+ (16+ za zgodą opiekuna); wymagane konta Joy i Żappka (skan QR przy kasie); zakupy 02–15.12, gra do 17.12; 1 kod = do 3 gier; gra zręcznościowa, nie zadanie twórcze.",
+   "organizer": "Agencja Reklamowa Avanti (dla PepsiCo, partner Żabka)",
+   "prizes": "510 nagród rzeczowych: deskorolki, kurtki + głośniki JBL, kierownice gamingowe, vouchery Scootive 800 zł, walizki, plecaki + kubki Stanley",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin_Konkurs%20%C5%BBabka%20Xmass%20Gra_2026_FINAL.pdf",
+   "shops": [
+    "Żabka"
+   ],
+   "start": "2026-12-02",
+   "task": "Kup 2 produkty promocyjne w Żabce ze Żappką, odbierz kod w aplikacji i zagraj w grę zręcznościową na stronie Joy (3 rundy po 1,5 min, liczy się wynik).",
+   "title": "„Zimowy jarmark nagród” (Świąteczna gra Pepsi) – Żabka",
+   "toBuy": "2 produkty: Lay's/Cheetos/Doritos (nie 40 g) lub Pepsi/Pepsi Zero/Mountain Dew/Lipton Ice Tea (nie 250 ml); zakupy do 15.12",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/swiateczna-gra",
    "verified": true
   },
   {
@@ -2504,6 +2604,26 @@
    "title": "Serenada – „Podwójna MOC SERdeczności!” w Carrefourze",
    "toBuy": "Sery Serenada lub Skarby Serowara (jeden paragon)",
    "url": "https://www.serdecznamoc.pl/",
+   "verified": true
+  },
+  {
+   "id": "serio-twoj-market-magiczne-swieta",
+   "addedAt": "2026-12-05T07:46:51+01:00",
+   "end": "2026-12-15",
+   "minSpend": null,
+   "note": "18+; zachowaj oryginalny paragon; 1 paragon = 1 zgłoszenie, każde z inną odpowiedzią; odpowiedź własna, niepublikowana.",
+   "organizer": "CREATIVE IDEAS Marek Wojcieszyński (dla Hochland Polska)",
+   "prizes": "iPhone 18 Pro 256GB, 8 × słuchawki JBL Tune 780NC",
+   "purchase": true,
+   "rulesUrl": "https://seriomagiczne.pl/dokumenty/Regulamin_konkursu_SERIO_MAGICZNE_SWIETA_Hochland_TWOJ-MARKET.pdf",
+   "shops": [
+    "Twój Market"
+   ],
+   "start": "2026-12-02",
+   "task": "Kup produkty Hochland i w formularzu odpowiedz: „Jaki jest Twój przepis na SERio udane Święta?” (max 250 znaków).",
+   "title": "„SERio Magiczne Święta!” – Hochland w Twoim Markecie",
+   "toBuy": "min. 2 produkty Hochland, w tym min. 1 Hochland soSER 175 g",
+   "url": "https://seriomagiczne.pl/",
    "verified": true
   },
   {
