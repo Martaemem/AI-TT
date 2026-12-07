@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:52:21+01:00",
+ "updatedAt": "2026-12-07T07:43:34+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -122,26 +122,6 @@
    "url": "https://calapolskaczytadzieciom.pl/konkurs-astrid-lindgren/",
    "verified": true,
    "id": "astrid-lindgren-vii"
-  },
-  {
-   "addedAt": "2026-11-04T07:38:30+01:00",
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+; 1 paragon = 1 zgłoszenie (można wiele z różnych paragonów); zachowaj paragon; zwycięzca przenosi prawa do tekstu.",
-   "organizer": "LOOK AD Buczyk (dla Bakoma)",
-   "prizes": "5 × karta 10 000 zł, 30 zestawów (głośnik Marshall, koc, kubek), bony Dino 200 zł",
-   "purchase": true,
-   "rulesUrl": "https://konkursbakoma.pl/api/v1/documents/terms",
-   "shops": [
-    "Dino"
-   ],
-   "start": "2026-11-02",
-   "task": "Kup 2 produkty Bakoma w Dino i w formularzu z paragonem opisz swój idealny scenariusz na jesienny relaks z produktami Bakoma (max 500 znaków).",
-   "title": "„Rozpłyń się w przyjemności z Bakomą” – Dino",
-   "toBuy": "2 dowolne produkty Bakoma",
-   "url": "https://konkursbakoma.pl/",
-   "verified": true,
-   "id": "bakoma-dino-relaks"
   },
   {
    "addedAt": "2026-11-28T07:44:00+01:00",
@@ -1327,23 +1307,6 @@
    "id": "kupiec-wspolne-chwile"
   },
   {
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+ (mimo nazwy „Junior”); wymagane konto Paczka Lorenz; jeden paragon = jedno zgłoszenie.",
-   "organizer": "NOFSZA (Lorenz)",
-   "prizes": "50 000 zł, 9 × 3 000 zł, 504 × 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://paczkalorenz.pl/wp-content/uploads/2026/07/Regulamin_LOTERIA_LAJKONIK_JUNIOR.pdf",
-   "shops": [],
-   "start": "2026-08-17",
-   "task": "Kup min. 2 produkty Lajkonik, zaloguj się na konto Paczka Lorenz, zarejestruj paragon (numer, data, zdjęcie) i odkryj e-zdrapkę.",
-   "title": "Loteria Lajkonik Junior",
-   "toBuy": "Min. 2 produkty Lajkonik na jednym paragonie",
-   "url": "https://paczkalorenz.pl/loterialajkonikjunior",
-   "verified": true,
-   "id": "lajkonik"
-  },
-  {
    "addedAt": "2026-12-03T07:44:34+01:00",
    "end": "2026-12-31",
    "minSpend": 20,
@@ -1362,26 +1325,6 @@
    "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/chrupnij-prezent",
    "verified": true,
    "id": "lays-kaufland-chrupnij-prezent"
-  },
-  {
-   "addedAt": "2026-11-03T07:39:14+01:00",
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+ (16+ za zgodą opiekuna); wymagane konto na platformie Joy PepsiCo i polskie konto bankowe; jeden paragon = jedno zgłoszenie; zgoda marketingowa niewymagana.",
-   "organizer": "Avanti (dla Frito Lay)",
-   "prizes": "Voucher Wakacje.pl 50 000 zł, 10 × Samsung Galaxy S26, 20 × 200 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20konkurs%20LAYS_LIDL_smak_orientu_FINAL.pdf",
-   "shops": [
-    "Lidl"
-   ],
-   "start": "2026-11-02",
-   "task": "Kup w Lidlu produkt Lay's, Cheetos lub Doritos i odpowiedz: „Gdyby smak Lay's Chicken Masala był miejscem na mapie, jak by wyglądało i co warto byłoby tam odkryć?” (do 300 znaków).",
-   "title": "„Smak orientu z Lay's” – Lidl",
-   "toBuy": "1 produkt Lay's, Cheetos lub Doritos",
-   "url": "https://www.joy-pepsico.eu/pl-pl/brands/lays/promotions/smak-orientu-z-lays/promo",
-   "verified": true,
-   "id": "lays-smak-orientu-lidl"
   },
   {
    "addedAt": "2026-11-08T07:40:33+01:00",
@@ -1503,21 +1446,6 @@
    "url": "https://bawsieiodkrywaj.pl/",
    "verified": true,
    "id": "lubella-pluszaki"
-  },
-  {
-   "addedAt": "2026-11-04T07:38:30+01:00",
-   "end": "2026-11-15",
-   "note": "18+; 1 zgłoszenie na osobę; zgoda na newsletter dobrowolna; wynik ogłaszany na stronie i Instagramie organizatora (nic nie trzeba publikować).",
-   "organizer": "Mangų mangas UAB",
-   "prizes": "Zestaw egzotycznych owoców ok. 650 zł; wszyscy dostają kody rabatowe",
-   "purchase": false,
-   "rulesUrl": "https://mangumangas.pl/regulamin",
-   "start": "2026-10-12",
-   "task": "Wypełnij formularz na stronie (e-mail + akceptacja regulaminu) i w 1–2 zdaniach odpowiedz: jaki owoc chcesz znaleźć w swoim pierwszym boxie i dlaczego.",
-   "title": "„Wygraj zestaw Mangų Mangas”",
-   "url": "https://mangumangas.pl/",
-   "verified": true,
-   "id": "mangu-mangas-owoce"
   },
   {
    "addedAt": "2026-11-15T07:42:09+01:00",
@@ -1650,6 +1578,26 @@
    "id": "milka-biedronka-mmmax"
   },
   {
+   "addedAt": "2026-12-07T07:43:34+01:00",
+   "end": "2026-12-14",
+   "minSpend": 20,
+   "note": "18+; zachowaj oryginał paragonu; jeden zakup = jedno zgłoszenie; zgłoszenie tylko formularzem do 14.12.2026 23:59; konkurs na pomysłowość odpowiedzi, wyniki 4.01.2027.",
+   "organizer": "Karlsbad Sp. z o.o. (Mondelez Polska, Milka)",
+   "prizes": "14 × telewizor Samsung 75\" + karty Netflix, 50 × bony Dino 500 zł",
+   "purchase": true,
+   "rulesUrl": "https://swietazmilka.pl/regulamin",
+   "shops": [
+    "Dino"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup produkty Milka za min. 20 zł na jednym paragonie w Dino i w formularzu na swietazmilka.pl napisz, z kim lubisz spędzać Święta (do 400 znaków ze spacjami).",
+   "title": "„Święta z Milka” – Dino",
+   "toBuy": "Produkty Milka (bez lodów, jogurtów, serków, kanapek mlecznych i napojów) za min. 20 zł w jednej transakcji",
+   "url": "https://swietazmilka.pl/",
+   "verified": true,
+   "id": "milka-dino-swieta-2026"
+  },
+  {
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2027-01-14",
    "minSpend": null,
@@ -1764,24 +1712,6 @@
    "url": "https://jkrzyzanowski.pl/projekty/",
    "verified": true,
    "id": "mural-radom-ucz-sie-reaguj"
-  },
-  {
-   "addedAt": "2026-11-02T08:00:00+01:00",
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+. Zakaz AI. Na zdjęciu bez osób i innych marek. Laureat przenosi prawa autorskie.",
-   "organizer": "SMOLAR (Develey Polska / Mutti)",
-   "prizes": "Wyjazd kulinarny do Włoch dla 2 os. (44 444 zł), 21 kart SMEG po 5 000 zł, 70 boxów Mutti",
-   "purchase": true,
-   "rulesUrl": "https://www.smolar.pl/sites/default/files/regulamin_konkursu_develey_mutti.pdf",
-   "shops": [],
-   "start": "2026-09-28",
-   "task": "Kup jednorazowo min. 3 produkty Mutti (w tym koncentrat pomidorowy) i prześlij przez formularz własne zdjęcie na temat „Pokaż, jak tworzysz wyjątkowe smaki z Mutti”.",
-   "title": "Konkurs „Mutti 2026”",
-   "toBuy": "Min. 3 produkty Mutti na jednym paragonie, w tym min. 1 koncentrat pomidorowy",
-   "url": "https://www.muttikonkurs.pl/",
-   "verified": true,
-   "id": "mutti-2026-foto"
   },
   {
    "addedAt": "2026-11-25T07:57:47+01:00",
@@ -2249,21 +2179,6 @@
    "id": "play-netflix-2026"
   },
   {
-   "addedAt": "2026-11-02T08:00:00+01:00",
-   "end": "2026-11-15",
-   "note": "Wymagane wydruki 20×30–50×70 cm (koszt po stronie uczestnika); liczy się data doręczenia 15.11; bez wpisowego.",
-   "organizer": "Buskie Samorządowe Centrum Kultury",
-   "prizes": "2 000 zł i 3 000 zł w kategoriach",
-   "purchase": false,
-   "rulesUrl": "https://www.bsck.busko.pl/wp-content/uploads/2026/10/Ponidzie_2026_Regulamin-1.pdf",
-   "start": null,
-   "task": "Zgłoś do 2 zdjęć w każdej kategorii (dowolna, „Odkrywamy Ponidzie”, „Portret w czerni i bieli”); wydruki z kartą wyślij pocztą, pliki na foto@bsck.busko.pl.",
-   "title": "XXX Ogólnopolski Przegląd Fotograficzny „Ponidzie 2026”",
-   "url": "https://www.bsck.busko.pl/regulamin-xxx-ogolnopolskiego-przegladu-fotograficznego-ponidzie-2026/",
-   "verified": true,
-   "id": "ponidzie-2026-foto"
-  },
-  {
    "addedAt": "2026-11-17T07:55:00+01:00",
    "end": "2026-11-26",
    "note": "Formularz tylko raz na osobę; wymagany adres pocztowy; wysyłka tylko w Polsce; wynik mailem.",
@@ -2405,24 +2320,6 @@
    "id": "refleksy-xix"
   },
   {
-   "addedAt": "2026-11-01T07:50:00+01:00",
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+; zakaz AI; dowolny sklep w PL oprócz Notino; jeden paragon = jedno zgłoszenie; zachowaj paragon do 12.02.2027.",
-   "organizer": "Addicters (Coty)",
-   "prizes": "10 000 zł na karcie, 40 × walizka + kosmetyczka, 60 × zestaw Rimmel",
-   "purchase": true,
-   "rulesUrl": "https://www.konkursrimmel.pl/assets/regulamin.pdf",
-   "shops": [],
-   "start": "2026-10-15",
-   "task": "Kup podkład Rimmel Multitasker Blur Booster i min. 1 inny kosmetyk Rimmel w jednej transakcji, potem odpowiedz, co sprawia, że jesteś multitaskerką (maks. 1000 znaków).",
-   "title": "„Multitaskerki Rimmel w akcji”",
-   "toBuy": "Rimmel Multitasker Blur Booster + min. 1 inny produkt Rimmel",
-   "url": "https://www.konkursrimmel.pl/",
-   "verified": true,
-   "id": "rimmel-multitaskerki"
-  },
-  {
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-11-17",
    "note": "16+; zgłoszenia do 17.11 godz. 9:00; formularz online (imię, nazwisko, telefon, e-mail); praca musi być własna; zakup nie jest wymagany.",
@@ -2548,26 +2445,6 @@
    "id": "schweppes-biedronka-jesienny-wieczor"
   },
   {
-   "addedAt": "2026-10-26T07:36:00+01:00",
-   "end": "2026-11-15",
-   "minSpend": 15,
-   "note": "18+; min. 15 zł po rabatach na jednym paragonie; zachowaj oryginał paragonu; jeden paragon = jedno zgłoszenie.",
-   "organizer": "Serenada",
-   "prizes": "8 zestawów AGD Bosch/Siemens, 56 frytkownic Bosch",
-   "purchase": true,
-   "rulesUrl": "https://serdecznamoc.pl/regulaminy/Regulamin_loterii_Serenada_2026.pdf",
-   "shops": [
-    "Carrefour"
-   ],
-   "start": "2026-10-19",
-   "task": "Kup w Carrefourze sery Serenada lub Skarby Serowara za min. 15 zł na jednym paragonie i zarejestruj paragon na stronie loterii.",
-   "title": "Serenada – „Podwójna MOC SERdeczności!” w Carrefourze",
-   "toBuy": "Sery Serenada lub Skarby Serowara (jeden paragon)",
-   "url": "https://www.serdecznamoc.pl/",
-   "verified": true,
-   "id": "serenada-carrefour"
-  },
-  {
    "addedAt": "2026-12-05T07:46:51+01:00",
    "end": "2026-12-15",
    "minSpend": null,
@@ -2619,26 +2496,6 @@
    "url": "https://www.konkurssierra.pl/",
    "verified": true,
    "id": "sierra-tequila-meksyk"
-  },
-  {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-15",
-   "minSpend": null,
-   "note": "18+; zgłoszenie SMS na 4031 (koszt wg taryfy operatora); paragon fiskalny (bez faktury z NIP) – zachowaj; liczy się też zakupy.auchan.pl; jury ocenia kreatywność, 4 etapy.",
-   "organizer": "Expansja Advertising (Colian)",
-   "prizes": "4 × kupon islodycze.pl 300 zł + voucher do kina dla 2 os., 56 × voucher do kina dla 2 os.",
-   "purchase": true,
-   "rulesUrl": "https://expansja.pl/wp-content/uploads/2026/10/Regulamin_Sliwka_Naleczowska_i_Lalka.pdf",
-   "shops": [
-    "Auchan"
-   ],
-   "start": "2026-10-15",
-   "task": "Kup Śliwkę Nałęczowską w Auchan i wyślij SMS „TAK.[nr paragonu].[odpowiedź]” na 4031, kończąc zdanie „Gdyby Wokulski spróbował Śliwki Nałęczowskiej, to...” (zalecane do 160 znaków, bez polskich znaków).",
-   "title": "„Śliwka Nałęczowska i Lalka” – Auchan",
-   "toBuy": "1 opakowanie Śliwki Nałęczowskiej (190 g kartonik, 300 g bombonierka, 350 g torba, 490 g lub 250 g puszka)",
-   "url": "https://expansja.pl/wp-content/uploads/2026/10/Regulamin_Sliwka_Naleczowska_i_Lalka.pdf",
-   "verified": true,
-   "id": "sliwka-naleczowska-lalka-auchan"
   },
   {
    "addedAt": "2026-11-09T07:40:57+01:00",
