@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:43:34+01:00",
+ "updatedAt": "2026-12-08T07:42:04+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -248,23 +248,6 @@
    "url": "https://loteriawbiedronce.bobovita.pl/",
    "verified": true,
    "id": "bobovita-biedronka"
-  },
-  {
-   "end": "2026-11-16",
-   "minSpend": null,
-   "note": "18+; jeden paragon = jedno zgłoszenie; nagrody godzinowe – zgłaszaj w godz. 8:00–20:00.",
-   "organizer": "Los Mejores (Bonduelle)",
-   "prizes": "50 000 zł, 36 × zestaw Tefal Ingenio, 756 × czek BLIK 50 zł",
-   "purchase": true,
-   "rulesUrl": "https://bonduelle-lp26-admin-pl.b-cdn.net/api/homepage-uploads/file/Regulamin_Bonduelle_PL_51.pdf",
-   "shops": [],
-   "start": "2026-09-15",
-   "task": "Kup min. 2 produkty Bonduelle, wypełnij formularz i wgraj zdjęcie paragonu.",
-   "title": "„Postaw na dobre chwile” – Bonduelle",
-   "toBuy": "Min. 2 produkty Bonduelle na jednym paragonie",
-   "url": "https://wygraj.bonduelle.pl/",
-   "verified": true,
-   "id": "bonduelle"
   },
   {
    "addedAt": "2026-11-16T07:40:11+01:00",
@@ -967,6 +950,26 @@
    "id": "greenpeace-dzika-pszczola"
   },
   {
+   "addedAt": "2026-12-08T07:42:04+01:00",
+   "end": "2027-01-08",
+   "minSpend": 200,
+   "note": "18+; zakupy do 08.01.2027, zgłoszenia do 17.01.2027; paragon (nie faktura firmowa) – zachowaj oryginał; każdy paragon tylko raz.",
+   "organizer": "NOFSZA Sp. z o.o. (sklep TIM MODA)",
+   "prizes": "Toyota Aygo X (min. 4 zgłoszenia), comiesięczne ekspresy, odkurzacze, frytkownice, bony 50–500 zł",
+   "purchase": true,
+   "rulesUrl": "https://loteriagrzechuwarta.pl/pliki/regulamin-loterii.pdf",
+   "shops": [
+    "TIM MODA (online)"
+   ],
+   "start": "2026-06-11",
+   "task": "Zrób zakupy w sklepie internetowym TIM MODA za min. 200 zł na jednym paragonie i zgłoś paragon w formularzu na loteriagrzechuwarta.pl (e-mail, telefon, nr paragonu, zdjęcie paragonu) – od razu e-zdrapka.",
+   "title": "„Loteria Grzechu Warta” – II edycja (TIM MODA)",
+   "toBuy": "Zakupy w TIM MODA (timmoda.selmo.shop, sklep FB/IG lub aplikacja Selmo) za min. 200 zł na jednym paragonie",
+   "url": "https://www.loteriagrzechuwarta.pl",
+   "verified": true,
+   "id": "grzechu-warta-loteria-2"
+  },
+  {
    "addedAt": "2026-11-19T07:39:51+01:00",
    "end": "2026-12-03",
    "minSpend": null,
@@ -1219,21 +1222,6 @@
    "url": "https://www.promocjeunilever.pl/knorrxmass/",
    "verified": true,
    "id": "knorr-hellmanns-chrupiace-swieta"
-  },
-  {
-   "addedAt": "2026-11-11T07:43:55+01:00",
-   "end": "2026-11-16",
-   "note": "Do 16.11 godz. 23:59. Zgłoszenie formularzem (imię, nazwisko, e-mail, miasto). Jeden zwycięzca, wybiera komisja; ekipy dowożą nagrodę 23.11 i nagrywają materiał wideo z laureatem; imię i inicjał nazwiska publikowane. Wiek – sprawdź w regulaminie.",
-   "organizer": "Komputronik",
-   "prizes": "2 paczki sprzętu (Lenovo, Logitech G, SteelSeries, Canon i in.) o wartości ok. 20 000 zł",
-   "purchase": false,
-   "rulesUrl": "https://www.komputronik.pl/informacje/wp-content/uploads/2026/11/regulamin-konkursu.pdf",
-   "start": null,
-   "task": "W formularzu na dowozimyokazje.pl odpowiedz: „Gdyby paczka mogła sama wybrać adresata, dlaczego postawiłaby na Ciebie?” (do 500 znaków ze spacjami, tekst autorski).",
-   "title": "Komputronik – „Paczka bez adresu. Kto dowiezie?”",
-   "url": "https://www.komputronik.pl/informacje/promocje/koonkurs-komputronik-na-black-week/",
-   "verified": true,
-   "id": "komputronik-paczka-bez-adresu"
   },
   {
    "addedAt": "2026-11-05T07:39:05+01:00",
@@ -2303,6 +2291,21 @@
    "url": "https://www.loteriagourmet.pl/",
    "verified": true,
    "id": "purina-gourmet"
+  },
+  {
+   "addedAt": "2026-12-08T07:42:04+01:00",
+   "end": "2026-12-22",
+   "note": "18+; pytanie podawane tylko na antenie; 1 odpowiedź dziennie; SMS/połączenie wg taryfy operatora; zwycięzcę wybiera komisja (trafność, szczerość, humor); odbiór w Gdańsku lub kurierem.",
+   "organizer": "Radio Gdańsk S.A. w likwidacji",
+   "prizes": "15 × karta podarunkowa 2000 zł (1 dziennie, 2 w dniach 18, 21 i 22.12)",
+   "purchase": false,
+   "rulesUrl": null,
+   "start": "2026-12-07",
+   "task": "Wysłuchaj pytania dnia na antenie (ok. 6:40, pon.–pt.) i do 17:15 wyślij odpowiedź (wiadomość głosowa do 30 s lub tekst przez WhatsApp, SMS albo telefon) na nr 603 06 06 06, zaczynając od imienia i miejscowości.",
+   "title": "„Słychać, że stąd” – wygraj kartę podarunkową 2000 zł",
+   "url": "https://radiogdansk.pl/reklama-rg/radiowe-konkursy/2026/12/05/slychac-ze-stad-wygraj-karte-podarunkowa-o-wartosci-2000-zl-konkurs/",
+   "verified": true,
+   "id": "radio-gdansk-slychac-ze-stad"
   },
   {
    "addedAt": "2026-11-23T07:45:05+01:00",
