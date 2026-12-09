@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:42:04+01:00",
+ "updatedAt": "2026-12-09T07:45:54+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -905,21 +905,6 @@
    "id": "gosia-swieta-bez-spiny"
   },
   {
-   "addedAt": "2026-11-11T07:43:55+01:00",
-   "end": "2026-11-17",
-   "note": "Formularz na stronie (imię, nazwisko, adres, telefon, e-mail); dodanie książki do biblioteczki tylko sugerowane. Wysyłka tylko w Polsce. Jury.",
-   "organizer": "granice.pl",
-   "prizes": "Książka „Na Pomorzu. Zanim zapomni o nas wiatr”",
-   "purchase": false,
-   "rulesUrl": "https://www.granice.pl/regulamin",
-   "start": "2026-11-10",
-   "task": "Odpowiedz w formularzu na pytanie: jakie cechy powinna mieć kobieta, która chce przecierać szlaki w świecie zdominowanym przez mężczyzn?",
-   "title": "granice.pl – książka „Na Pomorzu. Zanim zapomni o nas wiatr”",
-   "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-na-pomorzu-zanim-zapomni-o-nas-wiatr/3065",
-   "verified": true,
-   "id": "granice-na-pomorzu-wiatr"
-  },
-  {
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-19",
    "note": "Formularz na stronie (imię, nazwisko, adres, telefon, e-mail); jedno zgłoszenie na osobę; wysyłka tylko w Polsce; jury.",
@@ -1361,26 +1346,6 @@
    "url": "https://sarp.krakow.pl/2026/10/19/konkurs-na-logotyp-i-podstawowa-identyfikacje-wizualna-miedzynarodowego-biennale-architektury-krakow-2027/",
    "verified": true,
    "id": "logo-mba"
-  },
-  {
-   "addedAt": "2026-11-05T07:39:05+01:00",
-   "end": "2026-11-17",
-   "minSpend": null,
-   "note": "18+; zakupy tylko 4–10.11, zgłoszenia do 17.11; zakaz AI; bez zdjęć i linków w odpowiedzi; wymagana Żappka.",
-   "organizer": "Cukier Works (dla Lorenz)",
-   "prizes": "10 × 2000 zł, 30 × drukarka Instax Square Link z wkładem, 50 × zestaw snacków Lorenz",
-   "purchase": true,
-   "rulesUrl": "https://paczkalorenz.pl/wp-content/uploads/2026/11/fundusz-domowka-regulamin-2026-11-02.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup 2 produkty Lorenz w Żabce z aplikacją Żappka (quest), odbierz kod i na paczkalorenz.pl/domowkaplus odpowiedz, jak podkręcisz domówkę dofinansowaniem 2000 zł (do 300 znaków).",
-   "title": "„Fundusz Domówka+” – Lorenz w Żabce",
-   "toBuy": "2 produkty Lorenz (Crunchips, Curly, Monster Munch, Wiejskie Ziemniaczki, Nic Nac's, Lajkonik) z aplikacją Żappka",
-   "url": "https://paczkalorenz.pl/konkursy-i-aktywacje/domowkaplus/",
-   "verified": true,
-   "id": "lorenz-domowka-plus-zabka"
   },
   {
    "addedAt": "2026-12-02T07:42:54+01:00",
@@ -2321,21 +2286,6 @@
    "url": "https://klubskolwin.pl/index.php/konkursy/xix-ogolnopolski-konkurs-poetycki-refleksy/",
    "verified": true,
    "id": "refleksy-xix"
-  },
-  {
-   "addedAt": "2026-11-12T07:45:00+01:00",
-   "end": "2026-11-17",
-   "note": "16+; zgłoszenia do 17.11 godz. 9:00; formularz online (imię, nazwisko, telefon, e-mail); praca musi być własna; zakup nie jest wymagany.",
-   "organizer": "Grupa RMF (RMF FM)",
-   "prizes": "1000 zł (nagroda główna na antenie) + 2 × 500 zł",
-   "purchase": false,
-   "rulesUrl": "https://www.rmf.fm/regulamin-konkursow",
-   "start": null,
-   "task": "W formularzu na stronie RMF FM napisz swój sprawdzony trik na trzymanie wydatków w ryzach (maks. 200 znaków).",
-   "title": "RMF FM – „Graj o 1000 zł!” (KRUK – Odpowiedzialnie. To się ceni)",
-   "url": "https://www.rmf.fm/r/kruk-trzymajmy-sie-zasad.html",
-   "verified": true,
-   "id": "rmf-kruk-trzymaj-wydatki"
   },
   {
    "addedAt": "2026-11-29T07:45:30+01:00",
