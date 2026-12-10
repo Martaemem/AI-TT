@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:45:54+01:00",
+ "updatedAt": "2026-12-10T07:43:37+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -571,26 +571,6 @@
    "url": "https://loteriadawtona.pl/",
    "verified": true,
    "id": "dawtona-wielka-loteria"
-  },
-  {
-   "addedAt": "2026-10-26T07:36:00+01:00",
-   "end": "2026-11-18",
-   "minSpend": 49,
-   "note": "18+; wymagana aplikacja i Delikarta; zdrAPPka też za produkty partnerskie (od 10 zł) i 1 dziennie za logowanie; maks. 30 dziennie; wymagana zgoda na przekazanie informacji o wygranej do Eurocash Franczyza.",
-   "organizer": "Grzegrzółka Loterie (Delikatesy Centrum)",
-   "prizes": "42 × Thermomix TM7, 4200 rabatów po 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.delikatesy.pl/regulamin-loterii-deszcz-prezentow",
-   "shops": [
-    "Delikatesy Centrum"
-   ],
-   "start": "2026-10-08",
-   "task": "W aplikacji Delikatesy Centrum zbieraj wirtualne zdrAPPki – za każde 49 zł zakupów z Delikartą, za produkty partnerskie lub za codzienne logowanie – i zdrapuj je w aplikacji.",
-   "title": "„Jesienny deszcz świątecznych prezentów” – Delikatesy Centrum",
-   "toBuy": "Zakupy z kartą Delikarta (zdrAPPka za każde 49 zł)",
-   "url": "https://www.delikatesy.pl/loteria",
-   "verified": true,
-   "id": "delikatesy-centrum-deszcz"
   },
   {
    "addedAt": "2026-11-04T07:38:30+01:00",
@@ -1172,25 +1152,6 @@
    "id": "kdk-orllo-listopad"
   },
   {
-   "end": "2026-11-18",
-   "minSpend": 59,
-   "note": "18+; zachowaj oryginał paragonu; jeden paragon = jedno zgłoszenie; losowanie 20.11.2026.",
-   "organizer": "SMOLAR (Kimoco)",
-   "prizes": "Hyundai Kona, 10 × Galaxy Z Flip8, 20 × Galaxy Watch8",
-   "purchase": true,
-   "rulesUrl": "https://loteriakimoco.smolar.pl/regulaminy/Regulamin_loterii_Kimoco_Korean_Power.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-10-15",
-   "task": "Kup produkty Kimoco za min. 59 zł na jednym paragonie w Rossmannie (także rossmann.pl) i zarejestruj paragon w formularzu loterii.",
-   "title": "„Korean power” – Kimoco w Rossmannie",
-   "toBuy": "Kosmetyki Kimoco",
-   "url": "https://loteriakimoco.smolar.pl/",
-   "verified": true,
-   "id": "kimoco-rossmann"
-  },
-  {
    "addedAt": "2026-11-13T07:39:30+01:00",
    "end": "2026-12-23",
    "minSpend": null,
@@ -1685,26 +1646,6 @@
    "url": "https://www.natural.pl/konkurs",
    "verified": true,
    "id": "natural-moje-suplementy-2026"
-  },
-  {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-18",
-   "minSpend": 20,
-   "note": "18+; SMS 0,62 zł z VAT; jeden paragon = jedno zgłoszenie; zachowaj paragon do 19.01.2027; wykluczone mleka początkowe i produkty dla dzieci do 3 lat; liczy się też intermarche.pl.",
-   "organizer": "Unique One (Nestlé Polska)",
-   "prizes": "20 000 zł (losowanie 24.11), 250 × bon Intermarché 200 zł, 50 × bon 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://uniqueone.pl/wp-content/uploads/2026/11/REGULAMIN_loterii-audioteksowej_Jesienna_moc_nagrod_od_Nestle_2026.pdf",
-   "shops": [
-    "Intermarché"
-   ],
-   "start": "2026-11-05",
-   "task": "Kup produkty Nestlé za min. 20 zł na jednym paragonie w Intermarché i wyślij SMS z numerem paragonu na 70966 – od razu dowiesz się o nagrodzie natychmiastowej.",
-   "title": "„Jesienna moc nagród od Nestlé” – Intermarché",
-   "toBuy": "Produkty Nestlé z listy (m.in. Nescafé, KitKat, Lion, Winiary, Maggi, Nesquik) za min. 20 zł na jednym paragonie",
-   "url": "https://intermarche.pl/konkurs/jesienna-moc-nagrod-od-nestle/",
-   "verified": true,
-   "id": "nestle-intermarche-jesienna-moc"
   },
   {
    "addedAt": "2026-10-28T07:37:02+01:00",
@@ -2303,26 +2244,6 @@
    "id": "rmf-mediaexpert-pogotowie-prezentowe"
   },
   {
-   "addedAt": "2026-11-07T07:39:50+01:00",
-   "end": "2026-11-18",
-   "minSpend": null,
-   "note": "18+, tylko członkowie Klubu Rossmann w aplikacji; ZAKAZ AI w odpowiedzi; zakupy w sklepie lub online na tę samą kartę.",
-   "organizer": "Rossmann (fundator Nutricia)",
-   "prizes": "100 × karta podarunkowa Rossmann 100 zł; każdy dostaje kupon na Bebiko PRO+",
-   "purchase": true,
-   "rulesUrl": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-%E2%80%93-lepiej-rosnie-sie-razem-%E2%80%9D-1567161045850562560.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-05",
-   "task": "W aplikacji Rossmann PL kup 2 produkty z puli misji (Bebiko) na kartę Klubu Rossmann i odpowiedz w aplikacji: „Jaki wspólny moment pokazał Ci ostatnio, że razem tworzycie świetny zespół?”.",
-   "title": "Misja Zakupowa „Lepiej rośnie się razem” – Rossmann",
-   "toBuy": "2 produkty z puli misji (Bebiko – lista w aplikacji), mogą być na kilku paragonach",
-   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-%E2%80%93-lepiej-rosnie-sie-razem-%E2%80%9D-1567161045850562560.pdf",
-   "verified": true,
-   "id": "rossmann-misja-bebiko"
-  },
-  {
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-11-25",
    "minSpend": null,
@@ -2755,6 +2676,26 @@
    "url": "https://konkurswellapro.pl/",
    "verified": true,
    "id": "wella-rossmann-metamorfoza"
+  },
+  {
+   "addedAt": "2026-12-10T07:43:37+01:00",
+   "end": "2026-12-16",
+   "minSpend": null,
+   "note": "18+; zakup tylko w Intermarché; zachowaj paragon; zgłoszenie formularzem (nr paragonu, data, sklep, zdjęcie paragonu).",
+   "organizer": "SMOLAR (Woseba)",
+   "prizes": "2 × 10 000 zł na wakacje, 6 × ekspres De'Longhi z zestawem kaw, 20 plecaków i 20 walizek Puccini",
+   "purchase": true,
+   "rulesUrl": "https://loteriawoseba.pl/regulaminy/Regulamin_loteria_WOSEBA_2026.pdf",
+   "shops": [
+    "Intermarché"
+   ],
+   "start": "2026-12-03",
+   "task": "Kup dowolną kawę Woseba (mieloną, ziarnistą lub rozpuszczalną) w Intermarché i zarejestruj dowód zakupu w formularzu na stronie loterii.",
+   "title": "„WOSEBA – rozgrzej zimę smakiem wygranej!” w Intermarché",
+   "toBuy": "Dowolna kawa Woseba",
+   "url": "https://loteriawoseba.pl/",
+   "verified": true,
+   "id": "woseba-intermarche-rozgrzej-zime"
   },
   {
    "addedAt": "2026-12-06T07:52:21+01:00",
