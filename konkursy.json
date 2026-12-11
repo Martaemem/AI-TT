@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:43:37+01:00",
+ "updatedAt": "2026-12-11T07:45:48+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -885,21 +885,6 @@
    "id": "gosia-swieta-bez-spiny"
   },
   {
-   "addedAt": "2026-11-14T07:40:02+01:00",
-   "end": "2026-11-19",
-   "note": "Formularz na stronie (imię, nazwisko, adres, telefon, e-mail); jedno zgłoszenie na osobę; wysyłka tylko w Polsce; jury.",
-   "organizer": "granice.pl",
-   "prizes": "Książka „Skwar” Klaudii Winko",
-   "purchase": false,
-   "rulesUrl": "https://www.granice.pl/regulamin",
-   "start": "2026-11-12",
-   "task": "Odpowiedz w formularzu: co jest ważniejsze w rozwiązywaniu zagadek – intuicja, spostrzegawczość czy logiczne myślenie – i dlaczego?",
-   "title": "granice.pl – książka „Skwar”",
-   "url": "https://www.granice.pl/konkurs/wygraj-ksiazke-skwar/3066",
-   "verified": true,
-   "id": "granice-skwar"
-  },
-  {
    "addedAt": "2026-12-05T07:46:51+01:00",
    "end": "2026-12-11",
    "note": "Bez opłat; niepełnoletni za zgodą opiekuna. Formularz zawiera zgodę na kontakt mailowy od Greenpeace (regulamin nie mówi jasno, czy obowiązkowa). Ocenia komisja; brak limitu znaków. Nagroda do paczkomatu.",
@@ -1080,26 +1065,6 @@
    "url": "https://loteriajacobs.pl/",
    "verified": true,
    "id": "jacobs-dino"
-  },
-  {
-   "addedAt": "2026-11-13T07:39:30+01:00",
-   "end": "2026-11-19",
-   "minSpend": null,
-   "note": "18+; zakup 11–17.11, zgłoszenia do 19.11; zakaz tekstów tworzonych przy pomocy AI; 1 kod = 1 zgłoszenie; sprzeciw wobec marketingu bezpośredniego = rezygnacja z udziału.",
-   "organizer": "Obiekt Studio (dla CEDC International)",
-   "prizes": "5 × kontroler Pioneer DJ DDJ-FLX4, 100 × zestaw domówkowy Jägermeister",
-   "purchase": true,
-   "rulesUrl": "https://zappka.app/wp-content/uploads/2026/11/Quest-Jagermeister.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-11",
-   "task": "Kup w Żabce Jägermeistera (min. 100 ml) ze zeskanowaną Żappką, odbierz kod w aplikacji, przejdź bramkę wiekową na stronie i odpowiedz: „Jak planujesz spędzić jesień ze swoim stadem?” (do 500 znaków).",
-   "title": "„Jesień z Jägerem” – Żabka",
-   "toBuy": "1 Jägermeister lub Jägermeister Orange (min. 100 ml), zakup z Żappką",
-   "url": "https://www.jagerwzabce.pl/",
-   "verified": true,
-   "id": "jager-jesien-zabka"
   },
   {
    "addedAt": "2026-11-06T07:38:46+01:00",
@@ -1720,26 +1685,6 @@
    "id": "nivea-men-wygrana"
   },
   {
-   "addedAt": "2026-11-10T07:40:48+01:00",
-   "end": "2026-11-19",
-   "minSpend": null,
-   "note": "Konkurs (ocena odpowiedzi); zakup w okresie 5–19.11; zachowaj paragon; wiek i limit znaków sprawdź w regulaminie (PDF nie dał się dziś odczytać).",
-   "organizer": "GoldenSubmarine (dla NIVEA)",
-   "prizes": "150 × bluza Chiara Wear",
-   "purchase": true,
-   "rulesUrl": "https://www.goldensubmarine.com/regulaminy/Nivea/nivea-regulamin-konkursu-repair-and-care-otol-skore-komfortem.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-05",
-   "task": "Kup kosmetyk NIVEA Repair & Care lub Care w Rossmannie i w formularzu odpowiedz: „Co daje Ci poczucie przyjemnego otulenia i dlaczego?”, dołączając zdjęcie dowodu zakupu.",
-   "title": "NIVEA Repair & Care – „Otul skórę komfortem” w Rossmannie",
-   "toBuy": "1 dowolny kosmetyk NIVEA Repair & Care lub Care",
-   "url": "https://www.nivea.pl/artykuly/engage/repair",
-   "verified": true,
-   "id": "nivea-repair-care-rossmann"
-  },
-  {
    "addedAt": "2026-11-12T07:45:00+01:00",
    "end": "2026-12-14",
    "note": "18+, obywatele Polski; udział bezpłatny; termin 14.12.2026 do 15:00; ZAKAZ zdjęć generowanych przez AI i fotomontaży; JPG min. 3000 px, proporcje 3:2, z EXIF; licencja dla parku na publikację.",
@@ -2088,21 +2033,6 @@
    "id": "portalkryminalny-lowca-potworow"
   },
   {
-   "addedAt": "2026-11-13T07:39:30+01:00",
-   "end": "2026-11-19",
-   "note": "Formularz na stronie (imię, nazwisko, e-mail, telefon, adres). Bez publikacji w social media.",
-   "organizer": "portalkryminalny.pl (nagrody: Wydawnictwo Mova)",
-   "prizes": "5 egzemplarzy książki „Świeca szeptuchy”",
-   "purchase": false,
-   "rulesUrl": "https://portalkryminalny.pl/podstrona/konkursowy-savoir-vivre",
-   "start": "2026-11-10",
-   "task": "Odpowiedz w formularzu na pytanie: jaki tytuł nosi tom opowiadań grozy, w którym ukazał się tekst Pauliny Ziarko?",
-   "title": "portalkryminalny.pl – „Świeca szeptuchy”",
-   "url": "https://portalkryminalny.pl/konkursy/w-toku/konkurs-ze-swieca-szeptuchy",
-   "verified": true,
-   "id": "portalkryminalny-swieca-szeptuchy"
-  },
-  {
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2026-12-01",
    "note": "Formularz (imię, nazwisko, e-mail, miasto); zapis na newsletter nieobowiązkowy; tylko 1 nagroda.",
@@ -2116,19 +2046,6 @@
    "url": "https://portalmedialny.pl/konkursy/3576/dyrdymarki-marek-niedzwiecki.html",
    "verified": true,
    "id": "portalmedialny-dyrdymarki"
-  },
-  {
-   "end": "2026-11-19",
-   "note": "18+ (16–18 za zgodą rodzica). Udział bezpłatny, regulamin na stronie konkursu.",
-   "organizer": "portalmedialny.pl",
-   "prizes": "Książka",
-   "purchase": false,
-   "start": null,
-   "task": "Wypełnij formularz konkursowy i odpowiedz, ile lat temu odbyła się premiera filmu „Rejs” Marka Piwowskiego.",
-   "title": "portalmedialny.pl – „Start-up i venture capital”",
-   "url": "https://portalmedialny.pl/art/98177/start-up-i-venture-capital-co-nalezy-zrobic-by-skutecznie-pozyskac-finansowanie-dla-swojej-spoki-szymon-janiak.html/",
-   "verified": true,
-   "id": "portalmedialny-startup"
   },
   {
    "end": "2026-11-25",
@@ -2636,46 +2553,6 @@
    "url": "https://czas-razem.wedel.pl/",
    "verified": true,
    "id": "wedel-czas-razem"
-  },
-  {
-   "addedAt": "2026-11-05T07:39:05+01:00",
-   "end": "2026-11-19",
-   "minSpend": null,
-   "note": "18+; zakupy 4–17.11, zgłoszenia do 19.11; wymagana aplikacja Żappka; 1 kod = 1 zgłoszenie; odpowiedź niepublikowana wcześniej.",
-   "organizer": "Amooco Grzegorz Kańduła (dla LOTTE Wedel)",
-   "prizes": "2 × voucher na wyjazd w Alpy 25 000 zł, 3 × deska Burton, 5 × karta Sportano 1000 zł",
-   "purchase": true,
-   "rulesUrl": "https://tripzwedlem.pl/pliki/regulamin.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup w Żabce min. 3 produkty E.Wedel w jednej transakcji z aplikacją Żappka, odbierz kod i na tripzwedlem.pl dokończ zdanie „Mój górski vibe to...” (do 500 znaków).",
-   "title": "„Zabierz E.Wedel w góry!” – Żabka",
-   "toBuy": "min. 3 produkty E.Wedel w jednej transakcji, z aplikacją Żappka",
-   "url": "https://tripzwedlem.pl/",
-   "verified": true,
-   "id": "wedel-zabka-gory"
-  },
-  {
-   "addedAt": "2026-11-17T07:55:00+01:00",
-   "end": "2026-11-19",
-   "minSpend": null,
-   "note": "18+; każde zgłoszenie = nowy paragon i nowa odpowiedź; paragon z NIP nieważny; nagroda główna wymaga przyjazdu do Warszawy (01–04.2027); licencja na odpowiedź dla organizatora; 1 nagroda na osobę.",
-   "organizer": "GoldenSubmarine (dla Wella Poland)",
-   "prizes": "Metamorfoza u stylistki w Warszawie z dojazdem i noclegiem dla 2 osób (6500 zł), 200 × prostownica GHD Duet Style",
-   "purchase": true,
-   "rulesUrl": "https://konkurswellapro.pl/doc/regulamin_konkursu_wella_professionals_wygraj_metamorfoze.pdf?v=jm45kr",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-05",
-   "task": "Kup produkt Wella Professionals w Rossmannie, zgłoś paragon w formularzu i odpowiedz: „Jak wyglądałaby Twoja wymarzona metamorfoza z Wella Professionals?” (do 500 znaków).",
-   "title": "„Wygraj metamorfozę z Wella Professionals” – Rossmann",
-   "toBuy": "min. 1 produkt Wella Professionals (sklep stacjonarny lub rossmann.pl)",
-   "url": "https://konkurswellapro.pl/",
-   "verified": true,
-   "id": "wella-rossmann-metamorfoza"
   },
   {
    "addedAt": "2026-12-10T07:43:37+01:00",
