@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:45:48+01:00",
+ "updatedAt": "2026-12-12T07:40:30+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -649,26 +649,6 @@
    "id": "duracell-skanuj-wygraj-2026"
   },
   {
-   "addedAt": "2026-11-06T07:38:46+01:00",
-   "end": "2026-11-20",
-   "minSpend": null,
-   "note": "18+; także superpharm.pl; jeden paragon = jedno zgłoszenie; zachowaj oryginał paragonu do 22.01.2027.",
-   "organizer": "L’Oréal Polska (koordynator Columbit)",
-   "prizes": "2 × voucher do Odyssey Club Hotel Wellness & SPA (3290 zł), 20 × karta Super-Pharm 100 zł, 50 × zestaw Elseve Hyaluron Plump",
-   "purchase": true,
-   "rulesUrl": "https://lorealeventy-pl.beauty-campaigns.com/uploads/media/b/6aeb43883d17d371286889.pdf",
-   "shops": [
-    "Super-Pharm"
-   ],
-   "start": "2026-11-06",
-   "task": "Kup 2 produkty Elseve (w tym maskę, serum lub olejek), wgraj zdjęcie paragonu i odpowiedz, jaki efekt chcesz osiągnąć dzięki rytuałowi Elseve (do 300 znaków).",
-   "title": "„Odkryj swój rytuał Elseve” – Super-Pharm",
-   "toBuy": "2 produkty Elseve naraz, w tym min. 1 maska, serum lub olejek",
-   "url": "https://lorealeventy-pl.beauty-campaigns.com/konkurs-odkryj-swoj-rytual-elseve",
-   "verified": true,
-   "id": "elseve-super-pharm-rytual"
-  },
-  {
    "end": "2027-05-10",
    "note": "Zakaz tekstów generowanych przez AI (wolno tylko do pisowni/formatowania). Jeden tekst na osobę. Dwa pliki PDF: esej z godłem + dane autora.",
    "organizer": "Fundacja na Rzecz Myślenia im. Barbary Skargi",
@@ -681,25 +661,6 @@
    "url": "https://barbaraskarga.org/content/ogloszenie_konkursu/fundacja-na-rzecz-myslenia-im-barbary-skargi-oglasza-konkurs-na-esej",
    "verified": true,
    "id": "esej-demokracja"
-  },
-  {
-   "end": "2026-11-20",
-   "minSpend": 69.99,
-   "note": "18+; tylko jedno zgłoszenie na osobę; paragon do jednorazowego użycia.",
-   "organizer": "2DM (Merkury S.A.)",
-   "prizes": "iPhone 17 Pro, 3 × słuchawki JBL, 40 × powerbank Xiaomi + zestawy Essenherb",
-   "purchase": true,
-   "rulesUrl": "https://www.essenherb.pl/regulamin.pdf",
-   "shops": [
-    "Hebe"
-   ],
-   "start": "2026-10-21",
-   "task": "Kup Essenherb za min. 69,99 zł w Hebe, wgraj paragon i odpowiedz, jaką energię chcesz obudzić w swojej skórze (maks. 700 znaków).",
-   "title": "Essenherb w Hebe – „Obudź energię swojej skóry”",
-   "toBuy": "Kosmetyki Essenherb",
-   "url": "https://www.essenherb.pl/",
-   "verified": true,
-   "id": "essenherb-hebe"
   },
   {
    "end": "2026-11-28",
