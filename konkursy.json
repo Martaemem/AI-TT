@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:40:30+01:00",
+ "updatedAt": "2026-12-13T07:43:34+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -228,26 +228,6 @@
    "url": "https://www.smolar.pl/loteria-blix",
    "verified": true,
    "id": "blix-swiateczna-loteria"
-  },
-  {
-   "addedAt": "2026-11-04T07:38:30+01:00",
-   "end": "2026-11-21",
-   "minSpend": null,
-   "note": "18+; zachowaj oryginalny paragon do 9.02.2027; 1 paragon = 1 zgłoszenie; jeden numer telefonu; zgody marketingowe dobrowolne.",
-   "organizer": "Albedo Marketing (dla Nutricia)",
-   "prizes": "3 × 15 000 zł (tygodniowe), 220 e-kodów Biedronka po 200 zł, 100 kalendarzy adwentowych BoboVita",
-   "purchase": true,
-   "rulesUrl": "https://loteriawbiedronce.bobovita.pl/storage/1/Regulamin_loterii_promocyjnej_Bobovita_w_Biedronce_2-%281%29.pdf",
-   "shops": [
-    "Biedronka"
-   ],
-   "start": "2026-11-02",
-   "task": "Kup jednorazowo min. 4 produkty BoboVita w Biedronce i zarejestruj paragon (numer, data, zdjęcie) oraz numer telefonu na stronie loterii.",
-   "title": "Loteria „BoboVita w Biedronce”",
-   "toBuy": "min. 4 produkty BoboVita na jednym paragonie",
-   "url": "https://loteriawbiedronce.bobovita.pl/",
-   "verified": true,
-   "id": "bobovita-biedronka"
   },
   {
    "addedAt": "2026-11-16T07:40:11+01:00",
@@ -746,6 +726,26 @@
    "id": "ferrero-rocher-zloty-blask-2026"
   },
   {
+   "addedAt": "2026-12-13T07:43:34+01:00",
+   "end": "2026-12-31",
+   "minSpend": 35,
+   "note": "18+, konsument; zgłoszenie SMS wg stawki operatora; każde 35 zł = 1 zgłoszenie; zachowaj paragon (weryfikacja do 14.02.2027); odpowiedź własna, niepublikowana; zgoda marketingowa nieobowiązkowa.",
+   "organizer": "Los Mejores sp. z o.o. (dla RB Hygiene Home Poland)",
+   "prizes": "10 000 zł, 2 × robot sprzątający Bosch, 20 × karta Auchan 400 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.wyczyscnagrody.pl/akcje/115_Regulamin.pdf",
+   "shops": [
+    "Auchan"
+   ],
+   "start": "2026-12-03",
+   "task": "Kup Finish i/lub Vanish za min. 35 zł w Auchan i wyślij SMS na 4321: zima.numer dowodu zakupu.odpowiedź na pytanie „Jak sprawić, aby zima była czysta bez wysiłku?” (max 160 znaków).",
+   "title": "„Czysto, łatwo, bez wysiłku!” – Finish i Vanish w Auchan",
+   "toBuy": "Produkty Finish i/lub Vanish za min. 35 zł na jednym dowodzie zakupu",
+   "url": "https://www.wyczyscnagrody.pl/akcje/115.html",
+   "verified": true,
+   "id": "finish-vanish-auchan-czysto-latwo"
+  },
+  {
    "addedAt": "2026-12-03T07:44:34+01:00",
    "end": "2026-12-23",
    "minSpend": 35,
@@ -764,6 +764,26 @@
    "url": "https://www.wyczyscnagrody.pl/akcje/113.html",
    "verified": true,
    "id": "finish-vanish-kaufland-swieta-lsniace"
+  },
+  {
+   "addedAt": "2026-12-13T07:43:34+01:00",
+   "end": "2026-12-23",
+   "minSpend": 35,
+   "note": "Sprawdzone na oficjalnej stronie akcji (regulaminu PDF nie udało się dziś otworzyć – przed udziałem sprawdź wiek, zapewne 18+). Zgłoszenie SMS wg stawki operatora; zachowaj paragon. Startuje 14.12.",
+   "organizer": "Los Mejores sp. z o.o.",
+   "prizes": "2 × robot kuchenny Bosch MUM, 4 × zmywarka Bosch, 10 × frytkownica Bosch",
+   "purchase": true,
+   "rulesUrl": "https://www.wyczyscnagrody.pl/akcje/116_Regulamin.pdf",
+   "shops": [
+    "E.Leclerc"
+   ],
+   "start": "2026-12-14",
+   "task": "Kup Finish i/lub Vanish za min. 35 zł w E.Leclerc i wyślij SMS na 4321: prezenty.numer paragonu.odpowiedź na pytanie „Czym zaskoczysz bliskich na święta?” (max 160 znaków łącznie).",
+   "title": "„Plamy znikają. Prezenty zostają!” – Finish i Vanish w E.Leclerc",
+   "toBuy": "Produkty Finish i/lub Vanish za min. 35 zł",
+   "url": "https://www.wyczyscnagrody.pl/akcje/116.html",
+   "verified": true,
+   "id": "finish-vanish-leclerc-plamy-prezenty"
   },
   {
    "addedAt": "2026-11-20T07:38:41+01:00",
