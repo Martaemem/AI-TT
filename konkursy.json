@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T07:43:34+01:00",
+ "updatedAt": "2026-12-14T07:44:30+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -1187,6 +1187,24 @@
    "id": "kupiec-wspolne-chwile"
   },
   {
+   "addedAt": "2026-12-14T07:43:00+01:00",
+   "end": "2026-12-16",
+   "minSpend": null,
+   "note": "18+; zakaz tekstów generowanych przez AI; 1 paragon = 1 zgłoszenie, maks. 6 zgłoszeń i 1 nagroda na osobę; zachowaj paragon; bez symboli religijnych; zgłoszenia do 16.12 23:59.",
+   "organizer": "Change/Serviceplan Sp. z o.o. (dla SM MLEKPOL w Grajewie)",
+   "prizes": "6 × robot planetarny Bosch, 20 × multicooker Tefal, 25 × głośnik JBL",
+   "purchase": true,
+   "rulesUrl": "https://laciate.pl/wp-content/uploads/2026/12/reg02_12.pdf",
+   "shops": [],
+   "start": "2026-12-02",
+   "task": "Kup 2 produkty Łaciate na jednym paragonie i w formularzu opisz, jak produkty Łaciate uratowały Twoje święta (do 500 znaków ze spacjami), dołącz zdjęcie paragonu.",
+   "title": "„Jak Łaciate uratowało Twoje święta?” – świąteczny konkurs Łaciate 2026",
+   "toBuy": "2 produkty Łaciate z listy w regulaminie (na jednym paragonie)",
+   "url": "https://laciate.pl/",
+   "verified": true,
+   "id": "laciate-uratowalo-swieta-2026"
+  },
+  {
    "addedAt": "2026-12-03T07:44:34+01:00",
    "end": "2026-12-31",
    "minSpend": 20,
@@ -1344,26 +1362,6 @@
    "url": "https://konkursmanuka.pl/",
    "verified": true,
    "id": "manuka-health-pokaz-swiat"
-  },
-  {
-   "addedAt": "2026-11-11T07:43:55+01:00",
-   "end": "2026-11-22",
-   "minSpend": null,
-   "note": "18+. Zgłoszenie formularzem (bez publikacji w social media; formularz może pytać o nazwę konta IG/TikTok). Praca musi być własna i oryginalna. Paragon zachowaj do 31.12.2026; 1 paragon = 1 zgłoszenie.",
-   "organizer": "L’Oréal Polska (koordynator: ENYO)",
-   "prizes": "5 × brunch z Lilą Janowską w Warszawie + dojazd + kosmetyki (1262 zł), 50 × zestaw Maybelline (739 zł)",
-   "purchase": true,
-   "rulesUrl": "https://lorealeventy-pl.beauty-campaigns.com/uploads/media/d/6aec36490ec51895854321.pdf",
-   "shops": [
-    "Hebe"
-   ],
-   "start": "2026-11-05",
-   "task": "Kup bazę Grippy Serum lub podkład Super Stay Lumi Matte Maybelline w Hebe i w formularzu dokończ zdanie: „Jaki najbardziej szalony dzień musiał przetrwać Twój ultratrwały makijaż?” (do 300 znaków) + zdjęcie paragonu.",
-   "title": "„Zostań bestie Lili Janowskiej” – Maybelline w Hebe",
-   "toBuy": "1 produkt: baza Grippy Serum lub podkład Super Stay Lumi Matte (odcienie 090–128) – Hebe stacjonarnie lub hebe.pl",
-   "url": "https://lorealeventy-pl.beauty-campaigns.com/konkurs-maybelline-bestie",
-   "verified": true,
-   "id": "maybelline-hebe-bestie"
   },
   {
    "end": "2026-11-29",
