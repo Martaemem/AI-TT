@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:44:30+01:00",
+ "updatedAt": "2026-12-15T07:53:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -551,6 +551,21 @@
    "url": "https://loteriadawtona.pl/",
    "verified": true,
    "id": "dawtona-wielka-loteria"
+  },
+  {
+   "addedAt": "2026-12-15T07:51:25+01:00",
+   "end": "2027-03-31",
+   "note": "Kat. A 18+; jeden gatunek i jedno zgłoszenie na osobę; bez wpisowego; mail do 31.03 godz. 23:59 lub data stempla; załączniki 1a i 2 podpisane; zgoda na publikację nagrodzonych utworów.",
+   "organizer": "WiMBP im. dr. Witolda Bełzy w Bydgoszczy",
+   "prizes": "Nagrody pieniężne i rzeczowe (kwot nie podano), publikacja w almanachu",
+   "purchase": false,
+   "rulesUrl": "https://biblioteka.bydgoszcz.pl/wp-content/uploads/2026/11/Regulamin-VII-Ogolnopolskiego-Konkursu-Literackiego-im.-Wandy-Dobaczewskiej.pdf",
+   "start": "2026-11-23",
+   "task": "Wyślij do 3 wierszy ALBO prozę do 5400 znaków ze spacjami (Calibri 12), podpisane godłem, mailem na promocja@wimbp.bydgoszcz.pl lub pocztą. Utwory niepublikowane i nienagradzane.",
+   "title": "VII Ogólnopolski Konkurs Literacki im. Wandy Dobaczewskiej „Na chwałę słońca”",
+   "url": "https://biblioteka.bydgoszcz.pl/wydarzenia/vii-ogolnopolski-konkurs-literacki-im-wandy-dobaczewskiej-na-chwale-slonca/",
+   "verified": true,
+   "id": "dobaczewska-na-chwale-slonca-vii"
   },
   {
    "addedAt": "2026-11-04T07:38:30+01:00",
@@ -2012,6 +2027,21 @@
    "id": "portalkryminalny-lowca-potworow"
   },
   {
+   "addedAt": "2026-12-15T07:51:25+01:00",
+   "end": "2026-12-20",
+   "note": "Jedno zgłoszenie na osobę; formularz wymaga imienia, nazwiska, e-maila i adresu; wysyłka nagród tylko w Polsce. Newsletter opcjonalny.",
+   "organizer": "Portal Kryminalny (nagrody: Wydawnictwo Afera)",
+   "prizes": "5 × książka „Najgorsze obawy”",
+   "purchase": false,
+   "rulesUrl": "https://portalkryminalny.pl/podstrona/konkursowy-savoir-vivre",
+   "start": "2026-12-10",
+   "task": "W formularzu na stronie konkursu odpowiedz, którą częścią cyklu „Detektywi z Trójcy Świętej” jest powieść „Najgorsze obawy” Michala Sýkory.",
+   "title": "portalkryminalny.pl – „Konkurs z Najgorszymi obawami”",
+   "url": "https://portalkryminalny.pl/konkursy/w-toku/konkurs-z-najgorszymi-obawami",
+   "verified": true,
+   "id": "portalkryminalny-najgorsze-obawy"
+  },
+  {
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2026-12-01",
    "note": "Formularz (imię, nazwisko, e-mail, miasto); zapis na newsletter nieobowiązkowy; tylko 1 nagroda.",
@@ -2125,6 +2155,21 @@
    "id": "refleksy-xix"
   },
   {
+   "addedAt": "2026-12-15T07:51:25+01:00",
+   "end": "2026-12-16",
+   "note": "16+; zgłoszenia do 16.12 godz. 18:00; odpowiedź musi być samodzielną twórczością (bez AI); RMF dostaje licencję na odpowiedź.",
+   "organizer": "Grupa RMF (sponsor: ESET)",
+   "prizes": "5 × karta podarunkowa Media Markt 800 zł + gadżety ESET",
+   "purchase": false,
+   "rulesUrl": "https://www.rmf.fm/regulamin-konkursow",
+   "start": null,
+   "task": "W formularzu na stronie RMF FM napisz, przy jakiej piosence najlepiej przygotowuje Ci się do świąt (sprzątanie) – maks. 200 znaków.",
+   "title": "RMF FM – „Muzyczne przygotowania do świąt z ESET”",
+   "url": "https://www.rmf.fm/r/eset-2026.html",
+   "verified": true,
+   "id": "rmf-eset-muzyczne-przygotowania"
+  },
+  {
    "addedAt": "2026-11-29T07:45:30+01:00",
    "end": "2026-12-23",
    "note": "16+; zgłoszenia do 23.12 godz. 06:00; wybiera komisja; wygrać można raz; laureat może płacić 10% podatku; licencja na tekst; obowiązuje ogólny regulamin konkursów RMF FM.",
@@ -2138,6 +2183,21 @@
    "url": "https://www.rmf.fm/r/mediaexpert-pogotowie-prezentowe.html",
    "verified": true,
    "id": "rmf-mediaexpert-pogotowie-prezentowe"
+  },
+  {
+   "addedAt": "2026-12-15T07:51:25+01:00",
+   "end": "2026-12-18",
+   "note": "16+; zgłoszenia do 19.12 godz. 6:00 (więc najpóźniej w nocy 18/19.12); odpowiedź musi być samodzielną twórczością (bez AI); RMF dostaje licencję na odpowiedź.",
+   "organizer": "Grupa RMF (sponsor: PKO Bank Polski)",
+   "prizes": "5000 zł przelewem na konto zwycięzcy",
+   "purchase": false,
+   "rulesUrl": "https://www.rmf.fm/regulamin-konkursow",
+   "start": null,
+   "task": "Wypełnij formularz na stronie RMF FM i odpowiedz na pytanie konkursowe – maks. 200 znaków.",
+   "title": "RMF FM – „Graj o 5000 zł na city break w Berlinie” (PKO BP)",
+   "url": "https://www.rmf.fm/r/pko-berlin.html",
+   "verified": true,
+   "id": "rmf-pko-berlin"
   },
   {
    "addedAt": "2026-11-14T07:40:02+01:00",
