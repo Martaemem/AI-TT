@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T07:53:00+01:00",
+ "updatedAt": "2026-12-16T07:47:10+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -604,26 +604,6 @@
    "url": "https://www.psb.pokojmarzendulux.pl/",
    "verified": true,
    "id": "dulux-easycare-psb"
-  },
-  {
-   "addedAt": "2026-11-19T07:39:51+01:00",
-   "end": "2026-11-24",
-   "minSpend": null,
-   "note": "16+ (niepełnoletni – zgoda opiekuna); zakaz odpowiedzi w całości wygenerowanych przez AI; zgłoszenie tylko na stronie; zachowaj paragon do 31.03.2027; brak obowiązkowych zgód marketingowych.",
-   "organizer": "AD Butik sp. z o.o. (dla Fazer Poland)",
-   "prizes": "Vouchery turystyczne 2×2000 zł, 2× dwie pary AirPods, 10× dwie bluzy Dumle, 10× dwa kody BLIK po 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://dumle.pl/dokumenty/Regulamin-konkursu-Buy-2-And-Share-Win-Together.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-18",
-   "task": "Kup 2 produkty Dumle w Żabce ze skanem Żappki, odbierz kod z questu w aplikacji, wpisz go na dumle.pl i odpowiedz: „Z kim najchętniej spędzasz każdą wolną chwilę?” (do 200 znaków).",
-   "title": "„Buy 2 & Share. Win Together” – Dumle w Żabce",
-   "toBuy": "2 produkty Dumle (1 lub 2 transakcje, ze skanem Żappki)",
-   "url": "https://dumle.pl/",
-   "verified": true,
-   "id": "dumle-zabka-buy2-share"
   },
   {
    "addedAt": "2026-11-05T07:39:05+01:00",
