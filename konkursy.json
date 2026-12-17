@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T07:47:10+01:00",
+ "updatedAt": "2026-12-17T07:46:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -435,6 +435,26 @@
    "id": "coca-cola-swietuj-arlamow"
   },
   {
+   "addedAt": "2026-12-17T07:44:00+01:00",
+   "end": "2026-12-25",
+   "minSpend": null,
+   "note": "18+. Zakupy do 22.12 (regulamin podaje też 23.12 17:00 – lepiej kupić do 22.12), kod wpisz do 25.12 godz. 12:00. Także Żabka Nano. 2 produkty = 1 kod.",
+   "organizer": "Albedo Marketing (Coca-Cola HBC Polska)",
+   "prizes": "40 000 zł + 457 nagród natychmiastowych (iPhone 18 Pro, Dyson Airwrap, Steam Deck, vouchery)",
+   "purchase": true,
+   "rulesUrl": "https://www.coca-cola.com/pl/pl/offerings/zabka/regulamin-loterii",
+   "shops": [
+    "Żabka"
+   ],
+   "start": "2026-12-16",
+   "task": "Kup w jednej transakcji w Żabce 2 napoje Coca-Cola/Fanta/Sprite, skanując Żappkę; kod z aplikacji wpisz w formularzu na coca-cola.com (wymagane konto).",
+   "title": "Loteria „Odpal świąteczne odliczanie z Coca-Cola” – Żabka",
+   "toBuy": "2 produkty promocyjne Coca-Cola/Coke Zero/Fanta/Sprite (200 ml–1,5 l) w jednej transakcji",
+   "url": "https://www.coca-cola.com/pl/pl/offerings/zabka",
+   "verified": true,
+   "id": "coca-cola-zabka-odpal-odliczanie"
+  },
+  {
    "addedAt": "2026-11-27T07:50:10+01:00",
    "end": "2026-12-16",
    "minSpend": null,
@@ -636,6 +656,21 @@
    "url": "https://barbaraskarga.org/content/ogloszenie_konkursu/fundacja-na-rzecz-myslenia-im-barbary-skargi-oglasza-konkurs-na-esej",
    "verified": true,
    "id": "esej-demokracja"
+  },
+  {
+   "addedAt": "2026-12-17T07:44:00+01:00",
+   "end": "2026-12-24",
+   "note": "18+, mieszkańcy Polski. Bezpłatny. Jedno zgłoszenie dziennie. Zwycięzca musi potwierdzić w 48 h.",
+   "organizer": "ETI Sp. z o.o.",
+   "prizes": "Codziennie inna nagroda: wakacje w Egipcie, vouchery, gadżety podróżne",
+   "purchase": false,
+   "rulesUrl": "https://www.eti-podroze.pl/adwent-regulamin",
+   "start": "2026-12-01",
+   "task": "Codziennie otwórz okienko kalendarza na eti-podroze.pl/advent, wypełnij formularz i odpowiedz na pytanie dnia; potwierdź zgłoszenie e-mailem.",
+   "title": "Kalendarz Adwentowy ETI 2026",
+   "url": "https://www.eti-podroze.pl/advent",
+   "verified": true,
+   "id": "eti-kalendarz-adwentowy-2026"
   },
   {
    "end": "2026-11-28",
@@ -1451,6 +1486,26 @@
    "id": "milka-dino-swieta-2026"
   },
   {
+   "addedAt": "2026-12-17T07:44:00+01:00",
+   "end": "2026-12-24",
+   "minSpend": null,
+   "note": "18+. Zakupy tylko do 22.12, zgłoszenia do 24.12. Zakaz używania AI (pkt 4.16). 2 produkty = 1 kod = 1 zgłoszenie. Jury wybiera codziennie zwycięzcę; zwycięzca przenosi prawa autorskie.",
+   "organizer": "SMOLAR Agencja Promocyjno-Reklamowa (Mondelez / Żabka)",
+   "prizes": "9 × 5 000 zł (dziennie) + 90 swetrów „Pan tu nie stał”",
+   "purchase": true,
+   "rulesUrl": "https://www.milka-zabka.pl/regulaminy/Regulamin_konkursu_Milka_Xmas_(Zabka).pdf",
+   "shops": [
+    "Żabka"
+   ],
+   "start": "2026-12-16",
+   "task": "Kup 2 czekolady Milka w Żabce, skanując Żappkę, i w formularzu na milka-zabka.pl wpisz kod z aplikacji oraz opisz swoją ulubioną świąteczną tradycję (do 300 znaków ze spacjami, bez emoji).",
+   "title": "„Świętuj z Milką” – Milka w Żabce",
+   "toBuy": "2 czekolady Milka z listy w załączniku 1 (zakup 16–22.12, ze skanem Żappki przed zapłatą)",
+   "url": "https://www.milka-zabka.pl/",
+   "verified": true,
+   "id": "milka-zabka-swietuj-z-milka"
+  },
+  {
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2027-01-14",
    "minSpend": null,
@@ -1619,26 +1674,6 @@
    "url": "https://nivea.pl/zadbajonawilzenie",
    "verified": true,
    "id": "nivea-care-biedronka"
-  },
-  {
-   "addedAt": "2026-11-19T07:39:51+01:00",
-   "end": "2026-11-25",
-   "minSpend": null,
-   "note": "Zasady potwierdzone na oficjalnej stronie NIVEA (PDF regulaminu niedostępny do odczytu) – wiek i limit znaków sprawdź w regulaminie; zachowaj paragon.",
-   "organizer": "GoldenSubmarine sp. z o.o. sp. k. (dla NIVEA)",
-   "prizes": "10× maska LED FOREO FAQ 202, 100× karta podarunkowa Rossmann 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.goldensubmarine.com/regulaminy/Nivea/nivea-regulamin-konkursu-nivea-epigenetics.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-12",
-   "task": "Kup dowolny kosmetyk NIVEA CELLULAR w Rossmannie (sklep lub online), odpowiedz w formularzu: „Jaki jest Twój sekret długowieczności?” i dołącz zdjęcie paragonu.",
-   "title": "„NIVEA Epigenetics – aktywuj długowieczność skóry” – Rossmann",
-   "toBuy": "1 kosmetyk NIVEA CELLULAR",
-   "url": "https://www.nivea.pl/articles/engage/epigenetics",
-   "verified": true,
-   "id": "nivea-epigenetics-rossmann"
   },
   {
    "addedAt": "2026-11-10T07:40:48+01:00",
@@ -2037,23 +2072,6 @@
    "id": "portalmedialny-dyrdymarki"
   },
   {
-   "end": "2026-11-25",
-   "minSpend": null,
-   "note": "18+. Zakupy od 01.09.2026. Jeden paragon to jedno zgłoszenie, max 20 zgłoszeń dziennie. Zachowaj oryginał paragonu (e-paragon wydrukuj). Zakupy z automatów się nie liczą.",
-   "organizer": "IQ Marketing Sp. z o.o. (marka Prince Polo / Mondelez)",
-   "prizes": "100 000 zł (losowanie 13.01.2027), 1 344 × 50 zł natychmiast",
-   "purchase": true,
-   "rulesUrl": "https://princepolo.pl/files/regulamin.pdf",
-   "shops": [],
-   "start": "2026-10-01",
-   "task": "Kup na jednym paragonie Prince Polo Classic oraz inny wafelek Prince Polo (inny wariant lub gramatura) i zgłoś dowód zakupu przez formularz na princepolo.pl.",
-   "title": "„Kup Złotego oraz innego i wygraj” – loteria Prince Polo",
-   "toBuy": "Prince Polo Classic (dowolna gramatura) + inny wafelek Prince Polo (inny wariant lub gramatura), jeden paragon",
-   "url": "https://princepolo.pl/",
-   "verified": true,
-   "id": "prince-polo"
-  },
-  {
    "addedAt": "2026-11-18T07:40:00+01:00",
    "end": "2026-11-25",
    "note": "15+ (niepełnoletni ze zgodą rodzica); jedno zgłoszenie na osobę; ZAKAZ generatywnej AI; trzeba przyjechać do muzeum w Warszawie w terminie wyznaczonym przez organizatora (ok. 3 lub 10.12), dojazd na własny koszt; potwierdzenie do 29.11.",
@@ -2178,26 +2196,6 @@
    "url": "https://www.rmf.fm/r/pko-berlin.html",
    "verified": true,
    "id": "rmf-pko-berlin"
-  },
-  {
-   "addedAt": "2026-11-14T07:40:02+01:00",
-   "end": "2026-11-25",
-   "minSpend": null,
-   "note": "18+, tylko członkowie Klubu Rossmann w aplikacji; ZAKAZ AI w odpowiedzi; jury 110 zwycięzców; licencja na odpowiedź dla organizatora.",
-   "organizer": "Rossmann (fundator Haleon)",
-   "prizes": "10 × bon Zalando 1000 zł, 100 × bon Zalando 500 zł",
-   "purchase": true,
-   "rulesUrl": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-white-week-z-sensodyne-%E2%80%9D-1569710781770014720.pdf",
-   "shops": [
-    "Rossmann"
-   ],
-   "start": "2026-11-12",
-   "task": "W aplikacji Rossmann PL dołącz do misji, kup 2 produkty Sensodyne z puli misji na kartę Klubu Rossmann i odpowiedz w aplikacji: „Co robisz, żeby mieć piękny, biały uśmiech?”.",
-   "title": "Misja Zakupowa „White week z Sensodyne” – Rossmann",
-   "toBuy": "2 produkty Sensodyne z puli misji (lista w aplikacji); sklep stacjonarny lub rossmann.pl",
-   "url": "https://www.rossmann.pl/helpcenter/files/regulamin-akcji-%E2%80%9Emisja-zakupowa-white-week-z-sensodyne-%E2%80%9D-1569710781770014720.pdf",
-   "verified": true,
-   "id": "rossmann-sensodyne-white-week"
   },
   {
    "addedAt": "2026-11-11T07:43:55+01:00",
