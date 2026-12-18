@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:46:00+01:00",
+ "updatedAt": "2026-12-18T07:44:30+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -53,6 +53,24 @@
    "url": "https://www.wyczyscnagrody.pl/akcje/114.html",
    "verified": true,
    "id": "airwick-auchan-zapachem-zimy"
+  },
+  {
+   "addedAt": "2026-12-18T07:40:00+01:00",
+   "end": "2027-01-07",
+   "minSpend": 10,
+   "note": "18+. Trzeba mieć kartę Mastercard Alior Banku. Przy rejestracji obowiązkowa zgoda na sprawdzenie transakcji przez bank. Dodatkowe losy za logowanie do Alior Mobile i płatność kartą w telefonie.",
+   "organizer": "IQ Marketing sp. z o.o. (dla Alior Banku)",
+   "prizes": "100 000 zł na karcie przedpłaconej, 6 × Thermomix, 42 × PS5, 1050 × e-karta IKEA 200 zł",
+   "purchase": true,
+   "rulesUrl": "https://loteriaalior.pl/files/regulamin.pdf",
+   "shops": [],
+   "start": "2026-11-27",
+   "task": "Płać kartą Mastercard (debetową lub kredytową) Alior Banku – każda transakcja bezgotówkowa od 10 zł to los (max 10 dziennie) – i zarejestruj się w formularzu na loteriaalior.pl.",
+   "title": "Jesienna Loteria Alior Banku",
+   "toBuy": "Dowolne zakupy opłacone kartą Mastercard Alior Banku (min. 10 zł za transakcję)",
+   "url": "https://www.loteriaalior.pl",
+   "verified": true,
+   "id": "alior-jesienna-loteria"
   },
   {
    "end": "2026-11-29",
@@ -1424,26 +1442,6 @@
    "url": "https://www.smolar.pl/loteria-melitta",
    "verified": true,
    "id": "melitta-originals-real-madryt"
-  },
-  {
-   "addedAt": "2026-11-18T07:40:00+01:00",
-   "end": "2026-11-26",
-   "minSpend": null,
-   "note": "18+; zakupy tylko 18–24.11, zgłoszenia do 26.11; wymagana aplikacja Żappka; ZAKAZ AI (tekst, obraz); bez emoji; 1 kod = 1 zgłoszenie; wygrana praca przechodzi na organizatora.",
-   "organizer": "SMOLAR (Mondelez)",
-   "prizes": "Wyjazd do Paryża dla 2 osób z kursem pieczenia croissantów, 10 × 1000 zł, 500 zestawów skarpet",
-   "purchase": true,
-   "rulesUrl": "https://www.konkurs-rogale-milka-7days.pl/regulaminy/Regulamin_Paryski_konkurs_Milka_i_7Days.pdf",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-18",
-   "task": "Kup w Żabce 2 rogale Milka 50 g i/lub 7DAYS 60 g ze skanem Żappki, odbierz kod w aplikacji i w formularzu napisz, co przypomina Ci, że czas na rogalika (max 300 znaków) albo wyślij zdjęcie.",
-   "title": "„Paryski konkurs Milka i 7DAYS” – Żabka",
-   "toBuy": "2 rogale Milka 50 g i/lub 7DAYS 60 g (z aplikacją Żappka)",
-   "url": "https://www.konkurs-rogale-milka-7days.pl/",
-   "verified": true,
-   "id": "milka-7days-zabka-paryz"
   },
   {
    "addedAt": "2026-11-01T07:50:00+01:00",
