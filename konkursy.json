@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:44:30+01:00",
+ "updatedAt": "2026-12-19T07:43:19+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -660,6 +660,26 @@
    "url": "https://duracellscanwin.com/pl-pl",
    "verified": true,
    "id": "duracell-skanuj-wygraj-2026"
+  },
+  {
+   "addedAt": "2026-12-19T07:43:19+01:00",
+   "end": "2026-12-27",
+   "minSpend": null,
+   "note": "18+ (osoby z ograniczoną zdolnością – za zgodą opiekuna); 1 zgłoszenie na zamówienie; zamówienie nie może być anulowane ani zwrócone; ocenia jury; zgłoszenia do 27.12 godz. 23:59.",
+   "organizer": "eBilet Polska Sp. z o.o.",
+   "prizes": "Voucher eBilet 2000 zł + 5 × voucher 200 zł (ważne do 31.12.2027)",
+   "purchase": true,
+   "rulesUrl": "https://mcbs.ebilet.pl/media/uwxjal5m/2026-regulamin-napisz-list-do-s-w-miko%C5%82aja-docx-1.pdf",
+   "shops": [
+    "eBilet.pl"
+   ],
+   "start": "2026-11-24",
+   "task": "Kup bilet lub voucher na ebilet.pl, potem w formularzu podaj numer zamówienia i napisz list do Mikołaja: jaki bilet z oferty eBilet chcesz dostać pod choinkę i dlaczego (bez limitu znaków).",
+   "title": "„Napisz list do Świętego Mikołaja” – eBilet",
+   "toBuy": "co najmniej 1 opłacony bilet lub voucher na dowolne wydarzenie (ebilet.pl lub aplikacja), zakup od 23.11.2026",
+   "url": "https://www.ebilet.pl/now/konkurs/",
+   "verified": true,
+   "id": "ebilet-list-do-mikolaja-2026"
   },
   {
    "end": "2027-05-10",
@@ -1374,26 +1394,6 @@
    "id": "lubella-pluszaki"
   },
   {
-   "addedAt": "2026-11-15T07:42:09+01:00",
-   "end": "2026-11-27",
-   "minSpend": 100,
-   "note": "Trzeba pojechać na miejsce (Łódź); punkt czynny 12–20, nieczynny w niehandlowe niedziele 15 i 22.11; losowanie główne 27.11 o 20:15; regulamin dostępny w punkcie loterii.",
-   "organizer": "Manufaktura (Łódź)",
-   "prizes": "Škoda Fabia, karta podarunkowa 1000 zł + ok. 186 nagród natychmiastowych (apaszki, karty 50 zł, kolczyki itd.)",
-   "purchase": true,
-   "rulesUrl": null,
-   "shops": [
-    "CH Manufaktura (Łódź)"
-   ],
-   "start": "2026-11-13",
-   "task": "Zrób zakupy w CH Manufaktura w Łodzi za min. 100 zł i zgłoś paragon osobiście w punkcie loterii (parter, rotunda z windami) – każde pełne 100 zł = 1 los, max 3 losy na zgłoszenie.",
-   "title": "Loteria „Black Friday w Manufakturze 2026”",
-   "toBuy": "Dowolne zakupy w sklepach Manufaktury za min. 100 zł",
-   "url": "https://www.manufaktura.com/wydarzenia/32124/loteria_black_friday",
-   "verified": true,
-   "id": "manufaktura-black-friday-2026"
-  },
-  {
    "addedAt": "2026-11-14T07:40:02+01:00",
    "end": "2026-12-31",
    "minSpend": null,
@@ -2005,6 +2005,26 @@
    "url": "https://sites.google.com/view/pieknospadajacychlisci/konkurs-literacki",
    "verified": true,
    "id": "piekno-spadajacych-lisci-6"
+  },
+  {
+   "addedAt": "2026-12-19T07:43:19+01:00",
+   "end": "2027-01-10",
+   "minSpend": null,
+   "note": "Zakup tylko w sklepie online pilkarskibox.pl, zamówienie opłacone i niezwrócone; 1 zgłoszenie na zamówienie; ocenia jury; wyniki 20.01.2027; nie trzeba nic publikować w social mediach.",
+   "organizer": "PIŁKARSKI BOX Jakub Kowalik",
+   "prizes": "2 vouchery Football Trip po 3500 zł, 12 Mystery Boxów (1/mies.), głośnik Marshall Acton III + piłka LM, Mystery Boxy",
+   "purchase": true,
+   "rulesUrl": "https://pilkarskibox.pl/wp-content/uploads/2026/12/REGULAMIN-KONKURS-SWIATECZNY-2026.pdf",
+   "shops": [
+    "pilkarskibox.pl"
+   ],
+   "start": "2026-12-01",
+   "task": "Kup Mystery Box z koszulką na pilkarskibox.pl i w formularzu odpowiedz: na jaki mecz na świecie zabrałbyś jedną osobę, kogo i dlaczego – maks. 500 znaków ze spacjami.",
+   "title": "Konkurs Świąteczny – Piłkarski Box (wyjazd na mecz)",
+   "toBuy": "1 zamówienie z co najmniej 1 Mystery Box z oryginalną koszulką (najtańszy od ok. 149 zł); samo zamówienie karty podarunkowej się nie liczy",
+   "url": "https://pilkarskibox.pl/konkurs-swiateczny/",
+   "verified": true,
+   "id": "pilkarskibox-konkurs-swiateczny-2026"
   },
   {
    "addedAt": "2026-11-14T07:40:02+01:00",
