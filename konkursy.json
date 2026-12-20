@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T07:43:19+01:00",
+ "updatedAt": "2026-12-20T07:41:49+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -211,26 +211,6 @@
    "url": "https://www.mensura.pl/loteria-black-decker-disney-world",
    "verified": true,
    "id": "black-decker-disney-world"
-  },
-  {
-   "addedAt": "2026-11-04T07:38:30+01:00",
-   "end": "2026-11-28",
-   "minSpend": null,
-   "note": "18+; zakupy i zgłoszenia do 28.11 godz. 12:00; tylko zakup online w Kuchni Vikinga; 1 ID zamówienia = 1 zgłoszenie.",
-   "organizer": "Nofsza (dla Kuchnia Vikinga)",
-   "prizes": "Volvo XC40, 4 bony wakacyjne Fly.pl, 513 nagród natychmiastowych (bony na dietę, punkty)",
-   "purchase": true,
-   "rulesUrl": "https://blackviking.kuchniavikinga.pl/pliki/regulamin",
-   "shops": [
-    "Kuchnia Vikinga (online)"
-   ],
-   "start": "2026-11-02",
-   "task": "Zamów i opłać dietę pudełkową Kuchni Vikinga (serwis lub aplikacja), potem zarejestruj ID zamówienia w formularzu loterii (e-zdrapka; dieta 5+ dni daje losy).",
-   "title": "Loteria „Black VIKING” – Volvo XC40",
-   "toBuy": "dieta pudełkowa Kuchni Vikinga (min. 5 dni, by brać udział w losowaniach)",
-   "url": "https://blackviking.kuchniavikinga.pl/",
-   "verified": true,
-   "id": "black-viking-volvo"
   },
   {
    "addedAt": "2026-11-12T07:45:00+01:00",
@@ -709,23 +689,6 @@
    "url": "https://www.eti-podroze.pl/advent",
    "verified": true,
    "id": "eti-kalendarz-adwentowy-2026"
-  },
-  {
-   "end": "2026-11-28",
-   "minSpend": null,
-   "note": "18+. Jeden paragon to jedno zgłoszenie. Zachowaj oryginał paragonu. Max 3 nagrody na gospodarstwo domowe.",
-   "organizer": "Smolar Agencja Promocyjno-Reklamowa (marki Henkel)",
-   "prizes": "8 × voucher wakacje.pl 10 000 zł, 59 × 500 zł, 59 zestawów kosmetyków (243,85 zł)",
-   "purchase": true,
-   "rulesUrl": "https://www.wygrajwakacjemarzen.pl/regulaminy/Regulamin_loterii_Wygraj_wakacje_marzen.pdf",
-   "shops": [],
-   "start": "2026-10-01",
-   "task": "Kup na jednym paragonie co najmniej 2 dowolne produkty Fa, Schauma lub Palette i zgłoś dowód zakupu przez formularz na wygrajwakacjemarzen.pl.",
-   "title": "„Wygraj wakacje marzeń!” – Fa, Schauma, Palette",
-   "toBuy": "Min. 2 produkty Fa, Schauma lub Palette na jednym paragonie",
-   "url": "https://www.wygrajwakacjemarzen.pl/",
-   "verified": true,
-   "id": "fa-schauma"
   },
   {
    "addedAt": "2026-12-04T07:42:10+01:00",
