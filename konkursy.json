@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:41:49+01:00",
+ "updatedAt": "2026-12-21T07:44:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -71,25 +71,6 @@
    "url": "https://www.loteriaalior.pl",
    "verified": true,
    "id": "alior-jesienna-loteria"
-  },
-  {
-   "end": "2026-11-29",
-   "minSpend": 50,
-   "note": "18+. Jeden kod za każde 50 zł, dodatkowy kod z kartą lub aplikacją Arhelan. Max 5 zgłoszeń dziennie. Zachowaj paragon.",
-   "organizer": "NOFSZA Sp. z o.o. (sieć Arhelan)",
-   "prizes": "35 000 zł, 5 × 2 000 zł (losowania tygodniowe), 8 628 produktów spożywczych natychmiast",
-   "purchase": true,
-   "rulesUrl": "https://www.loteria.arhelan.pl/pliki/regulamin",
-   "shops": [
-    "Arhelan"
-   ],
-   "start": "2026-10-23",
-   "task": "Zrób w stacjonarnym sklepie Arhelan zakupy za min. 50 zł z co najmniej jednym produktem oznaczonym logo loterii i wpisz kod z paragonu w formularzu na loteria.arhelan.pl.",
-   "title": "Loteria urodzinowa – 35 lat Arhelan",
-   "toBuy": "Zakupy za min. 50 zł z min. 1 produktem oznaczonym logo loterii",
-   "url": "https://www.loteria.arhelan.pl/",
-   "verified": true,
-   "id": "arhelan-35"
   },
   {
    "addedAt": "2026-11-27T07:50:10+01:00",
@@ -859,26 +840,6 @@
    "id": "g3ferrari-kulinarne-wyzwanie-3"
   },
   {
-   "addedAt": "2026-11-19T07:39:51+01:00",
-   "end": "2026-11-29",
-   "minSpend": 1000,
-   "note": "18+, zakup jako konsument (paragon/faktura imienna); 1 los za każde pełne 1000 zł; zgoda marketingowa dobrowolna (daje dodatkowy los); losowanie 04.12.",
-   "organizer": "Grzegrzółka Loterie sp. z o.o.",
-   "prizes": "Audi A3 Sportback, 7× voucher wakacje.pl po 5000 zł",
-   "purchase": true,
-   "rulesUrl": "https://loteria.gastropaczka.pl/regulamin.pdf",
-   "shops": [
-    "gastropaczka.pl"
-   ],
-   "start": "2026-11-16",
-   "task": "Złóż i opłać na gastropaczka.pl jedno zamówienie zestawów za min. 1000 zł, potem wpisz numer zamówienia w formularzu na loteria.gastropaczka.pl.",
-   "title": "Loteria „Black Weeks z Gastro Paczką” – Audi A3 Sportback",
-   "toBuy": "Zamówienie zestawów Gastro Paczka (bez deli.gastropaczka.pl)",
-   "url": "https://loteria.gastropaczka.pl/",
-   "verified": true,
-   "id": "gastropaczka-black-weeks-audi"
-  },
-  {
    "addedAt": "2026-11-01T07:50:00+01:00",
    "end": "2026-12-23",
    "minSpend": 15,
@@ -950,6 +911,24 @@
    "url": "https://www.konkurs-harnas.pl/",
    "verified": true,
    "id": "harnas-zabka-harnasia-roku"
+  },
+  {
+   "addedAt": "2026-12-21T07:40:00+01:00",
+   "end": "2027-01-17",
+   "minSpend": null,
+   "note": "18+ (alkohol). Tylko sklepy sieci z Załącznika nr 2 regulaminu – sprawdź listę przed zakupem. Maks. 4 produkty dziennie; zachowaj paragon; jeden paragon = jedno zgłoszenie.",
+   "organizer": "Nofsza (dla Grupy Żywiec)",
+   "prizes": "1344 nagrody dzienne po 50 zł (24 dziennie)",
+   "purchase": true,
+   "rulesUrl": "https://www.nofsza.pl/file/projects/Regulamin_LOTERIA_marek_GZ_PREMIUM.pdf",
+   "shops": [],
+   "start": "2026-11-23",
+   "task": "Kup co najmniej 1 piwo Heineken, Desperados lub Birra Moretti w sklepie sieci biorącej udział, zarejestruj dowód zakupu na zimowewygrywanie.pl (nr paragonu, NIP sklepu, zdjęcie) i odkryj e-zdrapki.",
+   "title": "Loteria „Zimowe wygrywanie” – Heineken, Desperados, Birra Moretti",
+   "toBuy": "min. 1 piwo Heineken, Desperados lub Birra Moretti (produkty promocyjne = 5 e-zdrapek)",
+   "url": "https://www.nofsza.pl/biezace-projekty/zimowe-wygrywanie",
+   "verified": true,
+   "id": "heineken-zimowe-wygrywanie"
   },
   {
    "end": "2026-11-30",
@@ -1059,26 +1038,6 @@
    "id": "intermarche-finish-vanish-swieta"
   },
   {
-   "addedAt": "2026-11-14T07:40:02+01:00",
-   "end": "2026-11-29",
-   "minSpend": null,
-   "note": "18+; zakupy i zgłoszenia 16–29.11; zachowaj oryginalny paragon (weryfikacja do 8.01.2027); jeden paragon = jedno zgłoszenie.",
-   "organizer": "First Line Polska (dla Jacobs Douwe Egberts)",
-   "prizes": "MINI Cooper, 50 × bon Dino 200 zł, 50 × zestaw kaw Jacobs 200 zł",
-   "purchase": true,
-   "rulesUrl": "https://loteriajacobs.pl/regulamin",
-   "shops": [
-    "Dino"
-   ],
-   "start": "2026-11-16",
-   "task": "Kup w Dino co najmniej 1 kawę Jacobs i zgłoś dowód zakupu w formularzu na loteriajacobs.pl. Każda pełna złotówka wydana na kawy Jacobs na jednym paragonie = 1 los.",
-   "title": "Loteria „Jacobs w Dino”",
-   "toBuy": "Min. 1 opakowanie dowolnej kawy Jacobs",
-   "url": "https://loteriajacobs.pl/",
-   "verified": true,
-   "id": "jacobs-dino"
-  },
-  {
    "addedAt": "2026-11-06T07:38:46+01:00",
    "end": "2027-01-06",
    "minSpend": null,
@@ -1178,26 +1137,6 @@
    "url": "https://loteria-kucharek.pl/",
    "verified": true,
    "id": "kucharek-loteria-2026"
-  },
-  {
-   "addedAt": "2026-11-12T07:45:00+01:00",
-   "end": "2026-11-29",
-   "minSpend": 50,
-   "note": "18+; 1 paragon = 1 zgłoszenie; zachowaj oryginał paragonu do 12.03.2027; alkohol (poza wybranymi piwami), papierosy itp. nie wliczają się do kwoty; zgoda marketingowa nieobowiązkowa.",
-   "organizer": "Gratifica Sp. z o.o. (dla PGZ Kupiec)",
-   "prizes": "2 × Citroën C3 (+7500 zł dla wybranej fundacji), 8 × frytkownica Philips, 168 × 200 zł",
-   "purchase": true,
-   "rulesUrl": "https://loteriakupiec.pl/regulamin.pdf",
-   "shops": [
-    "Kupiec"
-   ],
-   "start": "2026-10-05",
-   "task": "Zrób zakupy za min. 50 zł w sklepie sieci Kupiec, w tym min. 1 produkt partnera, i zarejestruj paragon w formularzu na loteriakupiec.pl lub w aplikacji Kupiec.",
-   "title": "Loteria „Grasz. Wygrywasz. Pomagasz.” – sklepy Kupiec",
-   "toBuy": "zakupy za min. 50 zł na jednym paragonie, w tym min. 1 produkt marki partnerskiej (np. Milka, Wedel, Coca-Cola, Lay's)",
-   "url": "https://loteriakupiec.pl/",
-   "verified": true,
-   "id": "kupiec-grasz-wygrywasz-pomagasz"
   },
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -1506,26 +1445,6 @@
    "url": "https://rozegrajto.pl/",
    "verified": true,
    "id": "monster-dino-gaming"
-  },
-  {
-   "addedAt": "2026-10-29T07:39:12+01:00",
-   "end": "2026-11-29",
-   "minSpend": null,
-   "note": "18+. Jeden paragon = jedno zgłoszenie (także e-paragon Lidl Plus). Zawsze ten sam numer telefonu. Paragon zachowaj do 13.04.2027. Losowanie 30.11.",
-   "organizer": "Albedo Marketing / Coca-Cola HBC Polska",
-   "prizes": "Wyjazd dla 2 osób na GP Formuły 1 w Bahrajnie (ok. 47 800 zł)",
-   "purchase": true,
-   "rulesUrl": "https://monsterwlidl.pl/storage/1/Regulamin_loterii_promocyjnej_Monster_x_McLaren_Lidl.pdf",
-   "shops": [
-    "Lidl"
-   ],
-   "start": "2026-10-26",
-   "task": "Kup co najmniej 2 napoje Monster na jednym paragonie w Lidlu i zarejestruj paragon w formularzu na stronie.",
-   "title": "Loteria „Monster x McLaren” w Lidlu",
-   "toBuy": "2 napoje Monster (dowolne) na jednym paragonie",
-   "url": "https://monsterwlidl.pl/",
-   "verified": true,
-   "id": "monster-mclaren-lidl"
   },
   {
    "addedAt": "2026-11-22T16:02:53+01:00",
