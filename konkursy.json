@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:44:28+01:00",
+ "updatedAt": "2026-12-24T08:05:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -283,24 +283,6 @@
    "url": "https://www.chatapolska.pl/jesien-pelna-nagrod33-rusza-nowa-loteria-chaty-polskiej,3335.html",
    "verified": true,
    "id": "chata-polska"
-  },
-  {
-   "addedAt": "2026-10-28T07:37:02+01:00",
-   "end": "2026-12-02",
-   "minSpend": null,
-   "note": "18+. Zakaz AI. Każdy zakup to osobny paragon i osobne zgłoszenie. Zachowaj oryginał paragonu. Zwycięzca przenosi prawa autorskie do zdjęcia.",
-   "organizer": "SMOLAR Agencja Promocyjno-Reklamowa (dla Cirio)",
-   "prizes": "Voucher Wakacje.pl 10 000 zł, 6 frytkownic Philips Ovi Ultra, 45 zestawów produktów Cirio",
-   "purchase": true,
-   "rulesUrl": "https://www.konkurscirio.pl/regulaminy/Regulamin_konkursu_Cirio_.pdf",
-   "shops": [],
-   "start": "2026-10-19",
-   "task": "Kup dowolny produkt Cirio, przygotuj z nim danie i wyślij jego własne zdjęcie (jpg, png lub gif, do 30 MB) przez formularz na stronie razem z danymi paragonu. Zdjęcia ocenia komisja.",
-   "title": "„Zamień gotowanie w wygrywanie z Cirio”",
-   "toBuy": "Min. 1 dowolny produkt marki Cirio (sklep stacjonarny lub internetowy w Polsce)",
-   "url": "https://www.konkurscirio.pl/",
-   "verified": true,
-   "id": "cirio-gotowanie"
   },
   {
    "addedAt": "2026-11-01T07:50:00+01:00",
@@ -2346,26 +2328,6 @@
    "url": "https://konkurswyobrazsobie.pl/",
    "verified": true,
    "id": "wyobraz-sobie-2027"
-  },
-  {
-   "addedAt": "2026-11-08T07:40:33+01:00",
-   "end": "2026-12-02",
-   "minSpend": null,
-   "note": "18+. Zakaz używania AI. Zakupy do 1.12, zgłoszenia do 2.12. Nie liczą się sklepy Żabka Nano. Zachowaj paragon.",
-   "organizer": "Żabka Polska sp. z o.o.",
-   "prizes": "Bon na wyjazd na Majorkę (+ VIP na koncert Skolima) lub do Hongkongu + nagrody rzeczowe",
-   "purchase": true,
-   "rulesUrl": "https://www.zabka.pl/regulamin-hot-dog/",
-   "shops": [
-    "Żabka"
-   ],
-   "start": "2026-11-04",
-   "task": "Kup Hot Dog Max, wpisz kod z paragonu na zabka.pl/wyzwanie-hot-dog, wybierz kategorię (New School/Old School) i napisz, za którym hot dogiem i stylem życia jesteś i dlaczego (max 300 znaków).",
-   "title": "„Wyzwanie Hot Dog” – Żabka",
-   "toBuy": "1 Hot Dog Max Skolim lub Van Damme (1 paragon = 1 zgłoszenie)",
-   "url": "https://www.zabka.pl/wyzwanie-hot-dog/",
-   "verified": true,
-   "id": "zabka-hot-dog-wyzwanie"
   }
  ]
 }
