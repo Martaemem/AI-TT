@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:45:00+01:00",
+ "updatedAt": "2026-12-27T07:54:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -2129,6 +2129,24 @@
    "url": "https://muzeumkrakowa.pl/aktualnosci/84-konkurs-szopek-krakowskich-2026",
    "verified": true,
    "id": "szopki-krakowskie-84"
+  },
+  {
+   "addedAt": "2026-12-27T08:40:00+01:00",
+   "end": "2027-01-31",
+   "minSpend": 35,
+   "note": "Zgłoszenia do 31.01.2027 23:59. Warunki potwierdzone na oficjalnych stronach akcji PKO BP i Erste; pełnego regulaminu (wiek, limit znaków) nie udało się dziś odczytać – sprawdź na konkurst-mobile.pl (poprzednia edycja: tylko 18+, max 200 znaków). Formularz – bez mediów społecznościowych.",
+   "organizer": "Brainstorm sp. z o.o. (dla T-Mobile Polska)",
+   "prizes": "1 × 25 000 zł, 2 × 10 000 zł, 1 × 5 000 zł, 9 × Galaxy S26, 35 × PlayStation 5 Slim, 300 × doładowanie 50 zł",
+   "purchase": true,
+   "rulesUrl": null,
+   "shops": [],
+   "start": "2026-12-01",
+   "task": "Doładuj T-Mobile na kartę, Heyah na kartę lub Mix za min. 35 zł, potem w formularzu na konkurst-mobile.pl wybierz wygląd awatara, nadaj mu nazwę i wymyśl krótkie hasło.",
+   "title": "„Graj o nagrody z T-Mobile na kartę” – konkurs za doładowanie",
+   "toBuy": "Doładowanie T-Mobile/Heyah/Mix na kartę za min. 35 zł (np. w aplikacji banku PKO BP lub Erste)",
+   "url": "https://konkurst-mobile.pl/",
+   "verified": true,
+   "id": "tmobile-na-karte-graj-o-nagrody-2027"
   },
   {
    "addedAt": "2026-11-20T07:38:41+01:00",
