@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:54:00+01:00",
+ "updatedAt": "2026-12-28T07:42:44+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -1274,26 +1274,6 @@
    "url": "https://loteria.molmove.pl/",
    "verified": true,
    "id": "mol-move-zimowa-loteria"
-  },
-  {
-   "addedAt": "2026-11-09T07:40:57+01:00",
-   "end": "2026-12-06",
-   "minSpend": null,
-   "note": "18+; zgłoszenia od 9.11 godz. 12:00; 1 paragon = 1 zgłoszenie, paragonów nie łączy się; zachowaj oryginał paragonu (może być wymagany do 20.01.2027).",
-   "organizer": "Fortis Sp. J. (dla Monster)",
-   "prizes": "4 × zestaw gamingowy (komputer, fotel, biurko), lodówki i pufy Monster, słuchawki, 500 × bon Dino 100 zł",
-   "purchase": true,
-   "rulesUrl": "https://rozegrajto.pl/files/regulamin.pdf",
-   "shops": [
-    "Dino"
-   ],
-   "start": "2026-11-09",
-   "task": "Kup w Dino 2 napoje Monster na jednym paragonie i zarejestruj paragon w formularzu na rozegrajto.pl.",
-   "title": "Loteria „Monster w Dino!”",
-   "toBuy": "2 dowolne napoje Monster (jeden paragon)",
-   "url": "https://rozegrajto.pl/",
-   "verified": true,
-   "id": "monster-dino-gaming"
   },
   {
    "addedAt": "2026-11-22T16:02:53+01:00",
