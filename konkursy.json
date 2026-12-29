@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:42:44+01:00",
+ "updatedAt": "2026-12-29T08:25:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -156,6 +156,26 @@
    "url": "https://chrupomania.pl/",
    "verified": true,
    "id": "beskidzkie"
+  },
+  {
+   "addedAt": "2026-12-29T08:20:00+01:00",
+   "end": "2027-01-27",
+   "minSpend": null,
+   "note": "18+; zakup 28.12.2026–25.01.2027, zgłoszenia do 27.01.2027; jeden paragon = jedno zgłoszenie; zachowaj oryginał paragonu; zgoda marketingowa niewymagana.",
+   "organizer": "Studio REC (dla Birra Moretti)",
+   "prizes": "3 × KitchenAid z nasadką do makaronu, 50 × karta Kaufland 111 zł, 60 × zestaw 6 szklanek",
+   "purchase": true,
+   "rulesUrl": "https://birramoretti.pl/pdf/regulamin.pdf",
+   "shops": [
+    "Kaufland"
+   ],
+   "start": "2026-12-28",
+   "task": "Kup 2 piwa Birra Moretti w Kauflandzie i w formularzu opisz danie, które pasuje do Birra Moretti – maks. 600 znaków ze spacjami.",
+   "title": "„Poczuj włoski smak” – Birra Moretti w Kauflandzie",
+   "toBuy": "2 dowolne piwa Birra Moretti na jednym paragonie",
+   "url": "https://www.birramoretti.pl",
+   "verified": true,
+   "id": "birra-moretti-kaufland-wloski-smak"
   },
   {
    "addedAt": "2026-11-09T07:40:57+01:00",
@@ -1563,6 +1583,26 @@
    "id": "pepsi-lays-dc-pelna-para"
   },
   {
+   "addedAt": "2026-12-29T08:20:00+01:00",
+   "end": "2027-01-17",
+   "minSpend": null,
+   "note": "18+ (16–17 ze zgodą opiekuna); trzeba mieć konto Joy; podajesz nr paragonu i nr kasy fiskalnej; zachowaj oryginał papierowego paragonu; każde zgłoszenie = nowy paragon i nowa odpowiedź; syropy SodaStream się nie liczą.",
+   "organizer": "Agencja Reklamowa Avanti (dla Pepsi i Lay's)",
+   "prizes": "3 × voucher Wakacje.pl 100 000 zł, 3 × 20 000 zł, 420 × 200 zł",
+   "purchase": true,
+   "rulesUrl": "https://www.joy-pepsico.eu/joypepsico-pl-prod/s3fs-public/coupons/Regulamin%20konkurs%20P01%20LIDL%20XMAS_FINAL.pdf",
+   "shops": [
+    "Lidl"
+   ],
+   "start": "2026-12-28",
+   "task": "Kup Pepsi/Pepsi Zero lub Lay's w Lidlu i w formularzu Joy odpowiedz: jaki nowy środek transportu stworzyłyby Pepsi i Lay's i dokąd by Cię zabrał – maks. 300 znaków.",
+   "title": "„Zwiedzaj świat z Pepsi i Lay's” – Lidl",
+   "toBuy": "min. 1 produkt Pepsi, Pepsi Zero lub Lay's",
+   "url": "https://www.joy-pepsico.eu/pl-pl/brands/pepsi/promotions/dookola-swiata",
+   "verified": true,
+   "id": "pepsi-lays-lidl-zwiedzaj-swiat"
+  },
+  {
    "addedAt": "2026-11-10T07:40:48+01:00",
    "end": "2026-12-29",
    "minSpend": null,
@@ -1932,6 +1972,21 @@
    "url": "https://przegorzaly.dworek.eu/konkurs-fotograficzny-sciezkami-zwierzynca-ludzie-miejsca-klimat/",
    "verified": true,
    "id": "sciezkami-zwierzynca-2027"
+  },
+  {
+   "addedAt": "2026-12-29T08:20:00+01:00",
+   "end": "2026-12-31",
+   "note": "16+ (16–17 lat ze zgodą opiekuna); bez zakupu i opłat; zgody marketingowe dobrowolne; ocenia jury; zgłoszenia do 31.12 godz. 23:59:59.",
+   "organizer": "E-Waste Recycling S.A. i Hisense Poland (Gorenje)",
+   "prizes": "100 nagród: 50 urządzeń Gorenje (suszarka, frytkownica, żelazko, czajnik, toster) i 50 zestawów E-Waste",
+   "purchase": false,
+   "rulesUrl": "https://sekretnezycieagd.pl/regulamin-konkursu/",
+   "start": "2026-11-20",
+   "task": "Rozwiąż quiz (5 pytań, trzeba 5/5), potem w formularzu opisz sprawdzony sposób na dłuższe życie sprzętu AGD – maks. 500 znaków ze spacjami.",
+   "title": "„Sekretne życie AGD” – quiz i konkurs (Gorenje / E-Waste)",
+   "url": "https://sekretnezycieagd.pl/quiz/",
+   "verified": true,
+   "id": "sekretne-zycie-agd-quiz"
   },
   {
    "addedAt": "2026-12-05T07:46:51+01:00",
