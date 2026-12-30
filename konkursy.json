@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:25:00+01:00",
+ "updatedAt": "2026-12-30T07:43:30+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -622,6 +622,21 @@
    "url": "https://barbaraskarga.org/content/ogloszenie_konkursu/fundacja-na-rzecz-myslenia-im-barbary-skargi-oglasza-konkurs-na-esej",
    "verified": true,
    "id": "esej-demokracja"
+  },
+  {
+   "addedAt": "2026-12-30T07:43:00+01:00",
+   "end": "2026-12-30",
+   "note": "Zgłoszenia tylko do 30.12.2026 23:59. Tylko obywatele Polski; 13+ (niepełnoletni za zgodą opiekuna). Jedno zgłoszenie na osobę. Zwycięzca musi odebrać telefon i wystąpić na antenie.",
+   "organizer": "TIME S.A. (Radio ESKA)",
+   "prizes": "Bon na paliwo 400 zł (co tydzień)",
+   "purchase": false,
+   "rulesUrl": "https://cdn.glp.smcloud.net/t/contact_forms/contact_form_section/rules/Regulamin-ETDP-do-31.12.2026.pdf",
+   "start": "2025-06-01",
+   "task": "Wypełnij formularz na tankuje.eska.pl i odpowiedz na pytanie „Dlaczego właśnie do Ciebie powinniśmy zadzwonić?”.",
+   "title": "„ESKA tankuje do pełna” – Radio ESKA",
+   "url": "https://tankuje.eska.pl",
+   "verified": true,
+   "id": "eska-tankuje-do-pelna"
   },
   {
    "addedAt": "2026-12-17T07:44:00+01:00",
@@ -2116,6 +2131,26 @@
    "id": "strachy-gdansk"
   },
   {
+   "addedAt": "2026-12-30T07:43:00+01:00",
+   "end": "2027-03-31",
+   "minSpend": null,
+   "note": "Bardzo drogi zakup (fotowoltaika/magazyn energii). Zgłoszenie do 30 dni od zakupu, najpóźniej 31.03.2027. Jedno zgłoszenie na osobę; licencja na pracę także do marketingu. Wiek nie podany w regulaminie.",
+   "organizer": "GREEN ECO WORLD sp. z o.o. (Sunrise Energy)",
+   "prizes": "Co miesiąc 20 000 zł, 10 000 zł, Thermomix TM7, 5 000 zł; finał 500 000 zł",
+   "purchase": true,
+   "rulesUrl": "https://milionnagrod.pl/milionnagrod/regulamin/",
+   "shops": [
+    "sklep internetowy Sunrise Energy"
+   ],
+   "start": "2026-03-01",
+   "task": "Po zakupie instalacji wyślij formularzem film (do 2 min) albo zdjęcie z opisem, jak zmieniło się Twoje życie po instalacji.",
+   "title": "„Twoja Energia, Twoja Historia” – Sunrise Energy",
+   "toBuy": "Instalacja fotowoltaiczna min. 3 kW lub magazyn energii min. 5 kWh (albo zestaw) w sklepie organizatora",
+   "url": "https://milionnagrod.pl/milionnagrod/",
+   "verified": true,
+   "id": "sunrise-twoja-energia-historia"
+  },
+  {
    "addedAt": "2026-11-05T07:39:05+01:00",
    "end": "2026-11-30",
    "note": "Kategoria dorosłych: od 16 lat; bezpłatny; 1 praca, niepublikowana i nienagradzana; wymagana karta zgłoszenia i zgoda RODO.",
@@ -2308,21 +2343,6 @@
    "url": "https://loteriawoseba.pl/",
    "verified": true,
    "id": "woseba-intermarche-rozgrzej-zime"
-  },
-  {
-   "addedAt": "2026-12-06T07:52:21+01:00",
-   "end": "2026-12-08",
-   "note": "Zgłoszenia do wtorku 8.12, godz. 9:00. Odbiór nagrody osobiście we Wrocławiu (bez wysyłki). Powiadomienie telefoniczne – 2 próby. Udział bezpłatny.",
-   "organizer": "Agencja Rozwoju Aglomeracji Wrocławskiej (wroclaw.pl)",
-   "prizes": "10 kubków jarmarcznych (pierwsze 5 i ostatnie 5 poprawnych odpowiedzi)",
-   "purchase": false,
-   "rulesUrl": "https://www.wroclaw.pl/dla-mieszkanca/ogolny-regulamin-konkursow-prowadznych-na-portalu-wroclawpl",
-   "start": "2026-12-03",
-   "task": "Wypełnij formularz online (imię, nazwisko, telefon) i podaj, w jakim terminie odbywa się Jarmark Bożonarodzeniowy 2026 na wrocławskim Rynku.",
-   "title": "Kubki z Jarmarku Bożonarodzeniowego 2026 – konkurs wroclaw.pl",
-   "url": "https://www.wroclaw.pl/dla-mieszkanca/kubki-z-jarmarku-bozonarodzeniowego-2026-wroclaw-konkurs",
-   "verified": true,
-   "id": "wroclaw-kubki-jarmark-2026"
   },
   {
    "addedAt": "2026-11-19T07:39:51+01:00",
