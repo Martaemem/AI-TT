@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:20:00+01:00",
+ "updatedAt": "2027-01-02T07:42:00+01:00",
  "contests": [
   {
    "addedAt": "2026-11-03T07:39:14+01:00",
@@ -840,21 +840,6 @@
    "url": "https://konkursgosia.pl/",
    "verified": true,
    "id": "gosia-swieta-bez-spiny"
-  },
-  {
-   "addedAt": "2026-12-05T07:46:51+01:00",
-   "end": "2026-12-11",
-   "note": "Bez opłat; niepełnoletni za zgodą opiekuna. Formularz zawiera zgodę na kontakt mailowy od Greenpeace (regulamin nie mówi jasno, czy obowiązkowa). Ocenia komisja; brak limitu znaków. Nagroda do paczkomatu.",
-   "organizer": "Fundacja Greenpeace Polska",
-   "prizes": "1 zestaw: książka „Łąka” D. Goulsona, bomba nasienna, naklejki",
-   "purchase": false,
-   "rulesUrl": "https://www.greenpeace.org/poland/regulamin-konkursu-ulubiona-dzika-pszczola-polski/",
-   "start": "2026-11-11",
-   "task": "Wybierz z listy gatunek dzikiej pszczoły i krótko uzasadnij, dlaczego to Twoja ulubiona (formularz na stronie organizatora).",
-   "title": "„Ulubiona dzika pszczoła Polski”",
-   "url": "https://www.greenpeace.org/poland/regulamin-konkursu-ulubiona-dzika-pszczola-polski/",
-   "verified": true,
-   "id": "greenpeace-dzika-pszczola"
   },
   {
    "addedAt": "2026-12-08T07:42:04+01:00",
